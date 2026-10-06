@@ -1,0 +1,22 @@
+# ---- 论文 PDF：版权敏感 + 体积大（74.9MB），不入库 ----
+*.pdf
+
+# ---- PDF 提取的原文中间产物：可随时重新生成 ----
+**/_raw/
+*_full.txt
+*_clean.txt
+
+# ---- Obsidian 易变状态（每次开窗都变，入库会刷屏）----
+.obsidian/workspace*.json
+
+# ---- 工具缓存与临时目录 ----
+.uploads/
+__pycache__/
+*.pyc
+*.pyo
+*.tmp
+
+# ---- 系统垃圾 ----
+Thumbs.db
+desktop.ini
+.DS_Store
