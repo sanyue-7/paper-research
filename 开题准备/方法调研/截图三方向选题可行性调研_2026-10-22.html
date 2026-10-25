@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>截图三方向选题可行性调研｜长上下文能力拓展</title>
+<style>
+:root{--ink:#172435;--muted:#56677b;--line:#dce4ec;--paper:#fff;--bg:#f2f6fa;--blue:#2457a7;--teal:#087e78;--gold:#a66705;--red:#a53d45;--pale:#eaf1fb}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.72 "Segoe UI","Microsoft YaHei",sans-serif}header{background:linear-gradient(125deg,#102c4f,#2457a7);color:#fff;padding:48px max(24px,calc((100% - 1120px)/2)) 38px}header h1{font-size:32px;line-height:1.25;margin:0 0 12px}header p{max-width:850px;color:#e2ebfa;margin:8px 0}.stamp{font-size:13px;color:#c7d7ee}main{max-width:1120px;margin:28px auto;padding:0 22px}.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:24px 27px;margin:18px 0;box-shadow:0 4px 18px #203a5610}h2{font-size:23px;margin:0 0 14px}h3{font-size:18px;margin:20px 0 8px}p{margin:8px 0}.lead{font-size:18px}.tag{display:inline-block;border-radius:999px;background:#e8eff9;color:#204e89;padding:2px 10px;font-size:13px;margin:3px}.tag.good{background:#e3f4ef;color:#09675e}.tag.warn{background:#fff0d9;color:#865200}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.tile{padding:17px;border:1px solid var(--line);border-radius:12px;background:#fbfdff}.tile h3{margin:0 0 8px}.tile strong{color:var(--blue)}table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:10px 11px}th{background:#edf3f9;color:#294567}td:first-child{font-weight:600;min-width:130px}.rating{white-space:nowrap;font-weight:700;color:#8a5a08}.callout{border-left:4px solid var(--blue);background:#f0f5fc;padding:14px 18px;margin:14px 0}.callout.warn{border-color:var(--gold);background:#fff8eb}.small{font-size:13px;color:var(--muted)}a{color:#1e5ca5;text-decoration:none}a:hover{text-decoration:underline}.flow{display:flex;align-items:stretch;gap:10px}.flow div{flex:1;background:#f3f7fb;border:1px solid var(--line);border-radius:10px;padding:12px}.flow b{display:block;color:var(--blue)}footer{max-width:1120px;margin:20px auto 45px;padding:0 22px;color:var(--muted);font-size:13px}@media(max-width:760px){.grid{grid-template-columns:1fr}.flow{display:block}.flow div{margin:8px 0}header h1{font-size:26px}table{font-size:13px}td:first-child{min-width:100px}}
+</style></head>
+<body>
+<header><div class="stamp">研究备忘录 · 2026-10-22 · 依据项目现行范围与截图三类研究聚集区</div><h1>长上下文能力拓展：截图三方向的选题可行性</h1><p>本报告按截图中的三块重新调研，重点回答：每块的模型、数据集、评估和基线是否好选，实施难度与选择复杂度如何，以及它与当前项目范围是否匹配。</p></header>
+<main>
+<section class="card"><h2>结论先行</h2><div class="callout"><b>若目标是形成可落地的硕士开题候选，第三块最容易把问题、数据和评测收敛到一个可执行闭环；第一块的免训练 KV / 稀疏注意力走廊可做小范围方法验证，但工程与资源不确定性更高；第二块的训练型长上下文扩展研究选择空间大，却与项目当前“不做 05 数据与训练实验”的范围护栏冲突。</b></div><p>这不是把三块做排行榜，也不是说第三块一定是最终题目。第三块的“评测、利用、位置偏差、推理”通常更适合作为研究问题和验证层；若只做基准复测，创新性不足。较稳妥的形态是：提出一个窄而明确的方法/诊断假设，用有限评测证明它改变了长上下文信息利用。</p><p><span class="tag">算力：未知</span><span class="tag">课题：未定</span><span class="tag">三方向：交叉聚集区，不互斥</span><span class="tag warn">方向一/二需服从项目范围护栏</span></p></section>
+
+<section class="card"><h2>先统一这次“三方向”的口径</h2><p>本次“三方向”就是用户截图所列的三块。它们是按论文和研究议题聚集形成的视角，不是互相排斥、覆盖所有工作的正式分类。</p><div class="grid"><div class="tile"><h3>① 高效注意力、KV cache 与推理基础设施</h3><p>关注注意力/KV 的计算、存储与推理成本。长上下文关联：使长输入在内存、带宽和时延约束下可运行；压缩或稀疏化也可能改变远距离信息保留。</p></div><div class="tile"><h3>② 窗口扩展、长上下文训练与模型架构</h3><p>关注模型能否接收更长序列，以及训练、位置编码或架构如何适配长序列。长上下文关联：扩展可处理长度，但长度增加不保证理解质量同步提高。</p></div><div class="tile"><h3>③ 评测、上下文利用、位置偏差与推理</h3><p>关注模型是否能找到、整合并正确推理分散在长输入里的证据。长上下文关联：直接测“能否有效利用上下文”，也可揭示长度和支持长度的差距。</p></div></div><p class="small">与项目内部的“原生窗口拓展 / 有效信息利用 / 外部记忆与检索”是两种不同分类：前者按研究文献聚类，后者按拓展的能力目标划分。一个 KV 方法可能影响有效信息利用；训练扩窗通常对应原生窗口拓展；外部检索可以支撑第三块任务，但不能据此说模型原生窗口变长。</p></section>
+
+<section class="card"><h2>面向选题的难度总览</h2><table><thead><tr><th>维度</th><th>① 注意力 / KV / 推理</th><th>② 窗口 / 训练 / 架构</th><th>③ 评测 / 利用 / 偏差 / 推理</th></tr></thead><tbody>
+<tr><td>问题收敛难度</td><td><span class="rating">高</span> 方法谱系分散：稀疏注意力、KV 淘汰/压缩、分页/调度等目标不同，需先界定效率指标与质量约束。</td><td><span class="rating">高</span> “扩到多长”与“学会用长文本”是不同问题；训练配方、位置编码、数据分布和架构改动容易混在一起。</td><td><span class="rating">中</span> 可限定为某一种失败模式（位置、干扰、跨段整合或多跳推理），但要防止退化为仅跑榜。</td></tr>
+<tr><td>模型选择</td><td><span class="rating">中高</span> 要检查架构、注意力实现、模型代码和 cache 接口兼容；同一方法在不同模型上的适用性不一定相同。</td><td><span class="rating">中高</span> 需选有可用长上下文基座、能复现短上下文基线且训练栈匹配的模型；扩窗方法可能依赖模型结构。</td><td><span class="rating">低中</span> 只做诊断时可用固定模型；若比较“能力”，至少需一个主模型与一个规模/家族对照，避免结论只适用于单模型。</td></tr>
+<tr><td>数据集选择</td><td><span class="rating">中</span> 通常复用长上下文任务集，再配合长度、预算、位置的受控变体；性能评测数据相对好找，系统负载设置要自行规范。</td><td><span class="rating">高</span> 训练数据构造、长度分布、质量与训练污染都影响结果；数据准备和训练复现容易成为主要工作量。</td><td><span class="rating">低中</span> 可从成熟基准里选小子集，或用位置/长度/干扰控制构造诊断集；需要防止题目泄漏、答案长度和模型先验混杂。</td></tr>
+<tr><td>评估方法</td><td><span class="rating">高</span> 需同时测任务质量、KV 显存/压缩率、prefill/decode 时延、吞吐或带宽；硬件和实现差异影响可比性。</td><td><span class="rating">中高</span> 需测不同长度下质量曲线、扩展前后短文本能力保持、训练成本；仅报告最大窗口长度不够。</td><td><span class="rating">低中</span> 任务指标相对现成；关键是构造受控长度/位置和配对对照，把基线知识与上下文能力分开。</td></tr>
+<tr><td>基线选择</td><td><span class="rating">中高</span> 至少 Full KV / 原始 attention，加 1–3 个同类方法；按相同 KV 预算、模型、任务和运行环境对齐。</td><td><span class="rating">高</span> 原模型、位置插值/YaRN 或公开扩展 checkpoint、代表训练配方需公平控制 token 与训练预算。</td><td><span class="rating">低中</span> 原模型/原提示、长度匹配、位置均衡、短上下文能力基线较自然；但“公平模型能力比较”仍需控制模型差异。</td></tr>
+<tr><td>复现与工程</td><td><span class="rating">高</span> kernel、cache 生命周期和推理引擎耦合强；与项目“非推理系统部署”护栏存在相邻风险。</td><td><span class="rating">很高</span> 训练资源、数据处理和多轮实验成本突出；当前项目明确不做该类实验。</td><td><span class="rating">低中</span> 主要是评测代码、提示模板、数据切片与统计；适合小规模方法验证，不必全量大跑。</td></tr>
+<tr><td>当前项目适配度</td><td><b>有限适配</b>：仅保留免训练方法走廊（Twilight / RocketKV / EntropyInfer 一类）；避开纯 attention 增量和 vLLM/SGLang 部署。成本仍需实测。</td><td><b>低（作为实验主线）</b>：训练和数据方向仅作综述引用。若选窗口扩展里不需要训练的特定方案，也要先核对是否落入已确认范围。</td><td><b>高（作为问题定义与验收）</b>：遵守“不做全量 benchmark 大跑”，以一个诊断问题、一两个基准子集和有限对照验证方法。</td></tr>
+</tbody></table></section>
+
+<section class="card"><h2>① 高效注意力、KV cache 与推理基础设施</h2><h3>怎么把方向缩成可选课题</h3><p>与当前范围相容的窄化方式是：固定模型与任务，研究<strong>训练免费的 KV cache 压缩/选择或自适应稀疏推理</strong>，重点检验在固定 cache 预算下，哪些远距离证据/多跳任务最先受损、能否用某个可解释信号减少损伤。这样可以把效率和上下文使用质量连起来，而不把题目写成单纯加速。</p><table><tbody>
+<tr><td>模型建议</td><td>首选一个可本地运行、架构和权重公开的 7B–8B instruct 模型作为主模型。Qwen3-8B 官方卡列出 32,768 原生上下文、YaRN 至 131,072；实际选择需结合可用显存、框架兼容和复现脚本。若算力不足，缩短长度/模型或只做方案验证，不能假定扩展长度一定可跑。</td></tr>
+<tr><td>数据与评测</td><td>方法验证可用 RULER 的可控合成任务（变量追踪、多键检索等）作为压力测试，再挑 LongBench / LongBench v2 的小子集观察真实任务迁移；同时记录压缩预算、准确率/任务分数、峰值显存和延迟。项目范围不支持系统部署型全套吞吐评测。</td></tr>
+<tr><td>基线</td><td>Full KV（质量上界/资源基线）；同一预算下一个直接淘汰或保留近期窗口的简单策略；再选 1–2 个可复现、免训练的同类 KV 方法（例如 H2O、SnapKV、RocketKV 候选，需核代码及模型适配）。不要把论文中不同 GPU 上的速度数字直接横比。</td></tr>
+<tr><td>主要难点</td><td>运行栈可能需要 attention/cache 内部接口；不同 GQA/MQA 结构、RoPE 实现和 Transformers 版本会带来兼容问题。压缩后性能下降既可能来自被删证据，也可能是检索分布或测评设置不适配，需通过位置/任务分层分析。</td></tr>
+<tr><td>选择复杂度判断</td><td>方法候选很多，但筛选成本高；要先选“KV 预算固定的质量保持”或“降低解码内存/延迟”作为单一主目标，避免两个贡献目标同时铺开。当前属于可保留的窄走廊，不是项目建议优先扩大的方向。</td></tr>
+</tbody></table><p><b>代表性研究：</b>H₂O（动态保留重要 KV）、StreamingLLM（注意力 sink 与滑动窗口）、RocketKV（ICML 2025，两阶段训练免费 KV 压缩）。RocketKV 的论文页明确其关注 decode 阶段 KV 体积、带宽与容量，并有公开实现；本地文献索引记录其为 ICML 2025。另有 Twilight（NeurIPS 2025 Spotlight）与 EntropyInfer（截至项目索引核验为 arXiv 预印本），使用前应按本地索引的发表状态口径引用。</p></section>
+
+<section class="card"><h2>② 窗口扩展、长上下文训练与模型架构</h2><h3>这块内部其实至少是三类，不能用一个基线覆盖</h3><div class="flow"><div><b>位置/窗口外推</b>RoPE 插值、YaRN 等；较轻路线可免训练，但扩展效果依赖模型与长度。</div><div><b>长序列继续训练</b>合成/真实长文本、指令微调与课程设计；算力和数据是主成本。</div><div><b>架构变化</b>分块、层级或多尺度表示；改动范围与训练/推理接口决定复现门槛。</div></div><table><tbody>
+<tr><td>模型建议</td><td>先选官方原生窗口和扩展方式都清楚的同一模型家族；记录原始 checkpoint 与扩展版本配置，避免拿不同训练配方模型作唯一对照。Qwen3-8B 可作为公开参考候选，但是否选它取决于任务长度、资源和架构兼容，并非预设结论。</td></tr>
+<tr><td>数据集选择</td><td>评测集容易找到（LongBench、RULER、HELMET 等），真正困难的是训练语料。LongAlign 提供长指令数据、packing/sorted batching 配方与 LongBench-Chat 评估思路；但拿到公开数据/配方并不意味着可在当前资源内复现其完整训练。</td></tr>
+<tr><td>基线</td><td>原始基座；同一基座只应用位置扩展、不做额外训练；公开的扩展 checkpoint 或公开训练 recipe；如有训练实验则控制训练 token、步数、数据和预算。避免把一个模型家族的 YaRN 结果与另一家族的续训模型当作严格对照。</td></tr>
+<tr><td>主要难点</td><td>算力未知且项目明确排除训练/数据实验，故目前只能作为文献综述、方案候选边界或后续条件变化时的备选。即便小模型 LoRA 可行，也不能把项目护栏擅自改成允许训练；需另有用户/导师决定。</td></tr>
+<tr><td>选择复杂度判断</td><td>候选技术和数据集多，表面上“可选项丰富”，实际比较矩阵复杂度最高：扩展机制、训练数据、训练预算、长度和能力保持必须一起交代。对当前阶段而言，路线筛选成本高，执行性低。</td></tr>
+</tbody></table><p><b>代表性研究：</b>YaRN（位置扩展）、LongAlign（Findings of EMNLP 2024，训练数据/配方/评估）、LongBench（ACL 2024，评测窗口扩展后的理解能力）。LongAlign 的论文摘要说明其包含长指令数据构建、packing 与 loss weighting，并评估 10k–100k 输入；这恰好体现该块的数据与训练环节负担。</p><div class="callout warn"><b>当前决策含义：</b>第二块论文可以大量阅读，支撑研究背景和解释“窗口更长不等于更会用”；但依照已确认范围，不把长上下文数据构造或继续训练设为本课题实验主线。</div></section>
+
+<section class="card"><h2>③ 评测基准、上下文利用、位置偏差与长文本推理</h2><h3>更有研究价值的切入：把“利用能力”操作化</h3><p>与“跑哪些 benchmark”相比，比较值得研究的是：当证据的长度、位置、干扰和跨段依赖受控变化时，模型表现怎样改变？例如位置偏差是否导致正确证据被忽视；压缩/检索前后多跳桥接证据是否仍完整；模型是否能遵守长文中的局部规则。可把 benchmark 当成测量工具，而不把扩大榜单当作贡献。</p><table><tbody>
+<tr><td>模型建议</td><td>使用一个公开 7B–8B 长上下文模型作为主被试模型，并明确输入模板、最大长度、生成设置；如资源允许，再用一个不同规模或家族作稳健性检查。也可以固定模型、研究方法对照，减少跨模型差异带来的解释困难。</td></tr>
+<tr><td>数据集选择</td><td>RULER：长度和任务复杂度可控，适合诊断/压力测试；LongBench：双语、多任务真实任务；LongBench v2：更难的长上下文理解与推理；HELMET：多样且有可控长度的评测。开题实验建议选一个主评测 + 一个小型外部验证，而不是全量跑完。</td></tr>
+<tr><td>基线</td><td>长度匹配的原模型/原方法；证据置于开头/中间/结尾的均衡位置条件；必要时“短上下文/仅证据”条件以估计模型短文本先验能力；再加简单检索/截断或一个候选方法作为干预基线。基线要回答具体假设，不必堆模型。</td></tr>
+<tr><td>评估指标</td><td>主任务准确率/F1/覆盖率或引用忠实度，按长度、位置、干扰强度、多跳数分层；可计算长文相对短文的性能变化、位置差异或干预收益。若用 LLM judge，需报告提示和人工抽样核验；优先可自动判定的选择题/合成任务。</td></tr>
+<tr><td>主要难点</td><td>基准并不等于构念有效：NIAH 可能过于简单；真实任务又容易掺入常识、推理和任务难度。需要一组受控诊断任务和少量真实任务交叉，解释结论适用边界。</td></tr>
+<tr><td>选择复杂度判断</td><td>数据和脚本容易获得，模型选型较简单，实验预算也较可控；困难集中在提出真正可区分的研究问题及避免“只做 benchmark evaluation”。因此“开跑容易，做成有贡献的问题不容易”。</td></tr>
+</tbody></table><p><b>代表性研究：</b>Lost in the Middle（位置敏感性与中间信息利用）；RULER（超越单一 needle recall 的可控评估）；LongBench / LongBench v2（多任务真实长上下文能力）；100-LongBench（长度可控，并尝试拆分基线知识与长上下文能力）。这些代表作说明第三块既有评测工具，也有对“如何测长上下文能力”的方法研究。</p><div class="callout"><b>与本项目的适配建议：</b>将第三块用作问题锚点与验收设计；再从项目允许的方法中引入一个窄干预（如层级组织、外部检索/记忆，或免训练 KV 走廊内的候选方法）。这能让研究既回答“何种上下文利用失败”，也检验“方法是否缓解失败”，而不触碰全量 benchmark 大跑。</div></section>
+
+<section class="card"><h2>选择时最值得先锁定的四件事</h2><table><thead><tr><th>先锁定</th><th>为什么会影响难易</th><th>建议的初始约束（暂定，供开题收敛）</th></tr></thead><tbody>
+<tr><td>研究对象</td><td>“模型能看多长”与“看了以后能否用”需要不同实验和基线。</td><td>先选择“已有窗口内分散证据的有效利用”作为可操作问题；窗口扩展作为背景/边界变量。</td></tr><tr><td>主方法类型</td><td>训练、模型架构、外部记忆和免训练 KV 的工程成本差别很大。</td><td>优先在项目允许的方法中挑一个主方法；不要一开始组合注意力、训练、检索三条路线。</td></tr><tr><td>主模型</td><td>模型上下文长度、注意力结构、显存和开源代码影响整个复现实验。</td><td>先把 Qwen3-8B 作为候选占位，核算资源后再决定；算力未知，所以目前不能承诺 128k 或训练实验。</td></tr><tr><td>评测闭环</td><td>只有现成任务分数容易变成基准复现；加入控制变量才可回答机制问题。</td><td>一个可控主集（如 RULER 子任务）+ 一个真实外部验证集（LongBench 子集），固定模型、长度梯度和有限条件。</td></tr>
+</tbody></table><p class="small">上述建议是调研阶段的暂定操作方案，不代表导师已定题、已确认算力、已选模型，也不构成新颖性判断。候选均未做最终定向撞车审计；最终题目确定后再按项目流程扫描。</p></section>
+
+<section class="card"><h2>代表性文献与权威入口</h2><ul>
+<li><a href="https://proceedings.mlr.press/v267/behnam25a.html">RocketKV: Accelerating Long-Context LLM Inference via Two-Stage KV Cache Compression</a>（ICML 2025, PMLR 267）</li>
+<li><a href="https://arxiv.org/abs/2306.14048">H₂O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models</a>（arXiv:2306.14048）</li>
+<li><a href="https://arxiv.org/abs/2309.17453">StreamingLLM: Efficient Streaming Language Models with Attention Sinks</a>（StreamingLLM, ICLR 2024）</li>
+<li><a href="https://aclanthology.org/2024.findings-emnlp.74/">LongAlign: A Recipe for Long Context Alignment of Large Language Models</a>（Findings of EMNLP 2024）</li>
+<li><a href="https://aclanthology.org/2024.acl-long.172/">LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding</a>（ACL 2024）</li>
+<li><a href="https://aclanthology.org/2025.acl-long.183/">LongBench v2</a>（ACL 2025）</li>
+<li><a href="https://aclanthology.org/2025.findings-acl.903/">100-LongBench</a>（Findings of ACL 2025）</li>
+<li><a href="https://github.com/NVIDIA/RULER">NVIDIA/RULER: What’s the Real Context Size of Your Long-Context Language Models?</a>（基准代码与任务说明）</li>
+<li><a href="https://crfm.stanford.edu/helm/long-context/latest/">HELM Long Context</a>（Stanford CRFM 基准说明）</li>
+<li><a href="https://huggingface.co/Qwen/Qwen3-8B">Qwen3-8B 官方模型卡</a>（上下文长度与架构信息，使用前复核当前卡片）</li>
+</ul><p class="small">文献出处优先依本项目的《Paper文献库板块索引_2026-09-08.md》；网页链接用于公开核对论文页面、基准和模型卡。发表状态遵守本地索引：EntropyInfer 当前按 arXiv 预印本处理；H2MT 按 arXiv 预印本处理，不能写作 ICLR 2026 收录论文。HTML 未使用“近两年论文数量最多”等无检索计数支持的定量结论。</p></section>
+
+<section class="card"><h2>给当前阶段的建议</h2><p class="lead"><b>先沿第三块把研究问题收敛，再从允许范围内挑一个方法作干预；第一块只保留免训练 KV/稀疏方法的窄候选，第二块主要作背景证据。</b></p><p>最小可选题型示例（不是定题）：在固定长上下文模型与固定资源预算下，分析某类长文本任务中的位置/干扰/多跳证据失效，并验证一个允许的方法是否能改善该失败模式；用可控基准定位机制，再以少量真实任务检验外部有效性。后续仍需依据算力确认、论文细读、方法复现条件和定向撞车扫描决定是否可行。</p></section>
+</main><footer>生成：2026-10-22｜项目状态：具体研究问题、模型、数据集与创新点仍待调研；算力未知｜本文件按用户截图中的三个研究聚集区重新组织。</footer>
+</body></html>
+

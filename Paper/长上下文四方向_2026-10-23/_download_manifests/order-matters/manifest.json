@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "generated_at": "2026-10-22T16:09:11.679Z",
+  "request": {
+    "topic": "",
+    "title": "Order Matters: Investigate the Position Bias in Multi-constraint Instruction Following",
+    "dois": [],
+    "pdf_url": "https://aclanthology.org/2025.findings-acl.646.pdf",
+    "si_requested": false,
+    "language_override": "",
+    "route_override": "",
+    "source_url": "",
+    "api_fallback_web": null,
+    "api_fallback_web_for": [],
+    "no_api_fallback_web_for": []
+  },
+  "summary": {
+    "total": 1,
+    "downloaded": 0,
+    "seconds": 60
+  },
+  "results": [
+    {
+      "title": "Order Matters: Investigate the Position Bias in Multi-constraint Instruction Following",
+      "status": "failed_after_retry",
+      "url": "https://aclanthology.org/2025.findings-acl.646.pdf",
+      "err": "TimeoutError: The operation was aborted due to timeout",
+      "si_requested": false
+    }
+  ]
+}

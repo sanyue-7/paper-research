@@ -1,0 +1,17 @@
+{
+  "project": "long-context-capability",
+  "mode": "compose",
+  "text_type": "MSc AI Dissertation Project Proposal",
+  "language": "zh",
+  "target_reader": "Supervisor and course assessors",
+  "current_round": 1,
+  "scores": [],
+  "technical_debts": [
+    "Verify QASPER v0.3 data access, evidence-to-section mapping, source-paper use conditions, and target tokenizer through the planned CPU pilot",
+    "Implement and validate the flat/native/perturbed hierarchy retrieval conditions and fixed-token packing on the validation sample",
+    "H2MT remains an optional later branch: verify implementation, training configuration, data/model licenses, and external GPU access before promising fine-tuning",
+    "Complete one targeted collision scan only after the candidate question is narrowed",
+    "Confirm final proposal language and page-count treatment"
+  ],
+  "status": "candidate screening; no method selected"
+}

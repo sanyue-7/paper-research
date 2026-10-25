@@ -2,7 +2,8 @@
 
 - **论文**：MemGPT: Towards LLMs as Operating Systems
 - **作者/机构**：Charles Packer, Sarah Wooders, Kevin Lin, Vivian Fang, Shishir G. Patil, Ion Stoica, Joseph E. Gonzalez（UC Berkeley）
-- **出处**：arXiv 2310.08560（v2，2024-02-12）；索引 v3 记「2023 arXiv（UC Berkeley）」
+- **发表状态**：**预印本·arXiv:2310.08560**（v2，2024-02-12；项目索引未列正式会议版本）。不能称为已同行评审的会议论文。
+- **本项目中的角色**：外部记忆系统的方法史/概念材料；使用其机制说明时按预印本证据标注。
 - **类型**：系统级外部记忆 / 记忆管理框架（LLM-as-OS + 虚拟上下文管理）
 - **精读来源**：本地真 PDF `Paper/02-位置编码与记忆机制/MemGPT.pdf`（13 页，fitz 提取核验）。页码以下按 PDF 页脚计。
 
@@ -36,3 +37,5 @@
 - 可挖点：记忆管理策略（何时写、何时忘）靠提示 + 告警的启发式，未经学习或优化——"能否用偏好优化/强化学习学会记忆策略"是开放口；其 DMR 跨会话记忆检索任务也近似"评测长期记忆"的雏形，可与板块 06 联动。
 
 *证据提示：本卡数值均出自 PDF 对应页（Table 1-3 / Fig 5-8），非摘要转述；PDF 为 arXiv v2（2024-02）。*
+
+出处状态补记所用技能：nature-ref-verifier、nature-academic-search；日期：2026-10-19。

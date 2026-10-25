@@ -1,0 +1,173 @@
+[
+  {
+    "file": "01_KVCacheBenchmark_2024.pdf",
+    "bytes": 1535528,
+    "sha256": "f152ea69bd32049e81efa400fce9fb5ba1520730f376108d7b4745222d6681ed",
+    "pdf_header": "%PDF-",
+    "pages": 26,
+    "text_chars": 184673,
+    "extracted_text": "extracted_text\\01_KVCacheBenchmark_2024.txt"
+  },
+  {
+    "file": "02_RocketKV_2025.pdf",
+    "bytes": 1121588,
+    "sha256": "00bae59c63774ca6bd7bd06c5f9f3976dd8a7282ad46ca6f509f7387d4f34ca7",
+    "pdf_header": "%PDF-",
+    "pages": 35,
+    "text_chars": 207781,
+    "extracted_text": "extracted_text\\02_RocketKV_2025.txt"
+  },
+  {
+    "file": "03_CommVQ_2025.pdf",
+    "bytes": 828773,
+    "sha256": "3fdf596214fff2b0bd073165cbaedb821f458bef9c36f81622722fcb99b0fd19",
+    "pdf_header": "%PDF-",
+    "pages": 15,
+    "text_chars": 75044,
+    "extracted_text": "extracted_text\\03_CommVQ_2025.txt"
+  },
+  {
+    "file": "04_SCOPE_2025.pdf",
+    "bytes": 3012351,
+    "sha256": "61351b396ffdb4cc40c73c84057a4efb7a8c653c97456aafe99b99ab0b496dd1",
+    "pdf_header": "%PDF-",
+    "pages": 16,
+    "text_chars": 83302,
+    "extracted_text": "extracted_text\\04_SCOPE_2025.txt"
+  },
+  {
+    "file": "05_SemanticIntegrity_2026.pdf",
+    "bytes": 3717666,
+    "sha256": "1e4e1ad15176a109cfc2a08b247de2be6c02a338ca3220b41c86bf947529aa34",
+    "pdf_header": "%PDF-",
+    "pages": 29,
+    "text_chars": 156421,
+    "extracted_text": "extracted_text\\05_SemanticIntegrity_2026.txt"
+  },
+  {
+    "file": "06_PitfallsKVCache_2026.pdf",
+    "bytes": 587004,
+    "sha256": "5666b607c8c6dd614aa2366119fed9133deb04afa12c9918ec1e18adfbcdc87e",
+    "pdf_header": "%PDF-",
+    "pages": 24,
+    "text_chars": 122202,
+    "extracted_text": "extracted_text\\06_PitfallsKVCache_2026.txt"
+  },
+  {
+    "file": "07_LongRoPE_2024.pdf",
+    "bytes": 1149782,
+    "sha256": "f9ca6b1c19316ac5dbaadebf2735a5edded35b5e76b61908a4f01d85669b5f0e",
+    "pdf_header": "%PDF-",
+    "pages": 14,
+    "text_chars": 87019,
+    "extracted_text": "extracted_text\\07_LongRoPE_2024.txt"
+  },
+  {
+    "file": "08_LongLoRA_2024.pdf",
+    "bytes": 1168720,
+    "sha256": "e8bcde584c3322ae5bc75dc1406404ba73d324b387d532668f2e114819646d04",
+    "pdf_header": "%PDF-",
+    "pages": 19,
+    "text_chars": 81468,
+    "extracted_text": "extracted_text\\08_LongLoRA_2024.txt"
+  },
+  {
+    "file": "09_LongAlign_2024.pdf",
+    "bytes": 1095366,
+    "sha256": "cbb21ed7fcb2635968c3d6a7c82f4ba25febed66ea0849cbdd7851dfa6ca4be6",
+    "pdf_header": "%PDF-",
+    "pages": 20,
+    "text_chars": 98811,
+    "extracted_text": "extracted_text\\09_LongAlign_2024.txt"
+  },
+  {
+    "file": "10_LongGen_2025.pdf",
+    "bytes": 1319588,
+    "sha256": "1269b7a76dd61fc555dbdfc5821e5862089c3ed6a6f948932d2cf7726b7ac448",
+    "pdf_header": "%PDF-",
+    "pages": 14,
+    "text_chars": 55173,
+    "extracted_text": "extracted_text\\10_LongGen_2025.txt"
+  },
+  {
+    "file": "11_HowToTrainLongContext_2025.pdf",
+    "bytes": 442362,
+    "sha256": "6ab4ead61ed0de9366143f1752cb2d95af3b0d45c9b4380d4f5eddb51e4b85bc",
+    "pdf_header": "%PDF-",
+    "pages": 24,
+    "text_chars": 122850,
+    "extracted_text": "extracted_text\\11_HowToTrainLongContext_2025.txt"
+  },
+  {
+    "file": "12_E2LLM_2025.pdf",
+    "bytes": 658005,
+    "sha256": "b560cd26f85aaae090a5efbd49955b51a89f07a758385d7e501942a334f9fb33",
+    "pdf_header": "%PDF-",
+    "pages": 30,
+    "text_chars": 169004,
+    "extracted_text": "extracted_text\\12_E2LLM_2025.txt"
+  },
+  {
+    "file": "13_LostInTheMiddle_2024.pdf",
+    "bytes": 2609413,
+    "sha256": "f37f6fabe0fe0d8c73b67579cd115dbf14e282cfb7b7af655ae8109638402c9b",
+    "pdf_header": "%PDF-",
+    "pages": 17,
+    "text_chars": 74158,
+    "extracted_text": "extracted_text\\13_LostInTheMiddle_2024.txt"
+  },
+  {
+    "file": "14_AdaLEval_2024.pdf",
+    "bytes": 589955,
+    "sha256": "c7b5a8e38b022d17f5ff0c880385c6762076e06d7b6986a736323760f4a8c3dd",
+    "pdf_header": "%PDF-",
+    "pages": 13,
+    "text_chars": 70524,
+    "extracted_text": "extracted_text\\14_AdaLEval_2024.txt"
+  },
+  {
+    "file": "15_M4LE_2024.pdf",
+    "bytes": 1804332,
+    "sha256": "4276d88cbb5fa5af9f218e9383a0d72457fb878de82dc375d30161eb53fe8cd3",
+    "pdf_header": "%PDF-",
+    "pages": 25,
+    "text_chars": 132503,
+    "extracted_text": "extracted_text\\15_M4LE_2024.txt"
+  },
+  {
+    "file": "16_HELMET_2025.pdf",
+    "bytes": 1876206,
+    "sha256": "f27a817e91ff70d44c0d973211341daa8eaf623379be8921bd4647437bd2414c",
+    "pdf_header": "%PDF-",
+    "pages": 52,
+    "text_chars": 286712,
+    "extracted_text": "extracted_text\\16_HELMET_2025.txt"
+  },
+  {
+    "file": "17_NoLiMa_2025.pdf",
+    "bytes": 637289,
+    "sha256": "133e9ea0f8735efaf36243dd95800774f241ead176f4d1c2ec4bb9fef24c3e42",
+    "pdf_header": "%PDF-",
+    "pages": 17,
+    "text_chars": 104927,
+    "extracted_text": "extracted_text\\17_NoLiMa_2025.txt"
+  },
+  {
+    "file": "18_LongBenchV2_2025.pdf",
+    "bytes": 10314775,
+    "sha256": "cb8c8a4de3dbc2d7bd8fc2586e502c45b5dc424c2a062ca9a8e02c55e0f6a46d",
+    "pdf_header": "%PDF-",
+    "pages": 26,
+    "text_chars": 108840,
+    "extracted_text": "extracted_text\\18_LongBenchV2_2025.txt"
+  },
+  {
+    "file": "19_100LongBench_2025.pdf",
+    "bytes": 621874,
+    "sha256": "b0869d21647c01c4118cdb9d3ed0ee01f553bc9e3bac08e09c2583e90f11687c",
+    "pdf_header": "%PDF-",
+    "pages": 17,
+    "text_chars": 113141,
+    "extracted_text": "extracted_text\\19_100LongBench_2025.txt"
+  }
+]

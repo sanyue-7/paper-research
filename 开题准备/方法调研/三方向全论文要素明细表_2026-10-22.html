@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>长上下文三方向：全部已检索论文的实验要素明细</title>
+<style>
+:root{--ink:#1b2b3e;--muted:#5d6b7b;--line:#d8e1eb;--blue:#245d9f;--navy:#152c47;--pale:#edf4fb;--gold:#8a5b13;--green:#24644a}
+*{box-sizing:border-box}body{margin:0;background:#f2f5f9;color:var(--ink);font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif}
+header{background:linear-gradient(120deg,#142b46,#2d66a8);color:#fff;padding:38px max(22px,calc((100% - 1280px)/2))}
+header h1{font-size:30px;line-height:1.3;margin:8px 0 10px}header p{max-width:1000px;color:#e2eaf5;margin:6px 0}.meta{font-size:13px;color:#ccdaeb}
+main{max-width:1320px;margin:22px auto;padding:0 20px}.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:16px 0;box-shadow:0 5px 18px #2443630b}
+h2{font-size:22px;margin:0 0 9px}h3{font-size:18px;margin:17px 0 8px}p{margin:7px 0}
+a{color:#205da5;text-decoration:none}a:hover{text-decoration:underline}.note{background:var(--pale);border-left:4px solid var(--blue);padding:12px 15px;margin:12px 0}.warn{background:#fff8eb;border-left-color:var(--gold)}
+.nav{display:flex;gap:9px;flex-wrap:wrap;margin-top:13px}.nav a{background:#ffffff1c;color:#fff;border:1px solid #ffffff35;border-radius:20px;padding:5px 11px;font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(120px,1fr));gap:10px;margin:14px 0}.stat{background:#f5f8fc;border:1px solid var(--line);border-radius:10px;padding:10px 12px}.stat b{display:block;font-size:20px;color:var(--blue)}
+table{width:100%;border-collapse:collapse;margin:10px 0 16px;font-size:13px;table-layout:fixed}
+th,td{border:1px solid var(--line);padding:9px 10px;vertical-align:top;text-align:left;overflow-wrap:anywhere}
+th{background:#eaf1f8;color:#26496d;position:sticky;top:0;z-index:1}
+th:nth-child(1){width:17%}th:nth-child(2){width:18%}th:nth-child(3){width:20%}th:nth-child(4){width:21%}th:nth-child(5){width:24%}
+.paper-title{font-weight:700;font-size:14px;display:block;margin-bottom:5px}.venue{display:inline-block;background:#eef2f6;color:#44586d;border-radius:10px;padding:1px 7px;font-size:11px;margin-bottom:5px}
+.dim{font-weight:700;color:#334e6b}.unknown{color:#80570e;background:#fff8e8;border-radius:4px;padding:1px 3px}.small{font-size:12px;color:var(--muted)}
+ul{padding-left:18px;margin:4px 0}li{margin:3px 0}.direction{scroll-margin-top:12px}.count{color:var(--green);font-size:13px;font-weight:650}
+footer{max-width:1320px;margin:20px auto 36px;padding:0 20px;color:var(--muted);font-size:12px}
+@media(max-width:850px){.stats{grid-template-columns:repeat(2,1fr)}table{display:block;overflow-x:auto;min-width:850px}.box{padding:17px}}
+</style></head>
+<body>
+<header><div class="meta">独立文献检索结果展开 · 2026-10-22</div>
+<h1>长上下文三方向：全部已检索论文的实验要素</h1>
+<p>把上一份报告中列出的 19 篇论文逐篇展开，按模型、数据集/训练数据、评估方法、基线四个维度整理。链接优先指向正式会议论文集、期刊或官方论文 PDF。</p>
+<div class="nav"><a href="#scope">检索与口径</a><a href="#d1">方向一 · 效率与 KV cache</a><a href="#d2">方向二 · 窗口扩展与训练</a><a href="#d3">方向三 · 基准与上下文利用</a></div>
+</header>
+<main>
+<section class="box" id="scope"><h2>阅读这张表的口径</h2>
+<div class="stats"><div class="stat"><b>19 篇</b>已检索论文</div><div class="stat"><b>6 篇</b>方向一</div><div class="stat"><b>6 篇</b>方向二</div><div class="stat"><b>7 篇</b>方向三</div></div>
+<p>这里的“全部”指上一份报告中已经纳入的 19 篇，不代表长上下文领域的穷尽式系统综述。纳入范围是 2024–2026 年公开的正式论文集/期刊论文；Findings 论文明确标成 Findings，TACL 标成期刊。模型/数据集/评估/基线均按单篇论文呈现。</p>
+<div class="note"><b>列项说明：</b>“数据集/训练数据”同时列论文使用的训练语料和评测数据，并区分两者；“基线”只记录作者明确比较或用于诊断的参照条件。若正式摘要/出版页没有给出细节，标注“需全文/附录复核”，不据此推断。</div>
+<div class="note warn"><b>读表注意：</b>Benchmark 论文的“基线”常是短上下文、随机猜测、人类表现或被测模型组，并不总是一个算法。方向一的系统论文还需要同硬件、同输入/输出长度下复核延迟和显存；论文摘要中的硬件指标不能直接横向比较。</div>
+<p class="small">出处范围按本轮独立检索结果整理；未把本地已有论文库当作候选来源。每个方向的四个维度均有至少两篇不同论文的具体证据；字段缺漏仅指对应单篇未从出版页/摘要中确认，不影响其他论文对该维度的证据覆盖。</p>
+</section>
+
+<section class="box direction" id="d1"><h2>方向一｜高效注意力、KV cache 与推理基础设施 <span class="count">6 篇</span></h2>
+<p>这一组覆盖 KV 淘汰/稀疏化、量化、prefill 与 decode 阶段压缩，以及压缩对指令遵循和推理质量的副作用。</p>
+<table><thead><tr><th>论文与发表来源</th><th>模型</th><th>数据集 / 训练数据</th><th>评估方法</th><th>基线 / 比较条件</th></tr></thead><tbody>
+<tr><td><a class="paper-title" href="https://aclanthology.org/2024.findings-emnlp.266/">KV Cache Compression, But What Must We Give in Return? A Comprehensive Benchmark of Long Context Capable Approaches</a><span class="venue">Findings EMNLP 2024</span></td><td>Llama-3-8B、Mistral-7B-v0.2-Instruct 等 decoder LLM；同时纳入 RWKV、Mamba 等长序列架构。</td><td>LongBench 及论文统一评测中的 7 类长上下文任务；训练语料不是该 benchmark 的重点。</td><td>统一环境比较不同效率路线；同时查看任务质量、上下文长度、压缩/资源收益。具体子任务按论文表格。</td><td>十余种方法横向对照，涵盖 H2O、StreamingLLM、InfLLM、LLMLingua2、KIVI 等路线；未压缩/原模型作为质量参照。</td></tr>
+<tr><td><a class="paper-title" href="https://proceedings.mlr.press/v267/behnam25a.html">RocketKV: Accelerating Long-Context LLM Inference via Two-Stage KV Cache Compression</a><span class="venue">ICML 2025</span></td><td><span class="unknown">出版页摘要未列实验模型的完整清单；需查官方全文/代码配置。</span></td><td>摘要称在多种长上下文任务上评估；<span class="unknown">摘要页未列出各 benchmark 名称，需全文复核。</span></td><td>准确率/任务质量，并测 KV 压缩率、decode 端到端速度、峰值显存；报告 A100 上系统指标。</td><td>Full KV cache；多轮场景还比较其他已有方法及 oracle top-k attention。</td></tr>
+<tr><td><a class="paper-title" href="https://proceedings.mlr.press/v267/li25du.html">CommVQ: Commutative Vector Quantization for KV Cache Compression</a><span class="venue">ICML 2025</span></td><td>摘要明确 LLaMA-3.1-8B；官方材料也列出其 128K 单卡验证。全文中的扩展模型请以论文表格为准。</td><td>LongBench、InfiniteBench、NIAH 与 GSM8K；使用训练得到的量化 codebook，论文具体 codebook 训练样本来源需全文复核。</td><td>任务准确率/质量、KV cache 占用和量化 bit 数；同时报告低 bit 量化下的质量变化。</td><td>与现有 KV cache 量化方法比较；全文明确比较表中的方法名需查论文实验表。官方摘要概括为 SOTA KV quantization methods。</td></tr>
+<tr><td><a class="paper-title" href="https://aclanthology.org/2025.acl-long.529/">SCOPE: Optimizing Key-Value Cache Compression in Long-context Generation</a><span class="venue">ACL 2025</span></td><td>Llama-3.1-8B-Instruct、Mistral-7B-Instruct-v0.3（论文实验）。</td><td>LongGenBench 和 ∞Bench；主要针对长输入、长输出生成，不是训练数据论文。</td><td>长生成任务质量；显存占用/传输开销；验证 prefill 与 decode 分开压缩的效果及可插拔性。</td><td>Full KV cache，并与 prefill-only / 既有压缩策略对照；包括 H2O、PyramidInfer 等方案，并测试接入 SnapKV/PyramidKV 等 prefill 方法。</td></tr>
+<tr><td><a class="paper-title" href="https://proceedings.mlr.press/v306/liu26dz.html">Semantic Integrity Matters: Benchmarking and Preserving High-Density Reasoning in KV Cache Compression</a><span class="venue">ICML 2026</span></td><td>DeepSeek-R1（摘要明确）；ShotKV 为提出的方法。其他被测模型需核对全文。</td><td>作者提出 KVFundaBench；覆盖稀疏检索与高密度推理场景，并评估长上下文生成、文档 QA。细分任务列表需看 benchmark 附表。</td><td>压缩后任务准确率、CoT 语义链保留、长生成和文档 QA；并报告相对 Full Cache 的时延变化。</td><td>Full KV cache；并在不同压缩强度/已有 KV 方法上分析退化。摘要没有逐一列出外部基线名称。</td></tr>
+<tr><td><a class="paper-title" href="https://aclanthology.org/2026.acl-long.1926/">The Pitfalls of KV Cache Compression</a><span class="venue">ACL 2026 Long Papers</span></td><td>Llama 3.1 8B、Qwen2.5 14B。</td><td>IFEval；多指令 prompt，另以 system prompt leakage 作案例。</td><td>测压缩下指令遵循、不同指令位置的退化、泄漏；分析压缩方法、指令顺序和 KV 淘汰偏差。</td><td>五种压缩策略互比：StreamingLLM、SnapKV、TOVA、H2O、K-Norm；未压缩缓存作为参照条件。</td></tr>
+</tbody></table></section>
+
+<section class="box direction" id="d2"><h2>方向二｜窗口扩展、长上下文训练与模型架构 <span class="count">6 篇</span></h2>
+<p>这组包含位置插值/外推、长上下文监督微调、持续训练配方，以及把效率结构融入上下文扩展的研究。数据成本与训练成本应分开估算。</p>
+<table><thead><tr><th>论文与发表来源</th><th>模型</th><th>数据集 / 训练数据</th><th>评估方法</th><th>基线 / 比较条件</th></tr></thead><tbody>
+<tr><td><a class="paper-title" href="https://proceedings.mlr.press/v235/ding24i.html">LongRoPE: Extending LLM Context Window Beyond 2 Million Tokens</a><span class="venue">ICML 2024</span></td><td>LLaMA-2-7B、Mistral-7B（扩展到超长窗口）。</td><td>PG-19、Proof-Pile 用于长上下文 perplexity；另做 passkey 检索。位置扩展训练文本细节以论文全文为准。</td><td>4K–256K 等长度 perplexity、passkey retrieval；并检查原生短上下文能力是否保持。</td><td>Position Interpolation、NTK-aware scaling、YaRN、LongLoRA 等位置/扩展方法，以及未扩展底座。</td></tr>
+<tr><td><a class="paper-title" href="https://proceedings.iclr.cc/paper_files/paper/2024/hash/211ab571cc9f3802afa6ffff52ae3e5b-Abstract-Conference.html">LongLoRA: Efficient Fine-Tuning of Long-Context Large Language Models</a><span class="venue">ICLR 2024</span></td><td>LLaMA-2 7B、13B、70B；论文展示 7B 长上下文微调及 70B 扩展。</td><td>LongAlpaca 长指令跟随数据；公开版本 LongAlpaca-12k/16k。训练数据由多种长文本指令任务构成。</td><td>LongBench、L-Eval；开放式任务也用 GPT-4 评审/胜率；考察长输入任务质量与微调效率。</td><td>普通 LoRA/全参数微调和 dense global attention；并与 LongChat、LongAlpaca 等长上下文模型比较。</td></tr>
+<tr><td><a class="paper-title" href="https://aclanthology.org/2024.findings-emnlp.74/">LongAlign: A Recipe for Long Context Alignment of Large Language Models</a><span class="venue">Findings EMNLP 2024</span></td><td>ChatGLM3-6B-64K、LLaMA-2-7B/13B 长上下文版本。</td><td>LongAlign-10k：Self-Instruct 构造的长指令；同时比较 LongAlpaca-12k。覆盖多来源长文任务。</td><td>LongBench-Chat（10K–100K 长度指令遵循）、LongBench 和通用短任务；LongBench-Chat 使用 GPT-4 评估并做人工一致性核验。</td><td>LongAlpaca-12k；LongAlign 数据规模消融（0k/5k/10k/20k）；以及不同 packing、排序 batching、loss weighting 配置。</td></tr>
+<tr><td><a class="paper-title" href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/127a649ea9ae2df15e903a91352cfd3a-Abstract-Conference.html">A Little Goes a Long Way: Efficient Long Context Training and Inference with Partial Contexts (LongGen)</a><span class="venue">ICLR 2025</span></td><td>LLaMA-2 7B、70B。</td><td>约 5B token 长上下文训练数据；公开论文描述将 SlimPajama 短文拼接到 128K 序列。另测 NIAH、BABILong、RULER；短上下文用 MMLU、Math、BBH。</td><td>长上下文检索/推理质量；训练速度、prefill/decode 速度和 KV cache 内存；同时看短上下文能力。</td><td>Full-attention 长上下文模型；以及在 full-attention 模型上叠加的 KV-cache reduction 方法。</td></tr>
+<tr><td><a class="paper-title" href="https://aclanthology.org/2025.acl-long.366/">How to Train Long-Context Language Models (Effectively)</a><span class="venue">ACL 2025</span></td><td>ProLong-8B，以 Llama-3 初始化；对照 Llama-3.1-8B-Instruct。</td><td>持续训练混合代码仓库、书籍与高质量短文本；ProLong 使用 40B tokens。SFT 结果显示短指令数据也可有效迁移。</td><td>在 SFT 后测多个长上下文下游任务，而非只看 perplexity/NIAH；测长度外推并检查短上下文能力。</td><td>Llama-3 基座及 Llama-3.1-8B-Instruct；不同数据配比、训练序列长度、位置外推与 SFT 配方消融。</td></tr>
+<tr><td><a class="paper-title" href="https://aclanthology.org/2025.emnlp-main.970/">E2LLM: Encoder Elongated Large Language Models for Long-Context Understanding and Reasoning</a><span class="venue">EMNLP 2025</span></td><td>编码器 + adapter + Qwen2.5-7B-Instruct decoder；论文具体 encoder checkpoint 需按全文配置表复核。</td><td>约 13K SFT 样本，来自 QMSum、GovReport、Quality、NarrativeQA、TriviaQA 等；评测含 LongBench v2。</td><td>长文摘要、QA、理解/推理；LongBench v2 准确率；并比较推理时间/效率。</td><td>论文称优于 8 个 SOTA baselines；明确包含原始 Qwen2.5-7B-Instruct 与微调版本，其他方法名需核对实验表。</td></tr>
+</tbody></table></section>
+
+<section class="box direction" id="d3"><h2>方向三｜评测基准、上下文利用、位置偏差与长文本推理 <span class="count">7 篇</span></h2>
+<p>这组更适合先做可控诊断：把上下文长度、证据位置、词面重叠、任务类型或推理预算作为变量，观察模型如何使用上下文。</p>
+<table><thead><tr><th>论文与发表来源</th><th>模型</th><th>数据集 / 训练数据</th><th>评估方法</th><th>基线 / 比较条件</th></tr></thead><tbody>
+<tr><td><a class="paper-title" href="https://aclanthology.org/2024.tacl-1.9/">Lost in the Middle: How Language Models Use Long Contexts</a><span class="venue">TACL 2024 · 期刊</span></td><td>GPT-3.5-Turbo、Claude-1.3、MPT-30B-Instruct、LongChat-13B 等，另有模型变体。</td><td>NaturalQuestions-Open 多文档 QA；合成 key-value retrieval；用 Wikipedia 段落和检索出的 distractor documents 构造上下文。</td><td>固定问题与证据，移动答案证据位置（开头/中间/末尾），并改变文档数量；以 QA 准确率及位置曲线观察 U 型退化。</td><td>证据最佳位置与最差位置对比；不同文档数量；闭卷/无证据条件与包含证据的输入相对照。</td></tr>
+<tr><td><a class="paper-title" href="https://aclanthology.org/2024.naacl-long.205/">Ada-LEval: Evaluating Long-Context LLMs with Length-Adaptable Benchmarks</a><span class="venue">NAACL 2024</span></td><td>4 个闭源 API 模型和 6 个开源模型；包括 GPT-4-Turbo、Claude、LongChat、ChatGLM、Vicuna、InternLM 等。</td><td>TSort 与 BestAnswer 两个子集；可控制输入长度，最高约 128K tokens。</td><td>按不同长度档测排序/最佳答案选择表现，绘制长度退化曲线。</td><td>随机猜测；模型间及不同长度区间的比较。不是单一算法改进论文。</td></tr>
+<tr><td><a class="paper-title" href="https://aclanthology.org/2024.acl-long.832/">M⁴LE: A Multi-Ability Multi-Range Multi-Task Multi-Domain Long-Context Evaluation Benchmark</a><span class="venue">ACL 2024</span></td><td>11 个有代表性的 LLM；包括不同位置编码/长序列微调路线，名称详见论文模型表。</td><td>36 个 NLP 数据集、11 类任务、12 个领域；自动构造成 1K–8K 长度样本。</td><td>测五类长上下文能力：单/多相关片段、显式/语义线索和全局理解；按长度和任务类别分别评分。</td><td>位置插值微调模型与 NTK-aware scaling 等位置扩展模型对照；短序列原任务数据作构造来源参照。</td></tr>
+<tr><td><a class="paper-title" href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/f5332c8273d02729730a9c24dec2135e-Abstract-Conference.html">HELMET: How to Evaluate Long-Context Language Models Effectively and Thoroughly</a><span class="venue">ICLR 2025</span></td><td>主文研究 59 个长上下文模型，覆盖 GPT/Claude/Gemini 与 Llama、Mistral、Phi、Qwen 等模型族及不同架构。</td><td>七类应用导向任务；可控输入长度至 128K；含 RAG、QA、摘要、长 ICL 等任务类别（各子集见论文/官方 benchmark）。</td><td>结合 few-shot prompting、长度可控评测和 model-based evaluation；关注类别排名一致性及任务间相关性。</td><td>与常见 NIAH 合成测试及已有基准评估方式比较；用不同任务类别互证，不以单一 NIAH 分数作为能力代理。</td></tr>
+<tr><td><a class="paper-title" href="https://proceedings.mlr.press/v267/modarressi25a.html">NoLiMa: Long-Context Evaluation Beyond Literal Matching</a><span class="venue">ICML 2025</span></td><td>13 个声称支持至少 128K context 的 LLM；摘要特别讨论 GPT-4o。</td><td>NoLiMa 新 benchmark：needle 与问题的字面重叠很低，需要建立潜在关联；覆盖 128K 至 1M 声称窗口的模型设置。</td><td>检索准确率随上下文长度变化；比较短上下文（<1K）基准与长上下文表现，并分析 CoT/推理模型是否缓解下降。</td><td>短上下文成绩作为模型自身能力基线；字面重叠较高的传统 NIAH 设定作为任务构造参照。</td></tr>
+<tr><td><a class="paper-title" href="https://aclanthology.org/2025.acl-long.183/">LongBench v2: Towards Deeper Understanding and Reasoning on Realistic Long-Context Multitasks</a><span class="venue">ACL 2025</span></td><td>广泛比较闭源/开源模型；论文举例最佳直接作答模型与 o1-preview（长推理）。</td><td>503 道人工构造选择题，约 8K–2M words；六类任务：单文档 QA、多文档 QA、长 ICL、长对话历史、代码库理解、长结构化数据理解。</td><td>选择题准确率；比较不同长度、任务类别和推理模式。另有专家人工成绩。</td><td>随机猜测、近 100 位领域专家的人类表现、直接作答与 o1-preview 长推理结果。</td></tr>
+<tr><td><a class="paper-title" href="https://aclanthology.org/2025.findings-acl.903/">100-LongBench: Are De Facto Long-Context Benchmarks Literally Evaluating Long-Context Ability?</a><span class="venue">Findings ACL 2025</span></td><td>多种长上下文模型；具体模型清单见官方论文的实验表/附录。</td><td>长度可控、反映真实任务的 benchmark；论文按不同长度生成/评测样本，不限于固定长度数据集。</td><td>用 LongScore 将短上下文基础能力与长上下文能力变化分开，并观察不同输入长度的表现曲线。</td><td>传统 LongBench 等固定长度评测与未拆分基线能力的常见总分；同模型短上下文分数作为参照。</td></tr>
+</tbody></table>
+</section>
+<section class="box"><h2>这份明细支持的初步判断</h2>
+<ul>
+<li><b>方向一：</b>实验要素丰富，但系统结果容易受 GPU、kernel 和框架实现影响；若算力/实现条件有限，可先做固定模型、固定预算、固定硬件下的质量与显存分析。</li>
+<li><b>方向二：</b>论文对模型和数据给出不少可复用实例，但训练 token、上下文长度、数据配比和算力会同时影响结果，复现选择复杂度最高。</li>
+<li><b>方向三：</b>现成基准和长度/位置控制较多，可先做小范围诊断；创新性判断需要对照已有 benchmark 的构念、控制变量和指标，单纯换模型跑分不够。</li>
+</ul>
+<div class="note warn"><b>下一步使用建议：</b>先从每个方向选 1–2 篇做全文精读，再根据选题将“摘要级已知”补成“全文表格级已核实”，尤其是 RocketKV 的具体模型/任务清单、E2LLM 的 8 个 baseline 名称、100-LongBench 的完整模型表。此处将未核实项公开标出，避免把摘要之外的信息写成已确认事实。</div>
+<p class="small">本表用于比较研究要素与选择复杂度，不是排名或最终选题结论；已列的模型、数据、评估和基线均以链接所指的论文/官方页面为准。</p></section>
+</main>
+<footer>检索与整理：Nature Academic Search 文献检索流程；优先使用 ACL Anthology、PMLR、ICLR Proceedings 等正式论文来源。日期：2026-10-22。</footer>
+</body></html>

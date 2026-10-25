@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>长上下文能力拓展：三类方向的选题可行性调研</title>
+  <style>
+    :root{--ink:#18252b;--muted:#53646b;--paper:#f4f3ed;--card:#fffefa;--line:#d8ded8;--teal:#14665d;--teal-soft:#e1f0e9;--amber:#8b5b14;--amber-soft:#f8efd9;--coral:#9a4835;--coral-soft:#f7e8e2;--navy:#233e55;--shadow:0 12px 35px rgba(22,42,46,.08)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:#0a443e}header{background:#183b3a;color:#f7faf6;padding:52px max(24px,calc((100% - 1180px)/2)) 42px;position:relative;overflow:hidden}header:after{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(255,255,255,.12);border-radius:50%;right:-70px;top:-230px;box-shadow:0 0 0 48px rgba(255,255,255,.04),0 0 0 98px rgba(255,255,255,.03)}.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.76rem;color:#b7d6ca;font-weight:700}.hero{max-width:1180px;margin:auto;position:relative;z-index:1}h1{font-size:clamp(2rem,4vw,3.4rem);line-height:1.13;max-width:900px;margin:12px 0 16px;letter-spacing:-.035em}.subtitle{max-width:790px;color:#d4e2db;font-size:1.08rem;margin:0}.stamp{display:inline-flex;gap:9px;align-items:center;margin-top:24px;color:#e5efe9;border:1px solid rgba(255,255,255,.25);border-radius:99px;padding:6px 13px;font-size:.84rem}.dot{width:8px;height:8px;border-radius:50%;background:#b6d77d}nav{position:sticky;top:0;z-index:10;background:rgba(244,243,237,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}nav .inner{max-width:1180px;margin:auto;display:flex;gap:6px;padding:10px 18px;overflow:auto}nav a{white-space:nowrap;color:var(--muted);font-size:.87rem;text-decoration:none;padding:7px 12px;border-radius:99px}nav a:hover{background:var(--teal-soft);color:var(--teal)}main{max-width:1180px;margin:32px auto 80px;padding:0 20px}.lead{display:grid;grid-template-columns:1.35fr .65fr;gap:18px;margin-bottom:22px}.panel,.direction,.source-panel{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.panel{padding:24px}.panel h2,.section-head h2{margin:0 0 10px;letter-spacing:-.02em}.panel p{margin:8px 0;color:var(--muted)}.callout{border-left:4px solid var(--teal);background:#edf4ef;padding:14px 16px;border-radius:0 12px 12px 0;margin-top:15px}.callout strong{color:#174e47}.scope{background:#253e50;color:#f3f5f0}.scope p{color:#d5e1e5}.scope ul{padding-left:20px;margin:10px 0 0}.scope li{margin:6px 0}.section-head{margin:42px 0 16px;display:flex;align-items:end;justify-content:space-between;gap:16px}.section-head p{color:var(--muted);margin:0;max-width:620px}.kicker{font-size:.77rem;text-transform:uppercase;letter-spacing:.1em;color:var(--teal);font-weight:800}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.direction{padding:22px;position:relative;overflow:hidden}.direction:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--teal)}.direction:nth-child(2):before{background:#b68128}.direction:nth-child(3):before{background:#b05e47}.direction h3{font-size:1.23rem;margin:5px 0 8px}.direction p{color:var(--muted);margin:0 0 12px}.pill{display:inline-block;border-radius:99px;background:#edf0eb;padding:4px 9px;font-size:.76rem;color:#44544c;margin:2px 4px 2px 0}.pill.high{background:var(--coral-soft);color:var(--coral)}.pill.mid{background:var(--amber-soft);color:var(--amber)}.pill.low{background:var(--teal-soft);color:var(--teal)}.micro{font-size:.87rem;color:var(--muted)}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:15px;background:var(--card);box-shadow:var(--shadow)}table{border-collapse:collapse;width:100%;min-width:880px}th,td{text-align:left;vertical-align:top;padding:14px 15px;border-bottom:1px solid var(--line)}th{background:#e9eee8;color:#36534d;font-size:.83rem;letter-spacing:.02em;position:sticky;top:0}td{font-size:.92rem}tr:last-child td{border-bottom:0}td:first-child{font-weight:750;width:18%;color:#243c3b}.difficulty{white-space:nowrap;font-weight:700}.difficulty.high{color:var(--coral)}.difficulty.mid{color:var(--amber)}.difficulty.low{color:var(--teal)}.detail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.detail{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:20px}.detail h3{margin:0 0 5px}.detail h4{font-size:.81rem;text-transform:uppercase;letter-spacing:.06em;color:var(--teal);margin:19px 0 4px}.detail p,.detail li{font-size:.91rem;color:var(--muted)}.detail ul{margin:5px 0;padding-left:19px}.detail li{margin:4px 0}.recommend{background:linear-gradient(135deg,#e5f0e8,#f5f4e9);border:1px solid #cbdccf;border-radius:18px;padding:22px 24px;margin-top:20px}.recommend h3{margin:0 0 8px}.recommend p{margin:7px 0;color:#40534c}.model-box{display:grid;grid-template-columns:1fr 1fr;gap:16px}.model-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:19px}.model-card h3{margin:0 0 8px}.model-card p{margin:6px 0;color:var(--muted);font-size:.92rem}.note{font-size:.84rem;color:var(--muted);background:#f0f1ec;border-radius:12px;padding:12px 14px;margin-top:15px}.source-panel{padding:22px;margin-top:16px}.source-panel h3{margin:0 0 10px}.source-list{display:grid;grid-template-columns:1fr 1fr;gap:10px 28px;padding-left:22px}.source-list li{padding:2px 0;color:var(--muted);font-size:.9rem}.source-list .tag{font-size:.72rem;color:#65746e}.footer{color:var(--muted);font-size:.84rem;margin-top:28px;border-top:1px solid var(--line);padding-top:16px}.badge{font-size:.73rem;color:#36534d;background:#eaf0ea;border-radius:6px;padding:3px 7px;margin-left:5px}.jump{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.jump a{font-size:.84rem;padding:7px 11px;border:1px solid var(--line);border-radius:99px;text-decoration:none;background:#fff}
+    @media(max-width:850px){.lead,.grid3,.detail-grid{grid-template-columns:1fr}.model-box{grid-template-columns:1fr}.source-list{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:6px}header{padding-top:38px;padding-bottom:34px}main{margin-top:20px}}
+    @media print{body{background:white}.panel,.direction,.source-panel,.table-wrap{box-shadow:none}nav{position:static}header{background:#183b3a!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}a{color:inherit}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="hero">
+    <div class="eyebrow">Long Context Capability Expansion · Feasibility Review</div>
+    <h1>三类长上下文方向<br>选题可行性调研</h1>
+    <p class="subtitle">重点不是把方法放进同一场实验里比输赢，而是判断每类方向的选型空间、数据与评估成熟度、基线难度、资源风险，以及能否在开题周期内收敛为一个清楚的问题。</p>
+    <div class="stamp"><span class="dot"></span>核对日期：2026-10-22　·　状态：候选调研，未定题</div>
+  </div>
+</header>
+<nav><div class="inner">
+  <a href="#summary">结论摘要</a><a href="#matrix">难度总览</a><a href="#models">模型选择</a><a href="#d1">方向一</a><a href="#d2">方向二</a><a href="#d3">方向三</a><a href="#decision">怎么收敛</a><a href="#sources">来源</a>
+</div></nav>
+<main>
+  <section id="summary" class="lead">
+    <div class="panel">
+      <div class="kicker">先给结论</div>
+      <h2>三个方向都能研究，选题难点各不相同</h2>
+      <p><b>原生窗口拓展</b>的难点在模型配置、长度外推与算力；<b>有效信息利用</b>的难点在把“用对了上下文”定义成可靠、可重复的评测；<b>外部记忆与检索</b>的难点在组件选项太多，容易把研究问题做散。</p>
+      <p>因此，当前最需要判断的不是“哪类论文更多”，而是你愿意把研究不确定性放在哪：模型和资源、能力定义与指标，还是检索/记忆管线的选择。</p>
+      <div class="callout"><strong>重要口径：</strong>这三类是项目的能力目标分类，不是三种必须互相对照的方法。最终只需选定一个可验证的研究问题；现在先评估该问题需要多少选型工作、哪些环节已有成熟资源。</div>
+    </div>
+    <aside class="panel scope">
+      <div class="kicker" style="color:#b7d6ca">项目边界</div>
+      <h2>可行性要受已确认范围约束</h2>
+      <ul>
+        <li>纯注意力优化只保留既定免训练走廊：Twilight、RocketKV、EntropyInfer。</li>
+        <li>不做需要多卡的数据与训练实验；训练类工作可用于综述，不作为默认实验路线。</li>
+        <li>不做多模态长上下文或 vLLM / SGLang 推理系统部署。</li>
+        <li>算力仍未知；报告不把“单卡 ≤24GB”作为硬约束。</li>
+      </ul>
+      <p class="micro" style="color:#d5e1e5">出处：项目 AGENTS.md、PLANS.md、DECISIONS.md；方向边界以项目入口文件为准。</p>
+    </aside>
+  </section>
+
+  <section id="matrix">
+    <div class="section-head"><div><div class="kicker">选择复杂度</div><h2>一眼看各方面的难易</h2></div><p>高 / 中 / 低是基于方法自由度、现成资源和对照设计工作量作出的定性判断，不是客观打分；算力未知会影响最后的资源结论。</p></div>
+    <div class="grid3">
+      <article class="direction"><span class="pill high">收敛难度：高</span><h3>原生窗口拓展</h3><p>模型配置和资源风险最大。训练路线与项目边界冲突；免训练方案仍需证明增加的长度能完成真实任务。</p><span class="pill high">模型配平</span><span class="pill mid">数据充足</span><span class="pill high">资源风险</span></article>
+      <article class="direction"><span class="pill mid">收敛难度：中</span><h3>已有窗口内的有效信息利用</h3><p>模型容易固定；主要挑战是设计能操纵证据位置、分散度和干扰的任务，并确定可信的行为指标。</p><span class="pill low">模型较好选</span><span class="pill mid">需挑任务</span><span class="pill high">指标设计</span></article>
+      <article class="direction"><span class="pill high">收敛难度：中高</span><h3>外部记忆与检索</h3><p>数据来源不少，但文档 RAG、长对话记忆和层级检索是不同问题；组件多，必须主动限制变量。</p><span class="pill mid">模型多组件</span><span class="pill low">公开数据较多</span><span class="pill high">管线选择</span></article>
+    </div>
+    <div class="table-wrap" style="margin-top:16px">
+      <table aria-label="三类方向选题可行性定性矩阵">
+        <thead><tr><th>考虑方面</th><th>原生窗口拓展</th><th>有效信息利用</th><th>外部记忆与检索</th></tr></thead>
+        <tbody>
+          <tr><td>模型选择复杂度</td><td><span class="difficulty high">高</span><br>需要相同模型的原始配置与拓展配置；确认原生长度、缩放方式及运行框架，否则容易把模型差异误作方法收益。</td><td><span class="difficulty low">低至中</span><br>可先固定一个指令模型和同一权重；若方法要改注意力 / KV，需要能本地运行并读取模型内部状态。</td><td><span class="difficulty mid">中至高</span><br>至少固定生成模型和检索器；嵌入模型、重排器、索引和提示都会带来额外选择。</td></tr>
+          <tr><td>数据集选择复杂度</td><td><span class="difficulty mid">中</span><br>长上下文基准充足；要同时有长度扫描与非纯检索任务，避免只证明“能塞进更长输入”。</td><td><span class="difficulty mid">中至高</span><br>通用长文任务不少，但直接控制证据位置 / 干扰的数据较少；常需要从现成集抽子集或构造可控变体。</td><td><span class="difficulty mid">中</span><br>RAG 与对话记忆都有公开数据；但它们测的目标不同，不能混成一个数据池。先选文档问答或跨会话记忆其中一种。</td></tr>
+          <tr><td>评估设计复杂度</td><td><span class="difficulty mid">中</span><br>按长度分层报任务质量，并区分最大输入长度与有效上下文长度；若主张效率，还要报告成本。</td><td><span class="difficulty high">高</span><br>需按证据位置、分散程度、干扰类型分层；总体准确率可能掩盖模型只会利用开头 / 结尾的情况。</td><td><span class="difficulty high">高</span><br>把“检索到了”与“生成答对了”拆开评估；需要同时报告证据召回、答案正确性 / 忠实性和固定预算表现。</td></tr>
+          <tr><td>基线选择复杂度</td><td><span class="difficulty high">高</span><br>同模型未拓展版、常规拓展配置、截断 / 滑窗等朴素方案，以及目标长度可用的参照模型。</td><td><span class="difficulty mid">中</span><br>原始模型是核心基线；再按问题选择全文注意力或简单检索 / 重排作参照，避免把基线堆成排行榜。</td><td><span class="difficulty high">高</span><br>至少考虑完整上下文（若装得下）、直接截断、朴素 RAG；若研究记忆，还需摘要记忆或标准记忆管线。</td></tr>
+          <tr><td>实验资源不确定性</td><td><span class="difficulty high">高</span><br>训练扩展有算力风险且与项目训练实验护栏冲突；免训练路线降低训练成本，但推理长序列仍可能昂贵。</td><td><span class="difficulty mid">中</span><br>固定模型的推理实验通常更可控；显存仍随模型规模和上下文长度变化，须待算力确认后定长度。</td><td><span class="difficulty mid">中</span><br>零训练能避免模型训练，但要做嵌入、索引和多轮数据处理；可通过小规模、固定语料控制开销。</td></tr>
+          <tr><td>项目范围适配</td><td><span class="difficulty mid">有限</span><br>更适合免训练扩展；避免把训练数据实验或新纯注意力算子作为默认选题。</td><td><span class="difficulty high">较高</span><br>直接贴合“已有窗口内更好利用远距离 / 分散信息”；具体方法仍需落在允许的候选范围。</td><td><span class="difficulty high">较高</span><br>记忆与检索是明确调研入口；限定为零训练、单一组件问题更可控。</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="models">
+    <div class="section-head"><div><div class="kicker">模型怎么选</div><h2>先选可复现的实验底座，再选“强模型”</h2></div><p>“和什么模型表现比较”需要分成两件事：方法效果用同一模型前后对照；跨模型泛化只用少量独立模型验证。</p></div>
+    <div class="model-box">
+      <article class="model-card"><h3>建议的模型选择顺序</h3><p><b>主实验：</b>一个开源、可本地推理的指令模型，固定权重、Tokenizer、量化精度和提示模板。方法前后用同一 checkpoint，这是最干净的比较。</p><p><b>泛化检查：</b>资源允许时，再加一个不同家族的模型；不要一开始就堆很多模型，否则成本和错误分析量都会增加。</p><p><b>参考表现：</b>查基准论文中相同任务、相近长度、相同提示 / 解码条件的模型结果。不同论文的排行榜分数只能作选型线索，不当作严格对照。</p></article>
+      <article class="model-card"><h3>可先核查的开源候选</h3><p><b>Qwen2.5-7B-Instruct：</b>中文和英文任务都较适用，公开模型卡写明支持长文本；但模型卡同时区分配置中的默认长度与启用 YaRN 后的扩展方式。适合作为候选底座，不应只看“最大上下文”字段。</p><p><b>Qwen3-8B：</b>公开模型卡标明原生上下文与 YaRN 扩展配置；可作新一代同量级候选。需核对所用推理栈、长序列性能和许可证。</p><p>两者都只是<strong>候选</strong>。最终选型要等用户可用 GPU / 内存、推理框架限制、任务语种和目标长度明确后再定。</p></article>
+    </div>
+    <div class="note"><b>不建议直接把闭源 API 模型作为唯一底座：</b>它们可以提供行为参照，但通常不能直接改 attention / KV cache；模型版本、系统提示和服务端更新也会降低复现性。若研究的是外部检索流程，API 可作为额外生成器参照，但不替代可复现主实验。<br><br><b>跨模型参照的最低复杂度方案：</b>主模型同一 checkpoint 做配对；第二模型只复核主结论。不是用 A 模型的论文分数和 B 模型的另一篇论文分数做横向排名。</div>
+  </section>
+
+  <section id="d1">
+    <div class="section-head"><div><div class="kicker">方向一</div><h2>原生窗口拓展：模型与资源门槛最高</h2></div><p>研究目标是让模型直接接收超出原既有窗口的序列；不是仅用外部检索覆盖更多材料。</p></div>
+    <div class="detail-grid">
+      <article class="detail"><h3>模型与方法选择</h3><h4>模型难点</h4><p>需要一款允许测试“原始上下文配置”和“拓展配置”的开源模型。优先同家族同权重，避免模型规模、指令微调和 tokenizer 差异混进结果。</p><h4>候选画像</h4><p>中小型开源指令模型，有明确原生窗口，且存在可复现的免训练拓展方法。Qwen2.5-7B-Instruct 可列为待验证候选：官方卡把默认配置与 YaRN 扩展分别说明；不可把扩展后上限写成未经验证的原生有效长度。</p></article>
+      <article class="detail"><h3>数据与评价</h3><h4>适配数据</h4><ul><li>RULER：可调长度的合成任务，便于测长度退化与检索 / 跟踪 / 聚合能力；需补真实任务验证。</li><li>LongBench v2、Loong：覆盖更真实的长文、多文档和推理任务；更适合验证扩展后是否保住理解能力。</li></ul><h4>重点指标</h4><p>按长度分层的任务正确率、与原生长度表现的保持率、有效上下文长度；若方法声称省资源，再记峰值显存、推理时间和吞吐。</p></article>
+      <article class="detail"><h3>基线与可行性</h3><h4>最低必要基线</h4><ul><li>同一 checkpoint 的原始配置；</li><li>拟研究的免训练拓展配置；</li><li>简单截断 / 滑窗等朴素策略；</li><li>目标长度上可用的长窗口模型作参考，不作为唯一主对照。</li></ul><h4>难度判断</h4><p>数据集资源较充足，困难在配置公平性、长序列成本和方法边界。需避免训练类扩展路线；若没有本地算力跑目标长度，选题风险会明显升高。</p></article>
+    </div>
+  </section>
+
+  <section id="d2">
+    <div class="section-head"><div><div class="kicker">方向二</div><h2>有效信息利用：能力定义最贴近你的兴趣</h2></div><p>研究模型在已经可处理的窗口里，能否根据问题找到并使用远距离、分散或受干扰的信息。</p></div>
+    <div class="detail-grid">
+      <article class="detail"><h3>模型与研究问题</h3><h4>模型难点</h4><p>底座较好固定：先用一个可本地运行的指令模型，保持窗口长度和解码设置不变。复杂度主要来自方法，而非模型排行榜。</p><h4>问题收敛示例</h4><p>可把问题限定为“证据位置和干扰变化时，某一类免训练上下文筛选 / 保留方法是否仍能找到并利用证据”。方法须符合项目保留的免训练路线与范围护栏。</p></article>
+      <article class="detail"><h3>数据与评价</h3><h4>现成资源</h4><ul><li>LongBench v2：真实多任务、深理解与长对话等任务，适合作外部效度检查。</li><li>Loong：分散证据和跨文档整合，可查“只找一条线索”的捷径。</li><li>RULER / 位置扫描：适合控制长度和证据位置；不能单独代表真实理解。</li></ul><h4>重点指标</h4><p>任务正确率之外，按证据在开头 / 中间 / 结尾、证据分散度、干扰强度和长度切分。必要时分别测“证据找到了没有”和“根据证据答对没有”。</p></article>
+      <article class="detail"><h3>基线与可行性</h3><h4>最低必要基线</h4><ul><li>同一模型原始完整上下文；</li><li>所选免训练方法；</li><li>简单截断 / 滑窗或常规 KV 保留策略；</li><li>人工构造的证据位置变体或任务原始顺序。</li></ul><h4>难度判断</h4><p>模型选型最容易，公开任务也够用；真正费力的是定义一个有解释力的失效现象，并确保任务不会退化成普通 NIAH。<b>这是目前最容易围绕“模型如何使用上下文”收敛的问题类别。</b></p></article>
+    </div>
+  </section>
+
+  <section id="d3">
+    <div class="section-head"><div><div class="kicker">方向三</div><h2>外部记忆与检索：数据好找，系统选择最多</h2></div><p>让模型把窗口外或很长的历史存起来、索引起来，并按问题取回；必须先限定是文档级 RAG 还是跨会话记忆。</p></div>
+    <div class="detail-grid">
+      <article class="detail"><h3>模型与组件选择</h3><h4>最小组件栈</h4><p>固定一个生成模型；固定一种检索器（BM25 或一个嵌入模型）；只研究一个可控变量，如切分粒度或层级索引。暂不同时改 query rewriting、reranking、摘要和记忆更新。</p><h4>模型复杂度</h4><p>生成模型本身较容易固定；检索器、嵌入模型、重排器构成第二组模型选择。若全部纳入，难以判断收益来自哪一组件。</p></article>
+      <article class="detail"><h3>数据与评价</h3><h4>按目标选数据</h4><ul><li>长文档 / 多文档：Summary of a Haystack、Loong 等；前者检查要点覆盖和来源引用，后者强调分散证据整合。</li><li>长对话记忆：LongMemEval、MT-Bench-101 或项目已收集的记忆评测线索；不要拿它们直接替代文档 RAG 数据。</li></ul><h4>重点指标</h4><p>检索阶段：Recall@k / 命中证据比例；回答阶段：EM / F1 或客观准确率、引用准确性 / 忠实性；系统侧：输入 token 预算、检索延迟。按固定 token 预算比较更公平。</p></article>
+      <article class="detail"><h3>基线与可行性</h3><h4>最低必要基线</h4><ul><li>完整上下文（材料能装下时）；</li><li>朴素截断；</li><li>固定长度切块 + 单阶段检索；</li><li>仅摘要或仅记忆（若研究长对话）。</li></ul><h4>难度判断</h4><p>公开数据和开源组件多，免训练可做；选择复杂度最高。最重要的收敛动作是只选一种场景、一类组件变量和一组可客观评分的任务。</p></article>
+    </div>
+  </section>
+
+  <section id="decision">
+    <div class="section-head"><div><div class="kicker">如何从调研走到选题</div><h2>建议先做“选择成本审计”，再定模型和数据</h2></div><p>当前是初步可行性判断，不是最终推荐；最后的排序必须依赖算力确认和候选方法证据。</p></div>
+    <div class="recommend">
+      <h3>目前的暂定判断</h3>
+      <p><b>如果重视模型如何使用上下文：</b>先聚焦“有效信息利用”，但把课题缩到一个可操作因素（例如证据位置或分散程度）和一个合规的免训练方法族。模型选型容易，指标设计是主要工作。</p>
+      <p><b>如果希望研究记忆 / 检索方法：</b>只在文档 RAG 或长对话记忆中选其一，再固定生成器和检索器；避免把多组件系统优化包装成一个无法归因的大课题。</p>
+      <p><b>如果希望拓展模型原生窗口：</b>先核实可用 GPU、目标长度和开源实现；优先考察训练免改路线。训练扩展目前受项目范围限制，纯注意力新算子也不属于开放主线。</p>
+      <p><b>目前还不能据此选定最终方向。</b>三类的“可选论文很多”与“研究问题好做”不是一回事。需要再核对候选论文的具体模型配置、数据许可证 / 取得方式、代码成熟度、发表状态和基线实现，再形成主候选与风险备选。</p>
+    </div>
+    <div class="panel" style="margin-top:16px">
+      <h3 style="margin-top:0">下一轮选型表应补齐的证据</h3>
+      <p>对每个具体候选方法逐项记录：①推荐模型 / 参数量 / 原生窗口 / 运行要求；②数据集任务和可下载性；③主指标与评分脚本；④同 checkpoint 基线；⑤开源实现能否复现；⑥训练需求与资源；⑦失败条件；⑧正式出处和项目索引状态。算力确认后再决定模型大小和上下文长度。</p>
+    </div>
+  </section>
+
+  <section id="sources">
+    <div class="section-head"><div><div class="kicker">证据与来源</div><h2>优先读取项目已有笔记与一手来源</h2></div><p>本页不做全量文献盘点或撞车审计。项目内发表状态以 Paper 文献库索引为准；新补的外部来源进入开题正文前仍需按项目流程核验。</p></div>
+    <div class="source-panel">
+      <h3>项目内权威入口</h3>
+      <ul class="source-list">
+        <li><a href="../方向确认与开题推进_2026-10-18.md">方向确认与开题推进（2026-10-18）</a> <span class="tag">三类能力目标、模型/数据/指标/基线字段</span></li>
+        <li><a href="../../PLANS.md">PLANS.md</a> <span class="tag">当前状态、算力未知、课题截止日</span></li>
+        <li><a href="../../DECISIONS.md">DECISIONS.md</a> <span class="tag">D-003 算力；D-006 三类边界</span></li>
+        <li><a href="../../Paper/Paper文献库板块索引_2026-09-08.md">Paper 文献库板块索引</a> <span class="tag">正式出处与发表状态权威口径</span></li>
+        <li><a href="../../阅读笔记/03-评测诊断/2025-LongBench-v2.md">LongBench v2 精读笔记</a> <span class="tag">任务覆盖、长度分组与评分边界</span></li>
+        <li><a href="../../阅读笔记/03-评测诊断/2024-Loong.md">Loong 精读笔记</a> <span class="tag">分散证据、多文档推理</span></li>
+        <li><a href="../../阅读笔记/03-评测诊断/2024-LongICLBench.md">LongICLBench 笔记</a> <span class="tag">长 ICL 与位置偏差</span></li>
+        <li><a href="../../开题准备/方法调研/选题调研报告_上下文扩展与上下文对齐_v1_2026-10-06.md">旧选题调研报告</a> <span class="tag">候选方法线索；旧排序和“空位”结论不沿用</span></li>
+      </ul>
+    </div>
+    <div class="source-panel">
+      <h3>本轮核对的一手资料</h3>
+      <ul class="source-list">
+        <li><a href="https://aclanthology.org/2025.acl-long.183/">LongBench v2 · ACL 2025</a> <span class="tag">多任务长上下文理解与推理</span></li>
+        <li><a href="https://github.com/NVIDIA/RULER">RULER 官方代码库</a> <span class="tag">可配置长度的合成长上下文评测；页面也说明其覆盖范围有限</span></li>
+        <li><a href="https://aclanthology.org/2024.emnlp-main.322/">Loong · EMNLP 2024</a> <span class="tag">扩展多文档问答、证据整合</span></li>
+        <li><a href="https://aclanthology.org/2024.emnlp-main.552/">Summary of a Haystack · EMNLP 2024</a> <span class="tag">覆盖度与引用来源评价</span></li>
+        <li><a href="https://arxiv.org/abs/2410.10813">LongMemEval</a> <span class="tag">长时交互记忆；正式发表状态进入项目索引前再核</span></li>
+        <li><a href="https://aclanthology.org/2024.acl-long.401/">MT-Bench-101 · ACL 2024</a> <span class="tag">多轮对话评测</span></li>
+        <li><a href="https://huggingface.co/Qwen/Qwen2.5-7B-Instruct">Qwen2.5-7B-Instruct 模型卡</a> <span class="tag">官方区分默认位置配置与 YaRN 长上下文设置</span></li>
+        <li><a href="https://huggingface.co/Qwen/Qwen3-8B">Qwen3-8B 模型卡</a> <span class="tag">候选模型规格；实际长度与硬件需试跑</span></li>
+      </ul>
+    </div>
+    <div class="footer">研究结论状态：<b>暂定可行性判断</b>。本轮没有确认最终研究方向、模型或方法；候选板块撞车状态均仍为“未审计”。外部论文的出版状态和引用信息进入正式开题前，按项目索引进行核验。</div>
+  </section>
+</main>
+</body>
+</html>

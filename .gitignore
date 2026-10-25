@@ -6,6 +6,13 @@
 *_full.txt
 *_clean.txt
 
+# ---- 本地论文正文提取副本：与 PDF 正文等价，不同步到仓库 ----
+**/extracted_text/
+**/*.source_bundle.json
+
+# ---- 课程模板在课程目录已有副本 ----
+/xjtlu_latex_master__1_.zip
+
 # ---- Obsidian 易变状态（每次开窗都变，入库会刷屏）----
 .obsidian/workspace*.json
 

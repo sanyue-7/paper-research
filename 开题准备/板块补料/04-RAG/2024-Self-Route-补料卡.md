@@ -2,7 +2,8 @@
 
 - **论文**：Retrieval Augmented Generation or Long-Context LLMs? A Comprehensive Study and Hybrid Approach
 - **作者/机构**：Zhuowan Li、Cheng Li、Mingyang Zhang（Google DeepMind）、Qiaozhu Mei（UMich）、Michael Bendersky（Google）
-- **出处**：arXiv 2407.16833v2（2024-10-17）；索引 v3 记「2024 **EMNLP 2024 Industry**（Google），核：2024.emnlp-industry.66」。PDF 首页自印 arXiv 版
+- **发表状态**：**同行评审·EMNLP 2024 Industry Track**（ACL Anthology: 2024.emnlp-industry.66）。arXiv:2407.16833v2 是预印本版本，正式会议收录信息以 Anthology 页面为准。
+- **本项目中的角色**：RAG/长上下文查询路由的正式先例与比较基线；不能把已有的路由机制本身列为本项目创新。
 - **类型**：方法/实证（RAG vs LC 全面对比 + 自反思路由混合方法 SELF-ROUTE）
 - **精读来源**：本地真 PDF `Paper/04-检索增强RAG/RAG or Long-Context LLMs.pdf`（13 页，fitz 提取，NUL 已清洗）。页码按 PDF 页脚计。
 
@@ -37,3 +38,5 @@ RAG（低输入成本）与长上下文 LC（新模型如 Gemini-1.5/GPT-4 直�
 - 可挖点：① 它隐含地暴露了"可答性判断质量"这一可评测维度——但只用二元兜底，没测校准/误答率，这恰是板块 06 想做成评测的地方；② "预测相同的那 63% 里有多少是共同错误"值得深挖——可支撑"LC 与 RAG 失效模式相似、光换管线不够"的方法学论点。
 
 *证据提示：本卡数值出自 PDF 摘要、Fig 1-2、Table 1、§4（p.1-5、p.8-10），非摘要转述。*
+
+出处状态补记所用技能：nature-ref-verifier、nature-academic-search；日期：2026-10-19。

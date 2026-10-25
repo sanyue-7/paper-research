@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "generated_at": "2026-10-22T15:58:10.981Z",
+  "request": {
+    "topic": "",
+    "title": "CommVQ: Commutative Vector Quantization for KV Cache Compression",
+    "dois": [],
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25du/li25du.pdf",
+    "si_requested": false,
+    "language_override": "",
+    "route_override": "",
+    "source_url": "",
+    "api_fallback_web": null,
+    "api_fallback_web_for": [],
+    "no_api_fallback_web_for": []
+  },
+  "summary": {
+    "total": 1,
+    "downloaded": 0,
+    "seconds": 0.1
+  },
+  "results": [
+    {
+      "title": "CommVQ: Commutative Vector Quantization for KV Cache Compression",
+      "status": "failed_after_retry",
+      "url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25du/li25du.pdf",
+      "err": "TypeError: fetch failed",
+      "si_requested": false
+    }
+  ]
+}
