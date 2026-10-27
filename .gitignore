@@ -15,6 +15,10 @@
 
 # ---- Obsidian 易变状态（每次开窗都变，入库会刷屏）----
 .obsidian/workspace*.json
+/.obsidian/community-plugins.json
+
+# 本地 Obsidian 插件构建产物；插件源码独立维护于伴随仓库
+.obsidian/plugins/
 
 # ---- 工具缓存与临时目录 ----
 .uploads/
@@ -22,6 +26,29 @@ __pycache__/
 *.pyc
 *.pyo
 *.tmp
+/tmp/
+/.agents/
+
+# ---- LaTeX 编译产物、预览和本机编辑器状态 ----
+**/.vscode/
+**/_preview/
+开题报告_稀疏注意力A_2026-10-27/preview-*.png
+*.aux
+*.bbl
+*.blg
+*.dvi
+*.fdb_latexmk
+*.fls
+*.glo
+*.idx
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.bak
+开题报告_初稿_2026-10-27/out.txt
+开题报告_初稿_2026-10-27/_req.txt
+开题报告_Overleaf上传包_2026-10-25.zip
 
 # ---- 系统垃圾 ----
 Thumbs.db

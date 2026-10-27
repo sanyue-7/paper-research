@@ -1,0 +1,17 @@
+{
+  "project": "compression-robustness",
+  "mode": "hybrid",
+  "text_type": "MSc AI Dissertation Project Proposal",
+  "language": "en",
+  "target_reader": "Supervisor and course assessors",
+  "current_round": 1,
+  "scores": [],
+  "status": "foundation established; candidate question not frozen",
+  "technical_debts": [
+    "Complete targeted collision audit for absolute evidence position × inter-evidence spacing under fixed-budget compression",
+    "Choose a dataset after a 20-30 item evidence-necessity and token-length pilot",
+    "Verify any gated dataset access and license terms before including it as core data",
+    "Measure single-RTX-4090 model context, compression runtime, and peak memory",
+    "Build a proposal argument and section structure within the 20-page course limit"
+  ]
+}

@@ -1,0 +1,179 @@
+\documentclass[11pt,oneside]{book}
+\usepackage{xjtlu}
+\usepackage{booktabs,amsmath,amssymb,array,enumitem}
+\newcommand{\blk}{\rule{8pt}{8pt}}
+\reporttitle{Evidence-Coverage-Aware Sparse\\ Attention for Long-Context Decoding}
+\student{[Student Name]}
+\module{PSP406TC}
+\lecturer{[Supervisor Name]}
+\finishdate{October 2026}
+\begin{document}
+\baselineskip=17pt
+\input{xjtlu_cover}
+\frontmatter
+\chapter*{Abstract}
+\addcontentsline{toc}{chapter}{Abstract}
+Long-context language models must retrieve and combine information from previously read input while generating an answer. Query-aware sparse attention reduces the number of key--value (KV) pages read during decoding, but a fixed page budget may omit a necessary piece of evidence in a multi-document question. This proposal studies whether such omission occurs more often when supporting facts are spread across documents, and whether a small coverage-aware change to page selection can improve evidence use without losing the practical decoding benefit. The proposed method keeps the full KV cache and the same active-page budget as Quest. It changes only the final page choice: among sufficiently competitive pages, a bounded swap may retain a page from another document group. The study will compare dense attention, Quest and the proposed selector on controlled HotpotQA-derived contexts at 8K and 16K tokens, with 32K as a conditional extension. It will measure supporting-fact page coverage, answer quality, selection overhead, time to first token, per-token decoding latency, total response time and memory. The primary model is Qwen2.5-7B-Instruct on one school RTX 4090. The GPU is available in principle, but access and runtime compatibility have not yet been verified; no preliminary result is claimed. The intended contribution is a falsifiable account of when page-level sparsity loses distributed evidence and whether bounded document coverage is a useful remedy under an unchanged attention budget.
+
+\textbf{Keywords:} long-context language models; sparse attention; KV cache; decoding; multi-hop question answering; efficiency.
+\setcounter{tocdepth}{2}
+\tableofcontents
+\mainmatter
+
+\chapter{Introduction}\label{ch:intro}
+\section{Background and problem}
+The value of a long context depends on whether a model can use information that appeared far earlier in the input. During autoregressive decoding, every newly generated token can attend to a growing KV cache. Dense attention reads all available keys and values. Its attention work and KV traffic therefore grow with the number of preceding tokens. Sparse attention aims to read a smaller, task-relevant subset, but efficiency matters only if the model still uses the evidence needed for the task. This report calls that requirement \emph{long-context alignment}: the output remains consistent with relevant parts of the long input while computation is reduced. It is an operational definition for this study, not a claim that every meaning of alignment is captured by question answering.
+
+The project focuses on the \emph{decode} stage. Quest selects KV pages according to the current query using page-level key statistics~\cite{quest}. It keeps a fixed number of pages active and avoids reading the rest for each sparse attention operation. This is a direct and strong baseline. A multi-hop answer, however, may require facts from two separate documents~\cite{hotpotqa}. If the top-scoring pages concentrate in one document, a fixed budget might preserve a locally strong clue but omit the second necessary clue. The existence and frequency of this failure are empirical questions; they cannot be inferred from sparsity alone.
+
+The proposed intervention is deliberately narrow. It preserves the full KV cache, Quest's query-aware scores, model weights and number of selected pages. It modifies the final page set with a bounded document-coverage swap. The aim is to test whether document grouping supplies useful structure \emph{at the selection step} and whether its cost is small enough for actual inference. There is no external retrieval database, prompt compression or KV eviction in the core method.
+
+\section{Research questions and objectives}
+\begin{description}[leftmargin=1.2em,style=nextline]
+\item[RQ1.] Under a fixed active-page budget, how often does query-aware page selection omit a required supporting fact, and how does omission vary with input length, evidence position and document separation?
+\item[RQ2.] Does a bounded document-coverage swap improve supporting-fact coverage and answer quality over the same-budget Quest selector?
+\item[RQ3.] What is the swap's selection overhead, and does the resulting method retain a measurable decoding-time benefit relative to dense attention?
+\end{description}
+Objective O1 is to construct and audit multi-document questions with sentence-level evidence labels and controlled context lengths. O2 is to implement the same-budget selector and expose its selected page IDs. O3 is to run paired quality and timing comparisons against dense attention and Quest. O4 is to analyse failures by evidence geometry and selector behaviour, then state the conditions in which the method is or is not useful.
+
+The primary hypothesis is conditional: when Quest's high-scoring pages cluster in one document, a competitive page in another evidence-bearing document may be displaced, and a limited coverage swap may recover it. A separate hypothesis is that the quality gain, if any, can be obtained without removing the decode-time advantage over dense attention. Either hypothesis can fail. Document diversity is not always useful: distractor documents could receive extra attention, and a swap could increase overhead or reduce accuracy.
+
+\section{Contribution and scope}
+The proposed contribution is one selection rule and a controlled quality--efficiency evaluation. The immediate scientific value is to distinguish three cases: a necessary page was never competitive under the query score; it was competitive but displaced by pages from the same document; or it was selected but the model still failed to integrate the evidence. Only the second case is directly addressed by the proposed rule. This distinction prevents a change in selection from being credited for reasoning failures that it cannot solve.
+
+The scope is text-only, English multi-document question answering with one primary open-weight model. It uses the model's already processed input, not an external RAG store. The central experiment changes decode page selection; prefill sparsity, trained sparse architectures and permanent cache compression are reviewed as neighbouring approaches. This is a proposal for future experiments. Neither effectiveness nor originality has been established by an executed experiment or a final targeted collision audit.
+
+\chapter{Literature Review}\label{ch:literature}
+\section{The inference stage matters}
+Long-context efficiency has at least two distinct attention problems. During prefill, all prompt tokens are processed and the attention matrix can become large. MInference identifies head-specific sparse patterns and builds indices for faster prefill~\cite{minference}. FlexPrefill adjusts sparse patterns and budgets with the input and attention head~\cite{flexprefill}. RRAtention reduces the cost of discovering useful blocks through per-head sampling~\cite{rrattention}. These systems address the expensive prompt-processing stage, whereas the present proposal concerns repeated KV reads during token-by-token decoding. A method that improves decode time should not be presented as a prefill speedup.
+
+Quest is the closest algorithmic starting point. It scores KV pages against the current query and reads a top-ranked subset~\cite{quest}. Evolving Sparsity exploits token-importance dynamics across decoding steps and layers~\cite{evolving}. Twilight adapts the sparsity budget rather than always retaining a fixed amount~\cite{twilight}. These works rule out broad claims such as ``query-aware KV retrieval'', ``dynamic sparsity'' or ``better budget allocation'' as this proposal's novelty. The narrower question is whether document-group coverage changes the quality of the final page set at \emph{the same} query scores and page budget.
+
+Native Sparse Attention learns a hardware-aligned hierarchical sparse structure during model training~\cite{nsa}. It demonstrates that sparse attention can be built into a model, but it is not a fair implementation baseline for a frozen-model page-selection change. The Sparse Frontier compares several training-free sparse approaches across stages, tasks, lengths and budgets~\cite{frontier}. It already includes complex long-context tasks; simply testing Quest on HotpotQA would reproduce a known evaluation pattern. This report therefore specifies a within-question intervention, page-level evidence coverage and explicit runtime-cost accounting. The comparison still requires a final targeted overlap check before a novelty claim can be made.
+
+\section{Evidence use and efficiency}
+HotpotQA supplies multi-document questions and sentence-level supporting facts~\cite{hotpotqa}. Those annotations make it possible to ask whether a selected KV page contains each required fact. This is a useful diagnostic, but it is not a complete measure of model understanding: a selected fact may be ignored, a correct answer may arise from parametric knowledge, and annotated facts may not exhaust all valid reasoning paths. The study therefore pairs page coverage with final-answer quality and error inspection. Supporting-fact annotations are used only for offline analysis. Feeding them to the selector would turn the method into an oracle and invalidate the central question.
+
+Algorithmic sparsity cannot substitute for wall-clock measurement. Index construction, scoring, memory layout and non-contiguous gathers can erase a theoretical saving. The Sparse Frontier distinguishes practical constraints by inference stage~\cite{frontier}. The proposed method must therefore count its own grouping and swap overhead and report end-to-end decode latency, not merely the number of pages skipped.
+
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Method comparison and the boundary of this proposal.}\label{tab:neighbors}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{p{2.5cm}p{2cm}p{3.3cm}p{5.1cm}}
+\toprule
+Method & Main stage & Selection unit & Main distinction for this proposal\\
+\midrule
+MInference~\cite{minference} & Prefill & Patterns / blocks & Optimises prompt processing\\
+Quest~\cite{quest} & Decode & KV pages & Direct score and equal-budget baseline\\
+Evolving Sparsity~\cite{evolving} & Decode & Tokens / indices & Uses cross-step and cross-layer dynamics\\
+Twilight~\cite{twilight} & Decode attention & Adaptive budget & Changes how much to retain\\
+Sparse Frontier~\cite{frontier} & Both & Multiple methods & Evaluation and implementation framework; strong overlap risk\\
+This proposal & Decode & KV pages & Tests a bounded document-group swap at the same $K$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The differentiating idea is a \emph{testable mechanism}, not a proven literature gap. If a targeted audit finds an equivalent group-aware page reranker with the same information and budget, the method claim will be narrowed to replication or replaced. The search and publication status behind this provisional comparison are recorded in the project literature index; the attention board remains unaudited.
+
+\chapter{Methodology}\label{ch:method}
+\section{Design overview}
+The core design compares three systems on the same question, context, model and generation settings: (D) dense attention; (Q) Quest-style query-aware page selection; and (C) the proposed coverage-aware selection using the \emph{same} Quest scores and active-page count. Only Q and C are expected to reduce active attention pages. Dense attention supplies the answer-quality reference and runtime denominator. Q isolates the effect of the new page-choice rule. Neither comparison assumes that fewer pages automatically yield lower total response time.
+
+The unit of inference is a question ID. The same ID appears in position and length variants, so variants are repeated measurements rather than independent examples. Parameters will be chosen on a development set and frozen before testing. The principal test set will include roughly 100 validated multi-hop questions if the feasibility pilot supports that scale; the final count and GPU hours will be set from observed throughput, not invented in advance. A small pilot is for compatibility and data checks only, not an accuracy claim.
+
+\section{Data and controlled contexts}
+HotpotQA is the primary source because it provides answers and sentence-level supporting facts across documents~\cite{hotpotqa}. The study will retain questions whose answer requires information from at least two distinct source documents according to the available annotations and a manual necessity check. Contexts will preserve document titles and boundaries. Distractor passages will be selected without gold-answer aliases where possible, and a manually reviewed sample will check for accidental answer leakage or alternative evidence. If a supposedly necessary document can be removed without changing answerability, that item will be excluded from the controlled subset under a rule fixed before method comparison; the exclusion count will be reported.
+
+Each question will have two position arrangements with identical document content: supporting documents near each other, and supporting documents separated by distractors. Length tiers target 8K and 16K model tokens; 32K is a conditional extension after memory and runtime checks. Padding will use natural distractor text and the same tokenizer for all systems. Exact token counts and document boundaries will be logged. This arrangement is a stress test of selection behaviour, not a claim that every deployment document has this structure. A natural-document subset may be added only after the primary comparison is stable; it will not replace the labelled primary set.
+
+Development and testing use disjoint question IDs, not merely different arrangements of the same question. The base LLM remains frozen. Annotated supporting facts are mapped to page IDs after tokenisation for evaluation. This mapping will account for pages that straddle document boundaries; all sparse methods use the same page partition, with boundary-spanning pages assigned by a fixed documented rule. No method receives gold evidence labels at inference time.
+
+\section{Coverage-aware page selection}
+Let $q_{t,\ell,h}$ be the query at decode step $t$, layer $\ell$ and head $h$. Let $P$ denote KV pages, with each page $p$ assigned to an input-document group $g(p)$. Quest supplies a query-aware score $s_{t,\ell,h}(p)$ from each page's key statistics~\cite{quest}. Q chooses the $K$ highest-scoring pages. The proposed selector begins with exactly that set $S_Q$ and a candidate pool of the highest $2K$ scored pages. The pool size is a development-set choice and can be reduced if its cost dominates.
+
+The only intervention is a bounded swap. If $S_Q$ already spans at least two document groups, the selector makes no change. Otherwise, it finds the highest-scoring candidate $p_{\mathrm{new}}$ from a different group and the lowest-scoring replaceable page $p_{\mathrm{old}}\in S_Q$. The swap is permitted only if
+\begin{equation}
+s(p_{\mathrm{new}})\geq s(p_{\mathrm{old}})-\delta,
+\qquad |S_C|=|S_Q|=K,
+\label{eq:swap}
+\end{equation}
+where $\delta$ is calibrated on development questions. At most one page is exchanged per query, layer and head. Mandatory recent or sink pages, if required by the reference implementation, are identical in Q and C and excluded from replacement. Document IDs come from already-read input structure, not an external index. The rule avoids forcing a very low-scoring distractor page into the active set.
+
+Equation~\ref{eq:swap} is an implementation proposal, not an established optimal algorithm. One group per document is a crude proxy for independent evidence, and irrelevant documents can defeat it. Sensitivity experiments will vary $\delta$ and $K$ on development data. The main test reports one preselected $\delta$ and page budget, plus compact budget sensitivity. Changed page IDs, executed swaps and score gaps will be logged to distinguish a mechanism that rarely activates from one that activates but harms reasoning.
+
+\section{Implementation and fair comparison}
+The first implementation target is the public Sparse Frontier evaluation framework, which exposes dense and Quest-style baselines and task interfaces~\cite{frontier}. Its public instructions report testing on A100/H100 hardware; compatibility with the school's RTX 4090 is unknown. A short pilot will verify package versions, kernels and page-ID instrumentation. If the framework cannot run on the 4090, a smaller reference implementation using the same attention semantics may be used, but the report will state the loss of implementation comparability. A slow Python prototype may validate page-choice logic; it cannot establish a speedup claim.
+
+The primary model is Qwen2.5-7B-Instruct. Its official configuration reports 28 layers, four KV heads and 128-dimensional heads, with a native maximum position of 32,768 tokens~\cite{qwenmodel}. The same weights, precision, prompt, tokenisation, page size, decoding parameters, hardware and software version will be used across D, Q and C. Batch size one isolates the single-request effect. Input order will be interleaved across methods after warm-up to reduce time-drift confounding. Prefix-cache reuse and repeated prompts will be controlled or disabled during latency tests. If BF16 exceeds usable memory, all three methods will move to the same supported quantisation setting; only quantising C would invalidate the comparison.
+
+\chapter{Evaluation Plan}\label{ch:evaluation}
+\section{Question-to-measurement map}
+RQ1 is answered by the fraction of questions for which selected pages cover all annotated supporting facts, broken down by length, evidence separation and position. The primary selector diagnostic is \emph{complete evidence-page coverage}: every annotated necessary fact maps to at least one selected page for a specified decode window. Because page selections vary across output tokens and layers, the protocol will report both per-step coverage and a prespecified aggregate across a short answer window; it will not silently use the best step. A correct answer despite absent labelled pages will be inspected for memorised or alternative evidence.
+
+RQ2 is answered by paired changes in exact match and token-level answer F1, together with coverage. Exact match and F1 use dataset answer normalisation. For each question variant, C is compared with Q at equal $K$. D provides a dense quality reference. Analysis will distinguish all eligible questions, those answered correctly by D, and cases where Q omitted a fact. The latter two are diagnostic strata, not substitutes for the full result. Manual case review will distinguish selection failures from failures to combine selected facts.
+
+RQ3 is answered with time to first generated token (TTFT), time per output token (TPOT), total response time, selector time, output length and peak allocated GPU memory. Since Q and C change decode selection only, a TTFT difference should be interpreted as measurement noise or implementation coupling unless explained. The intended benefit is lower TPOT than D; C may be slightly slower than Q because of its swap. Reporting only attention-kernel time or sparse page count would not answer RQ3. For open-ended outputs, response time will be reported alongside length; a fixed-output-length microbenchmark isolates decode cost from generation-length changes.
+
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Planned core comparison. All methods use the same questions and model.}\label{tab:design}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{p{2.2cm}p{2.8cm}p{2.4cm}p{5.4cm}}
+\toprule
+Condition & KV retained & Active pages & Purpose\\
+\midrule
+D: dense & Full & All & Quality reference and runtime denominator\\
+Q: Quest & Full & $K$ plus common mandatory pages & Direct query-aware sparse baseline\\
+C: coverage swap & Full & Same $K$ and mandatory pages as Q & Isolate group coverage at fixed read budget\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Pilot, main comparison and analysis}
+The compatibility pilot will use eight questions, two positions, two lengths and three methods. Its purpose is to check kernels, page bookkeeping, output validity, memory and approximate throughput. It will not be used to select favourable test questions or to claim a quality improvement. A separate development subset will choose $K$, $\delta$ and prompt formatting. After freezing these choices, the principal paired comparison will use held-out questions. If 32K does not fit or requires a different model configuration, it becomes a documented extension rather than part of the core claim.
+
+For quality, paired per-question differences and confidence intervals will be reported, with question ID as the resampling unit. Position variants from the same question stay together. For speed, fixed prompts will be measured after warm-up in interleaved order for at least three timing rounds; variability will be reported rather than hiding it behind a best run. A practical advantage requires both a reproducible quality gain over Q and a measurable decoding-time advantage over D after selector overhead. A coverage gain without answer gain is an explanatory result, not success of the main method claim.
+
+Principal threats are answer leakage through distractors, supporting facts that are not actually necessary, document boundaries as an imperfect evidence proxy, and system confounding by kernels or cache policy. The data audit, same-budget baseline, actual page-ID logs and end-to-end timings address these threats only partially. One model and mainly constructed long contexts limit generality. Any positive result will be stated for tested lengths, questions and hardware rather than all long-context tasks.
+
+\chapter{Feasibility, Work Plan and Risk}\label{ch:feasibility}
+\section{Resources and access}
+The confirmed planning device is one school RTX 4090 with 24 GiB, but no login route has been provided yet. The project can prepare data, code and report without GPU access; the first run requires account and environment access. For Qwen2.5-7B-Instruct, BF16 model weights alone require about 14.17 GiB for 7.61 billion parameters. With 28 layers, four KV heads and head dimension 128, theoretical BF16 KV storage is about 0.44, 0.88 and 1.75 GiB at 8K, 16K and 32K tokens respectively for one sequence. Activations, CUDA workspaces, allocator fragmentation and other processes are additional. These arithmetic estimates cannot establish that a particular kernel or 32K setting fits on the 4090.
+
+Pilot runtime will be measured before committing to the main sample count or GPU-hour budget. A planning request will reserve a short access session for the eight-question pilot, then calculate the full run from measured prefill and decode times per length, paired conditions and warm-up cost. This avoids presenting a fabricated wall-clock estimate as a resource fact. Storage covers open model weights, public evaluation code, data transformations and output logs; exact needs depend on weight format and runtime stack. The school GPU is a resource for proposed work, not evidence of completed feasibility.
+
+\section{Schedule and observable milestones}
+The Proposal Report is due on 6 November 2026. Its completion requires a coherent question, critical literature comparison, implementable method, evaluation plan, resource plan and verified references; course materials do not require pre-submission pilot results. The longer research schedule leads to the dissertation deadline in May 2027. Table~\ref{tab:gantt} shows sequence and observable output.
+
+\begin{table}[!htbp]
+\centering\scriptsize
+\caption{Research schedule after the proposal. Filled cells indicate planned work.}\label{tab:gantt}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{p{5.1cm}*{7}{>{\centering\arraybackslash}p{1.05cm}}}
+\toprule
+Work package and output & Nov & Dec & Jan & Feb & Mar & Apr & May\\
+\midrule
+WP1: audited questions and page map & \blk & & & & & & \\
+WP2: 4090 pilot and frozen protocol & \blk & \blk & & & & & \\
+WP3: selector and correctness checks & & \blk & \blk & & & & \\
+WP4: paired quality and timing data & & & \blk & \blk & & & \\
+WP5: sensitivity and failure analysis & & & & \blk & \blk & & \\
+WP6: dissertation draft and revision & & & & & \blk & \blk & \blk\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The critical path is access $\rightarrow$ compatible baseline $\rightarrow$ page-level instrumentation $\rightarrow$ paired evaluation. Data screening and the targeted literature audit can proceed while access is pending. If the implementation cannot fit core 8K/16K conditions on one 4090, the plan will reduce model/runtime demands consistently across methods and report narrower scope. If Q does not show reproducible evidence omissions on validated multi-document items, the central mechanism is unsupported and C will not be presented as an improvement. If C improves page coverage but not answers, the result is diagnostic rather than a successful method. If C adds enough overhead to eliminate speed over D, the efficiency claim fails. A direct prior equivalent in the targeted audit would require reframing or replacing the method claim.
+
+\section{Ethics, reproducibility and limits}
+Primary data and model are public research resources; licence terms will be checked before redistribution. The experiment does not require personal participant data. Scripts will record item IDs, document order, token counts, page mappings, model and code revisions, precision, parameters, seeds, hardware and raw timings. Released examples, if any, will follow source licences. A negative result is informative for the proposed failure mechanism and will be reported without retrospectively changing the main question.
+
+This proposal is limited by one primary model, a small number of lengths, English QA, imperfect supporting-fact annotations and a single-device implementation. It cannot demonstrate general performance across every architecture or deployment stack. The selector does not reduce stored KV memory, does not accelerate prefill by design and does not solve reasoning failures after correct pages have been read. These limits define what the planned measurements can support.
+
+\chapter{Conclusion}\label{ch:conclusion}
+This proposal asks a specific question within long-context sparse attention: can an unchanged decode page budget better preserve evidence spread across documents? It starts from Quest's established query-aware scores, changes only the final page choice and tests that change against both a direct sparse baseline and dense attention. Planned evidence combines selected-page coverage, final-answer quality and measured end-to-end latency. The work is feasible as a proposal without a pre-submission GPU experiment, while method and speed claims remain conditional on 4090 access, a compatibility pilot and a targeted prior-work audit. If those checks or the main comparisons fail, the project will narrow or replace the claim rather than present an unmeasured improvement.
+
+{\footnotesize\bibliographystyle{ieeebib}\bibliography{references}}
+\addcontentsline{toc}{chapter}{Reference}
+\end{document}

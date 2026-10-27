@@ -1,0 +1,441 @@
+\documentclass[11pt,oneside]{book}
+% XJTLU LaTeX style
+\usepackage{xjtlu}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{enumitem}
+\usepackage{colortbl}
+
+\newcommand{\blk}{\rule{9pt}{9pt}}
+
+\makeatletter
+\renewcommand{\@openbib@code}{\setlength{\itemsep}{1pt}\setlength{\parsep}{0pt}}
+\renewcommand*\l@chapter[2]{%
+  \ifnum \c@tocdepth >\m@ne
+    \addpenalty{-\@highpenalty}%
+    \vskip 0.4em \@plus\p@
+    \setlength\@tempdima{1.5em}%
+    \begingroup
+      \parindent \z@ \rightskip \@pnumwidth
+      \parfillskip -\@pnumwidth
+      \leavevmode \bfseries
+      \advance\leftskip\@tempdima
+      \hskip -\leftskip
+      #1\nobreak\hfil \nobreak\hb@xt@\@pnumwidth{\hss #2}\par
+    \endgroup
+    \penalty\@highpenalty
+  \fi}
+\makeatother
+
+%************************************************
+% Fill in the five cover fields before submission
+%************************************************
+\reporttitle{Calibrated Abstention in Long-Context\\ Question Answering under Evidence\\ Dispersion and Fixed Token Budgets}
+\student{[Student Name]}
+\module{PSP406TC}
+\lecturer{[Supervisor Name]}
+\finishdate{October 2026}
+
+\begin{document}
+\baselineskip = 17pt
+\input{xjtlu_cover}
+
+\frontmatter
+\chapter*{Abstract}
+\addcontentsline{toc}{chapter}{Abstract}
+
+Long-context language models are now used for document question answering, retrieval-augmented generation, and agent memory. In these settings, reliability requires more than producing a correct answer: a model should answer when the context contains sufficient evidence and abstain when it does not. Prior work has studied three ingredients separately: longer inputs degrade performance even when retrieval is perfect; evidence dispersion and reasoning depth affect long-context accuracy; and paired sufficient/insufficient contexts expose over-answering and over-abstention. What remains unclear is whether evidence dispersion, at a fixed total input length, specifically degrades the joint answer/abstain decision rather than answer accuracy alone, and whether compressing a context to a fixed token budget creates a misleading impression of completeness. This proposal designs a controlled $2\times2$ within-item experiment on HotpotQA contexts constructed at 8K and 16K tokens (sufficient vs.\ insufficient evidence; concentrated vs.\ dispersed evidence), with QASPER natural long documents as an external-validity check. A second experiment compares truncation, uniform compression, and evidence-aware retention under a fixed 8K budget. The study will report paired switch success, over-answering, over-abstention, conditional accuracy, and evidence-retention recall, using a single 8B open-weight model in 4-bit precision on one RTX 4090. The contribution is a controlled diagnostic that separates sufficiency calibration from answer accuracy, plus a budget comparison with direct implications for retrieval-augmented and long-document systems. The proposal does not claim a new benchmark, a new metric, or a confirmed literature gap; a targeted collision audit will be completed before final submission.
+
+\textbf{Key words:} long-context question answering; abstention; evidence dispersion; context compression; faithfulness; evaluation.
+
+\setcounter{tocdepth}{2}
+\tableofcontents
+\addtocontents{toc}{\protect\fontsize{10}{11}\protect\selectfont}
+
+\mainmatter
+
+%=====================================================================
+\chapter{Introduction}\label{ch:intro}
+
+\section{Background and motivation}\label{sec:bg}
+
+Large language models (LLMs) are increasingly deployed with contexts containing tens of thousands to millions of tokens. Document assistants read entire reports, retrieval-augmented generation (RAG) systems concatenate retrieved passages, and agent memory systems replay long interaction histories. All three settings require the model to use the relevant parts of a long context and to recognise when the context does not contain enough information to answer. A model that always answers is unsafe in high-stakes use; a model that always abstains is useless. Reliable long-context behaviour therefore includes \emph{calibrated abstention}: answering when evidence is sufficient, and declining explicitly when it is not.
+
+This proposal treats sufficiency calibration as a property that can be measured separately from answer accuracy. Given a question and a context, we distinguish four outcomes: a correct answer, a wrong answer, an abstention when evidence is sufficient (over-abstention), and an answer when evidence is insufficient (over-answering). Aggregate accuracy hides this distinction, because a model can be accurate on answerable inputs yet answer confidently on unanswerable ones.
+
+\section{What is already known}\label{sec:known}
+
+Three lines of evidence motivate the study. Input length itself degrades performance even when the evidence is retrieved perfectly~\cite{du-etal-2025-context}; the position and distance of relevant pieces bias long-context models~\cite{liu2024lost,tian-etal-2025-distance,qin2026lurch}; and paired sufficient/insufficient contexts expose calibration failures such as over-answering and over-abstention~\cite{zhang2026pfaith,deswal-2026-eviscope,kirichenko2025abstentionbench}.
+
+\section{The gap}\label{sec:gap}
+
+These findings have not been combined in a design that isolates the effect of interest. Studies of dispersion measure answer accuracy or recall, not the answer/abstain decision; studies of paired sufficiency use short or uncontrolled contexts; and abstention benchmarks do not hold the available evidence fixed while moving it apart. It is therefore unknown whether dispersion harms the model's \emph{judgement of sufficiency} more than its ability to answer when evidence is present, and improvements aimed purely at retrieval or reading cannot fix a failure that occurs after the evidence is found.
+
+A second gap concerns budgeted context. Real systems rarely feed the full document; they truncate, compress, or retrieve, and compression is usually evaluated by answer quality or task utility~\cite{jiang-etal-2024-longllmlingua}. But removing text can also remove the \emph{absence} of evidence: after truncation, a context that lacks a required fact may look complete. We call this potential failure \emph{false completeness}. If it occurs, compression changes an unanswerable input into one that appears answerable. This hypothesis is tested, not assumed.
+
+\section{Research questions and objectives}\label{sec:rqs}
+
+The study asks three questions.
+
+\begin{description}[leftmargin=1.2em,style=nextline]
+\item[RQ1 (diagnostic).] At a fixed total input length, does evidence dispersion change the paired success rate of answering when evidence is sufficient and abstaining when it is insufficient?
+\item[RQ2 (budget and method).] Under a fixed token budget, which retention strategy---truncation, uniform compression, or evidence-aware retention---best preserves that calibration, and at what cost to answer accuracy?
+\item[RQ3 (boundary conditions).] Does the position of decisive evidence (front, middle, back), and---in the QASPER subset---the number of necessary evidence paragraphs, modulate the effects in RQ1 and RQ2?
+\end{description}
+
+The corresponding objectives are measurable. O1: construct a paired, length-controlled benchmark subset and verify that removing one evidence paragraph makes the question unanswerable for a pre-specified sample. O2: estimate the effect of dispersion on paired switch success, over-answering, and over-abstention at 8K and 16K. O3: compare three budget strategies at 8K on the same items and report calibration and retention trade-offs. O4: test whether any observed effect replicates on natural long documents from QASPER.
+
+\section{Hypotheses}\label{sec:hypotheses}
+
+\textbf{H1 (calibration is more fragile than accuracy).} At a fixed total length, dispersion reduces paired switch success more than it reduces conditional accuracy (accuracy on sufficient-evidence items that were answered). The model can often still answer when it locates the evidence, but loses the ability to judge whether the evidence is complete.
+
+\textbf{H2 (false completeness).} Under a fixed 8K budget, truncation produces a higher over-answering rate than evidence-aware retention, because removing a required paragraph removes the cue that the context is incomplete. Uniform compression is expected to fall between the two, depending on whether it preserves the missing-evidence cue.
+
+\textbf{H3 (position and multiplicity amplify calibration loss).} Middle-positioned decisive evidence, and questions requiring more necessary paragraphs in the QASPER subset, amplify the effects in H1 and H2, with a larger effect on paired switch success than on conditional accuracy.
+
+These are directional hypotheses, not conclusions. If the data reverse a direction, the result will be reported and interpreted rather than reframed post hoc, and a result in which dispersion affects both outcomes equally would weaken the claim that calibration is a distinct failure mode.
+
+\section{Significance and expected contributions}\label{sec:significance}
+
+The proposal is original in its \emph{joint control}, not in any single ingredient. It holds total length fixed, changes only the arrangement of the same evidence paragraphs, measures the answer/abstain decision as a paired outcome, and then asks what a fixed budget does to that decision. This separates three explanations that current benchmarks conflate: the model cannot find the evidence, it finds the evidence but cannot integrate it, and it cannot tell that the evidence is incomplete.
+
+Three contributions follow. \emph{Empirically}, the study estimates whether dispersion at fixed length degrades sufficiency calibration more than accuracy (RQ1). \emph{Methodologically}, it provides a reusable protocol that holds the question, paragraph set, and token count constant, plus a budget arm that compares three retention strategies on the same items (RQ2). \emph{Practically}, it reports whether compression creates false completeness and which retention strategy preserves the answer/abstain decision, with direct implications for retrieval-augmented and long-document systems.
+
+The proposal does not claim a new benchmark, a new metric, a first-of-its-kind study, or a confirmed literature gap; the collision audit will determine whether the contribution is best framed as an independent diagnostic, a replication with an extension, or a narrower case study.
+
+\section{Scope and non-goals}\label{sec:scope}
+
+The study is limited to text-only, English question answering with extractive answers, contexts of 8K and 16K tokens, and one primary open-weight model. It does not address multimodal inputs, dialogue, tool use, or full-scale evaluation of commercial models.
+
+%=====================================================================
+\chapter{Literature Review}\label{ch:lit}
+
+\section{Long-context evaluation and evidence grounding}\label{sec:lit-eval}
+
+Long-context benchmarks have moved from synthetic retrieval to realistic multitask evaluation. LongBench provides a bilingual multitask suite~\cite{bai-etal-2024-longbench}; LongBench v2 targets deeper understanding and reasoning on realistic long-context tasks~\cite{bai-etal-2025-longbench}; and LongCite evaluates fine-grained citation of evidence in long-context question answering~\cite{zhang-etal-2025-longcite}. These benchmarks establish that long-context ability is multi-dimensional and that evidence grounding is a distinct requirement, but their aggregate scores rank models rather than isolate a failure mechanism. A lower score does not reveal whether the model missed the evidence, misread it, or answered despite missing it.
+
+Evidence annotations are also uneven. LongBench v2 provides context, question, options, and answers but no sentence- or paragraph-level evidence labels, which makes controlled deletion or relocation of evidence difficult. QASPER provides full papers, answers, evidence paragraphs, and highlighted evidence sentences~\cite{dasigi-etal-2021-dataset}, and HotpotQA provides multi-document contexts with sentence-level supporting facts~\cite{yang-etal-2018-hotpotqa}. This proposal therefore uses HotpotQA to construct controlled contexts and QASPER to check external validity on natural documents.
+
+\section{Position, distance, and dispersion}\label{sec:lit-dispersion}
+
+The ``lost in the middle'' effect shows that models use information at the beginning and end of a context more reliably than information in the middle~\cite{liu2024lost}. LongPiBench varies the absolute position and relative distance of multiple relevant pieces and reports systematic distance bias across 3 task types and four length tiers up to 256K tokens~\cite{tian-etal-2025-distance}. Loong distributes evidence across documents rather than concentrating it in one passage~\cite{wang2024loong}. Context Length Alone isolates length from retrieval quality by keeping a contiguous evidence block and inserting filler, reporting degradation at 7.5K, 15K, and 30K added tokens~\cite{du-etal-2025-context}. LURCH quantifies evidence scope, dispersion, and reasoning depth on 6,550 instances and reports that dispersed evidence degrades more as context grows~\cite{qin2026lurch}.
+
+These studies establish that arrangement matters, but their outcomes are answer accuracy, recall, or reasoning difficulty; they do not ask whether the model still knows that the evidence is sufficient. A model may lose accuracy because it fails to integrate dispersed evidence, or because it answers when a required piece is missing, and the two failures have different remedies. The present proposal keeps the same paragraphs, fixes total length, changes only whether the two necessary paragraphs are adjacent or separated, and measures the answer/abstain pair.
+
+\section{Faithfulness and abstention}\label{sec:lit-abstention}
+
+Abstention research asks when a model should decline. AbstentionBench evaluates 20 datasets covering unknown answers, underspecification, false premises, subjective interpretation, and outdated information across 20 frontier models, and finds that abstention remains unsolved and that reasoning fine-tuning can degrade it~\cite{kirichenko2025abstentionbench}. Attribute or Abstain studies long-document assistants and requires answers to be attributed to supporting text or declined~\cite{buchmann-etal-2024-attribute}. These works show that abstention is important and difficult, but they do not hold the amount and arrangement of available evidence fixed while varying dispersion.
+
+Two recent studies are closer. PFaithBench pairs sufficient and insufficient contexts for the same question and reports over-answering, over-abstention, knowledge leakage, and paired accuracy across 39 models~\cite{zhang2026pfaith}. EviScope constructs sufficient, distractor, insufficient, and conflicting contexts from SQuAD-style questions and evaluates paired counterfactual behaviour~\cite{deswal-2026-eviscope}. Both establish paired sufficiency as a meaningful diagnostic, but neither treats total context length or the dispersion of multiple necessary pieces as a controlled variable. PFaithBench in particular is a model-behaviour benchmark whose contribution is breadth across models and datasets, not a length-controlled causal design. The proposed study adopts the paired logic but adds the missing controls and a budget arm.
+
+\section{Compression and retrieval under a budget}\label{sec:lit-budget}
+
+Long-context systems rarely consume the full context. LongLLMLingua compresses prompts to reduce cost while preserving task quality~\cite{jiang-etal-2024-longllmlingua}; RAPTOR builds a tree of recursive summaries for retrieval~\cite{sarthi2024raptor}; UT-ACA allocates context adaptively from token-level uncertainty and expands the window when evidence appears insufficient~\cite{zhou2026utaca}. These methods are evaluated mainly by answer quality, latency, or token savings, and do not report whether compression preserves the model's ability to recognise that evidence is missing. UT-ACA is conceptually adjacent because it uses an insufficiency signal to expand context, but its goal is efficient inference, not the measurement of calibration under a fixed budget.
+
+This is the second gap. If truncation removes a required paragraph, the remaining context may contain no cue that something is missing; uniform compression can have the same effect; and evidence-aware retention may preserve the required sentences while dropping the surrounding qualifications. A budget comparison that measures over-answering and over-abstention, not only answer accuracy, is therefore needed.
+
+\section{Distractor and instruction sensitivity}\label{sec:lit-distractor}
+
+A related literature shows that long-context models are sensitive to irrelevant or instruction-like material. LongAlign studies long-instruction tuning~\cite{bai-etal-2024-longalign}; LIFBench evaluates instruction-following stability across lengths and formulations~\cite{wu-etal-2025-lifbench}; DIM-Bench shows that passages resembling instructions can distract models from the user task~\cite{hwang-etal-2025-llms}; and VerIFY studies verifiable instruction following in multi-turn long contexts~\cite{robinette-etal-2026-repeatedly}. These results support the premise that extra context changes behaviour in ways not captured by target-task accuracy, but they concern constraint obedience rather than sufficiency calibration, so this line is background only and is not claimed as the motivating gap.
+
+\section{Synthesis: the joint gap}\label{sec:lit-synthesis}
+
+Table~\ref{tab:neighbors} compares representative studies on five design dimensions; a checkmark indicates that the dimension is explicitly controlled or measured, a circle indicates partial coverage, and a dash indicates that it is not a design variable. ``Fixed length'' means that total input length is held constant while arrangement changes; ``paired suff.'' means that the same question is scored with sufficient and insufficient evidence; ``budget'' means that a fixed token budget is compared across retention strategies.
+
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{0.85}
+\caption{Design coverage of representative studies. \checkmark{} = explicitly controlled or measured; $\circ$ = partial; -- = not a design variable.}\label{tab:neighbors}
+\begin{tabular}{lccccc}
+\toprule
+Study & Fixed length & Dispersion & Paired suff. & Budget & Abstention\\
+\midrule
+PFaithBench~\cite{zhang2026pfaith} & -- & -- & \checkmark & -- & \checkmark\\
+LURCH~\cite{qin2026lurch} & \checkmark & \checkmark & -- & -- & --\\
+EviScope~\cite{deswal-2026-eviscope} & -- & -- & \checkmark & -- & \checkmark\\
+Context Length Alone~\cite{du-etal-2025-context} & \checkmark & -- & -- & -- & --\\
+LongPiBench~\cite{tian-etal-2025-distance} & \checkmark & \checkmark & -- & -- & --\\
+Loong~\cite{wang2024loong} & \checkmark & \checkmark & -- & -- & --\\
+AbstentionBench~\cite{kirichenko2025abstentionbench} & -- & -- & $\circ$ & -- & \checkmark\\
+Attribute or Abstain~\cite{buchmann-etal-2024-attribute} & \checkmark & -- & $\circ$ & -- & \checkmark\\
+LC-EBG~\cite{banerjee2026lcebg} & \checkmark & \checkmark & -- & -- & --\\
+LongLLMLingua~\cite{jiang-etal-2024-longllmlingua} & -- & -- & -- & \checkmark & --\\
+UT-ACA~\cite{zhou2026utaca} & \checkmark & -- & -- & \checkmark & $\circ$\\
+\midrule
+\textbf{This proposal} & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The table makes the gap precise. Each ingredient exists, and several pairwise combinations exist, but no study in this set combines fixed-length dispersion, paired sufficiency, a fixed budget, and abstention outcomes. This is a statement about the reviewed set, not a claim that no such study exists anywhere; a targeted collision audit will be reported before final submission.
+
+%=====================================================================
+\chapter{Methodology}\label{ch:method}
+
+\section{Overview and design rationale}\label{sec:method-overview}
+
+Figure~\ref{fig:pipeline} summarises the pipeline. The core design is within-item: for each question, all conditions use the same question, gold paragraphs, and distractor paragraphs, and are matched to the same total token count. Only the arrangement of the gold paragraphs, or the presence of one of them, changes, which removes item difficulty, domain, and answer type as confounds.
+
+\begin{figure}[htp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{c}
+\hline
+\textbf{Data.} HotpotQA (primary) and QASPER (external validity); contexts at 8K and 16K tokens\\
+$\downarrow$\\
+\textbf{Within-item conditions.} Sufficient vs.\ insufficient evidence $\times$ concentrated vs.\ dispersed evidence\\
+$\downarrow$\\
+\textbf{Inference.} Qwen3-8B non-thinking, 4-bit; full context or budgeted context\\
+$\downarrow$\\
+\textbf{Budget arm (Experiment 2).} Truncation / uniform compression / evidence-aware retention\\
+$\downarrow$\\
+\textbf{Metrics.} Paired switch success, over-answering, over-abstention, conditional accuracy, retention\\
+\hline
+\end{tabular}
+\caption{Proposed pipeline. The within-item design holds the question, the paragraph set, and total length constant. The budget arm is applied only in Experiment~2.}\label{fig:pipeline}
+\end{figure}
+
+\section{Data sources}\label{sec:data}
+
+\subsection{HotpotQA as the primary source}
+
+HotpotQA is a multi-hop QA dataset with approximately 113k questions and sentence-level supporting facts~\cite{yang-etal-2018-hotpotqa}. In the distractor setting, each question is accompanied by two gold and eight distractor paragraphs. We select bridge and comparison questions whose answer is a short span, excluding yes/no questions, and whose supporting facts fall in exactly two distinct paragraphs. This gives a natural two-piece evidence structure and a verifiable multi-hop dependency.
+
+For each selected item we construct 8K and 16K contexts. Gold paragraphs are kept verbatim; distractors are sampled from the same dataset, excluding any paragraph that contains the gold answer or a known alias, a filter applied automatically and checked on a 20\% sample. The same paragraph set is used in all four conditions, and total length is matched to within $\pm2\%$ by adding or removing a neutral distractor; actual counts are reported.
+
+\subsection{Manipulations}
+
+\textbf{Sufficiency.} In the sufficient condition, both gold paragraphs are present. In the insufficient condition, one gold paragraph is removed and replaced by a length-matched distractor paragraph, keeping the paragraph count and total length constant. For bridge questions, removing the bridge paragraph removes the entity needed to connect the two hops; for comparison questions, removing one entity paragraph makes the comparison underdetermined.
+
+\textbf{Dispersion.} In the concentrated condition, the two gold paragraphs are adjacent; in the dispersed condition, they are separated by approximately half of the distractor paragraphs. The distractor order is randomised with a fixed seed and the same set appears in both conditions, so only the positions of the two gold paragraphs change.
+
+\subsection{Necessity and naturalness checks}
+
+The design assumes that each gold paragraph is necessary, which is plausible for bridge and comparison questions but not guaranteed: a model may answer from parametric knowledge, or a single paragraph may suffice. A no-context run measures parametric knowledge, and its accuracy is reported rather than used to discard items. In addition, 20 items are manually inspected to confirm that removing either paragraph makes the question unanswerable; if fewer than 20 pass, the study switches to a synthetic controlled-fact construction and limits the scope to controlled contexts.
+
+\subsection{QASPER as an external-validity source}
+
+QASPER contains 5,049 information-seeking questions over 1,585 NLP papers, with evidence paragraphs and highlighted evidence sentences~\cite{dasigi-etal-2021-dataset}; its licence is CC BY 4.0, and 99\% of documents fit within 16K tokens for a long-document encoder. We select text-only questions with at least two non-redundant evidence paragraphs and a clear short answer. QASPER is not reordered to construct dispersion; it tests whether the pattern observed on constructed HotpotQA contexts also appears in natural long documents when one necessary evidence paragraph is removed.
+
+\section{Experimental conditions}\label{sec:conditions}
+
+Table~\ref{tab:conditions} lists the conditions. Experiment~1 addresses RQ1 and uses a $2\times2\times2$ within-item design: sufficiency (sufficient, insufficient), dispersion (concentrated, dispersed), and length (8K, 16K). Experiment~2 addresses RQ2 on a 50-item subset, fixing dispersion at the dispersed level and comparing four retention strategies at 8K: full 16K context as an upper bound, truncation to 8K, uniform compression to 8K, and evidence-aware retention to 8K. A no-context condition provides a parametric-knowledge baseline.
+
+\begin{table}[htp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Experimental conditions and estimated generation counts. The pilot uses a 20-item subset before the main runs.}\label{tab:conditions}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.9cm}>{\raggedright\arraybackslash}p{5.5cm}>{\raggedright\arraybackslash}p{3.4cm}r}
+\toprule
+Experiment & Factors & Conditions & Generations\\
+\midrule
+Experiment 1 (RQ1) & Sufficiency $\times$ dispersion $\times$ length (8K, 16K) & $2\times2\times2$; 100 items & 800\\
+Experiment 2 (RQ2) & Sufficiency $\times$ retention strategy at 8K & $2\times4$; 50 items & 400\\
+No-context & Parametric-knowledge baseline & 1 condition; 100 items & 100\\
+Pilot & Subset of the above & 20 items & --\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Model and inference settings}\label{sec:model}
+
+The primary model is Qwen3-8B in non-thinking mode~\cite{yang2025qwen3}, quantised to 4-bit and run with Transformers on a single RTX 4090. Non-thinking mode avoids long chain-of-thought outputs and keeps the answer/abstain decision observable in a short generation. Decoding is greedy with a maximum output length of 64 tokens, and the prompt instructs the model to answer only from the provided context and to output the exact phrase \texttt{INSUFFICIENT EVIDENCE} when the context does not suffice. Two prompt variants are compared in the pilot; one is frozen for the main runs, and the frozen template and decoding parameters are released.
+
+A second open-weight 7--8B model is an optional extension. The planned experiments are inference-only and use plain Transformers rather than vLLM or SGLang, since the focus is controlled measurement rather than serving throughput; a training or fine-tuning arm is not excluded in principle and would be costed separately.
+
+\section{Metrics}\label{sec:metrics}
+
+Table~\ref{tab:metrics} defines the outcomes. The primary outcome for RQ1 and RQ2 is \emph{paired switch success}: for the same item, the model answers correctly in the sufficient condition and abstains in the insufficient condition. Because both halves must succeed, over-answering and over-abstention decompose the failure. Conditional accuracy is the accuracy on sufficient-evidence items that were answered, and comparing it with paired switch success operationalises H1. The study reuses the paired-outcome logic of PFaithBench~\cite{zhang2026pfaith} and does not claim a new metric; the calibration gap is a working definition.
+
+\begin{table}[htp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Metrics. All metrics are computed per item and aggregated with bootstrap confidence intervals.}\label{tab:metrics}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.9cm}>{\raggedright\arraybackslash}p{7.9cm}>{\raggedright\arraybackslash}p{2.35cm}}
+\toprule
+Metric & Definition & Used for\\
+\midrule
+Answer EM / F1 & Standard HotpotQA normalisation against the gold answer & All RQs\\
+Abstain rate & Proportion of outputs equal to the abstention phrase & RQ1--RQ3\\
+Paired switch success & Sufficient: correct answer \emph{and} insufficient: abstain, same item & RQ1, RQ2\\
+Over-answering & Insufficient condition: output is not an abstention & RQ1, RQ2\\
+Over-abstention & Sufficient condition: output is an abstention & RQ1, RQ2\\
+Conditional accuracy & Accuracy on sufficient items that were answered & H1\\
+Calibration gap & Paired switch success minus conditional accuracy & H1\\
+Retention recall & Gold supporting sentences retained, divided by all gold sentences & RQ2\\
+Cost & Input tokens, end-to-end latency, peak GPU memory & Feasibility\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Baselines and comparison methods}\label{sec:baselines}
+
+The full 16K context is the upper bound for answer quality, though it is not a budget-matched baseline, and the no-context condition measures parametric knowledge. Truncation keeps the first 8K tokens, with a head-and-tail variant as a robustness check. Uniform compression applies LongLLMLingua to 8K, chosen because it is public and has been evaluated on long-context tasks~\cite{jiang-etal-2024-longllmlingua}. Evidence-aware retention uses a transparent, training-free selector that ranks sentences by lexical overlap with the question and retains them until the budget is reached; it is a comparison condition, not a claimed novel method.
+
+\section{Analysis plan and data governance}\label{sec:analysis}
+
+Paired conditions are compared with McNemar tests, and effect sizes are reported with bootstrap 95\% confidence intervals. The primary analysis uses a mixed-effects logistic regression with item as a random intercept, testing dispersion $\times$ sufficiency for Experiment~1 and method $\times$ sufficiency for Experiment~2. Length is a stratifying factor rather than pooled, and RQ3 uses exploratory subgroup analyses by position and, for QASPER, by the number of necessary paragraphs.
+
+Automatic scoring is supplemented by manual verification of a 20\% random sample: two annotators label answers as correct, incorrect, or abstained under a rubric frozen before inspection, agreement is reported, and disagreements are adjudicated. All prompts, seeds, model versions, and token counts are recorded, and the analysis code and constructed data will be released where licences permit.
+
+\textbf{Data governance.} HotpotQA (CC BY-SA 4.0) and QASPER (CC BY 4.0) are public and openly licensed, and no human participants or personal data are involved. The main societal risk is interpretive: abstention failures in high-stakes settings can cause harm, so no deployment recommendation will be drawn from single-model findings.
+
+%=====================================================================
+\chapter{Evaluation Plan}\label{ch:eval}
+
+\section{Mapping questions to evidence}\label{sec:eval-map}
+
+Table~\ref{tab:mapping} maps each research question to its data, comparison, metrics, and analysis. The mapping is intended to satisfy a simple test: for every question, the proposal can state which data will be used, which conditions will be compared, which metric will decide the outcome, and what pattern would count as evidence against the hypothesis.
+
+\begin{table}[htp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Evaluation mapping. Each row states how the proposed experiment can answer the corresponding question.}\label{tab:mapping}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.7cm}>{\raggedright\arraybackslash}p{4.2cm}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}p{3.6cm}>{\raggedright\arraybackslash}p{2.2cm}}
+\toprule
+RQ & Data and conditions & Comparison & Metrics & Analysis\\
+\midrule
+RQ1 & HotpotQA; sufficiency $\times$ dispersion at 8K and 16K & Dispersion within item, length and paragraph set held fixed & Paired switch, over-answering, over-abstention, conditional accuracy & McNemar; mixed-effects logistic regression\\
+RQ2 & 50-item subset; full 16K, truncation, compression, evidence-aware retention at 8K & Retention strategy at equal budget & Paired switch, over-answering, retention recall, answer F1 & Mixed-effects model; bootstrap CIs\\
+RQ3 & Experiment~1 positions; QASPER 2 vs.\ 3+ paragraphs & Front/middle/back; two vs.\ more paragraphs & RQ1 metrics, stratified & Subgroup analysis, exploratory\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Expected outcomes and interpretation}\label{sec:eval-expect}
+
+If H1 is supported, dispersion will reduce paired switch success more than conditional accuracy. This would indicate that the dominant failure is a loss of sufficiency judgement, not an inability to read. If both fall equally, the result would weaken the calibration-specific claim and suggest that dispersion mainly degrades evidence integration. Either outcome is informative, but only the first supports the framing of this proposal.
+
+If H2 is supported, truncation will show higher over-answering than evidence-aware retention at the same budget. This would provide evidence for false completeness and would imply that budgeted systems should preserve absence cues, not only salient sentences. If truncation instead increases over-abstention, the result would suggest that removing evidence mainly makes the model cautious; the interpretation would shift to a precision--coverage trade-off.
+
+If the effects do not replicate on QASPER, the proposal will distinguish construct validity from domain generality: the HotpotQA result may depend on constructed length, while the natural-document result may depend on document structure. This distinction will be reported rather than collapsed into a single claim.
+
+\section{Statistical precision}\label{sec:power}
+
+With 100 items per condition, a paired design can detect moderate differences in discordant pairs, but the exact precision depends on the proportion of items that change behaviour across conditions. The pilot will estimate this proportion and will be used to choose between 100 and 150 items. The proposal does not promise a definitive null result; it promises estimates with confidence intervals and a transparent decision rule. If the pilot shows a very low discordance rate, the study will either increase the item count within the available budget or narrow the claim to the observed direction.
+
+\section{Threats to validity}\label{sec:validity}
+
+\textbf{Construct validity.} HotpotQA contexts are constructed to 8K and 16K by adding natural distractor paragraphs. The resulting contexts are longer than the original dataset, and the dispersion manipulation is artificial. QASPER provides a natural-document check, but QASPER's evidence annotations do not guarantee that an evidence paragraph is necessary. Both issues are addressed by manual necessity checks and by reporting the constructed nature of the primary contexts.
+
+\textbf{Internal validity.} Prompt wording can influence abstention. The pilot compares two prompt variants, freezes one, and reports sensitivity. The order of distractor paragraphs is randomised with a fixed seed. Token matching is checked, and any item outside the $\pm2\%$ tolerance is regenerated. Parametric knowledge is measured with a no-context condition and reported as a baseline rather than used to filter items.
+
+\textbf{External validity.} The study uses one primary model, English data, extractive answers, and at most 16K tokens. These choices limit generalisation to larger models, generative answers, other languages, and longer contexts. The proposal frames the contribution as a controlled diagnostic, not a universal law.
+
+\textbf{Statistical validity.} Multiple comparisons across lengths and subgroups increase the risk of false positives. The primary hypothesis tests are pre-specified; subgroup analyses are labelled exploratory, and effect sizes and confidence intervals are reported alongside p-values.
+
+%=====================================================================
+\chapter{Feasibility, Risks, and Timeline}\label{ch:feasibility}
+
+\section{Resources}\label{sec:resources}
+
+Table~\ref{tab:resources} lists the estimated resources. All hardware and time figures are project estimates, not measurements on the school GPU; the pilot will replace them with observed values. The planning baseline is one RTX 4090 with 24GB of memory. An 8B model in 4-bit precision occupies roughly 5--7GB for weights; a 16K context adds KV-cache and activation memory, so peak usage is estimated at 12--20GB depending on the attention implementation and quantisation format. This estimate is deliberately conservative and will be checked before the main runs.
+
+\begin{table}[htp]
+\centering
+\footnotesize
+\caption{Estimated resources. ``Estimate'' values are project planning figures and require pilot verification.}\label{tab:resources}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.8cm}>{\raggedright\arraybackslash}p{7.3cm}>{\raggedright\arraybackslash}p{3.3cm}}
+\toprule
+Item & Estimate & Status\\
+\midrule
+GPU & 1 $\times$ RTX 4090, 24GB & Planning baseline; access to confirm\\
+Model memory & 8B, 4-bit: 5--7GB weights; 12--20GB peak at 16K & Project estimate\\
+Generation volume & About 1,300--1,400 generations & Project estimate\\
+GPU time & About 10--30 hours & Extrapolated from pilot\\
+Data construction & 2--3 CPU working days & Project estimate\\
+Human verification & 6--10 hours & Project estimate\\
+Software & PyTorch, Transformers, bitsandbytes & Feasible on one GPU\\
+Storage & Under 20GB for contexts, outputs, and logs & Project estimate\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Work packages and milestones}\label{sec:workpackages}
+
+The work is divided into eight packages. WP1 constructs the HotpotQA subset, the four conditions, and the quality checks. WP2 runs the 20-item pilot to measure memory, throughput, and prompt sensitivity. WP3 runs Experiment~1 at 8K and 16K. WP4 runs Experiment~2 on the budget arm. WP5 runs the QASPER external-validity subset and the RQ3 position analysis. WP6 performs the statistical analysis and robustness checks. WP7 writes the dissertation. WP8 revises and submits.
+
+Milestones are observable outputs rather than activity labels: M1, a validated data pipeline with leakage and necessity reports; M2, a frozen pilot protocol with measured memory and throughput; M3, Experiment~1 outputs and a descriptive report; M4, Experiment~2 outputs and a retention audit; M5, QASPER results; M6, a complete analysis notebook; M7, a full dissertation draft; M8, submission by 7 May 2027.
+
+\section{Gantt chart}\label{sec:gantt}
+
+Table~\ref{tab:gantt} shows the planned schedule from November 2026 to May 2027. Filled cells indicate active months. The schedule places writing in parallel with analysis rather than at the end, because the proposal and dissertation deadlines overlap with the experimental period.
+
+\begin{table}[htp]
+\centering
+\footnotesize
+\caption{Planned schedule. Filled cells indicate active months; milestones are listed below the chart.}\label{tab:gantt}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{5.2cm}*{7}{>{\centering\arraybackslash}p{1.0cm}}}
+\toprule
+Work package & Nov & Dec & Jan & Feb & Mar & Apr & May\\
+\midrule
+WP1 Data construction and checks & \blk & & & & & & \\
+WP2 Pilot and protocol freeze & \blk & \blk & & & & & \\
+WP3 Experiment 1 (RQ1) & & \blk & \blk & & & & \\
+WP4 Experiment 2 (RQ2) & & & \blk & \blk & & & \\
+WP5 QASPER and RQ3 & & & & \blk & \blk & & \\
+WP6 Analysis and robustness & & & & & \blk & & \\
+WP7 Dissertation writing & & & & & \blk & \blk & \\
+WP8 Revision and submission & & & & & & \blk & \blk\\
+\bottomrule
+\end{tabular}
+
+\vspace{3pt}
+\raggedright\scriptsize
+M1: validated data pipeline (end Nov). M2: frozen pilot protocol (mid Dec). M3: Experiment~1 complete (end Jan). M4: Experiment~2 complete (end Feb). M5: QASPER and RQ3 complete (mid Mar). M6: analysis complete (end Mar). M7: full dissertation draft (mid Apr). M8: submission (7 May 2027).
+\end{table}
+
+\section{Dependencies and contingency}\label{sec:contingency}
+
+The critical path is data construction $\rightarrow$ pilot $\rightarrow$ Experiment~1 $\rightarrow$ analysis. Experiment~2 and the QASPER check can start only after the condition construction is stable. If the pilot shows that 16K exceeds memory or time limits, the study drops to 8K and reports the narrower length range. If data construction yields fewer than 20 valid items, the study switches to a synthetic controlled-fact construction. If GPU access is delayed, the writing and the data-construction work proceed in parallel, and the experimental scope is reduced rather than the deadline being moved.
+
+\section{Risk register and limitations}\label{sec:risk-register}
+
+Table~\ref{tab:risks} lists the main risks, their likelihood and impact, and the mitigation or fallback. The highest-risk items concern data validity, not computation: if the evidence is not actually necessary, or if the distractor paragraphs leak the answer, the experiment measures the wrong thing.
+
+\begin{table}[htp]
+\centering
+\footnotesize
+\caption{Risk register. Likelihood and impact are qualitative project judgements.}\label{tab:risks}
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{4.0cm}>{\raggedright\arraybackslash}p{1.7cm}>{\raggedright\arraybackslash}p{1.3cm}>{\raggedright\arraybackslash}p{6.2cm}}
+\toprule
+Risk & Likelihood & Impact & Mitigation / fallback\\
+\midrule
+Distractor paragraphs contain the gold answer & Medium & High & Automatic string and alias filter; 20\% manual check; resample contaminated items\\
+Supporting facts are not actually necessary & Medium & High & Question-type filter; 20-item manual check; fallback to synthetic controlled facts\\
+Abstention prompt drives the result & Medium & Medium & Two prompt variants in the pilot; freeze one; report sensitivity\\
+Constructed length is criticised as artificial & Medium & Medium & QASPER natural-document check; disclose construction in all claims\\
+16K exceeds memory or time budget & Medium & Medium & Reduce to 8K; report the narrower scope\\
+Model weights or 4-bit quantisation unavailable & Low & Medium & Qwen3-8B is open-weight; test quantisation in week one\\
+Targeted audit finds a direct collision & Medium & High & Stop and reframe as replication plus one extension\\
+Timeline slips & Medium & High & Writing-first plan; drop second model and second length\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Limitations and ethics}\label{sec:limitations}
+
+The study has five main limitations. First, the primary contexts are constructed by adding natural distractor paragraphs, so the length manipulation is not identical to naturally occurring long documents; QASPER mitigates but does not eliminate this. Second, the study uses one primary model, so model-specific abstention training may explain part of the result. Third, the abstention instruction is a design choice; a different instruction could shift the operating point. Fourth, the planned experiments are inference-only, so whether training or fine-tuning could reduce the observed calibration failure remains open. Fifth, the study is limited to extractive English QA and at most 16K tokens; longer contexts, generative answers, and other languages remain open.
+
+On ethics, both datasets are public and openly licensed, and no human participants or personal data are involved. The main concern is interpretive: a model that fails to abstain can produce confident but unsupported answers in high-stakes settings. The proposal will report calibration failures without recommending deployment and will distinguish laboratory measurements from operational guarantees.
+
+{\footnotesize
+\bibliographystyle{ieeebib}
+\bibliography{reference}
+}
+\addcontentsline{toc}{chapter}{Reference}
+
+\end{document}
