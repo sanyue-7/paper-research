@@ -1,8 +1,8 @@
 ---
 title: "The Sparse Frontier: Sparse Attention Trade-offs in Transformer LLMs"
-author: "Piotr Nawrot, Robert Li, Renjie Huang, Sebastian Ruder, Kelly Marchisio, Edoardo M. Ponti (Cohere / Univ. Edinburgh)"
+author: "Piotr Nawrot, Jianing Li, Renjie Huang, Sebastian Ruder, Kelly Marchisio, Edoardo Ponti (Cohere / Univ. Edinburgh)"
 year: 2025
-journal: "arXiv (internship at Cohere)"
+journal: "Findings of ACL 2026（arXiv 2025）"
 tags: [评测/实证分析, 任务/长上下文, 方法/评测方法, 技术/稀疏注意力]
 keywords: ["Sparse Frontier", "training-free 稀疏注意力", "四轴分类", "prefill/decode", "Pareto前沿", "稀疏度-长度关系"]
 pdf_link: ""
@@ -74,3 +74,7 @@ status: "已完成"
 - [[2025-Twilight]] — Top-p 动态预算 vs 本文 FlexPrefill 不稳定结论的张力
 - [[KV-Cache 压缩]] — SnapKV/Quest 的 KV 管理策略对比
 - [[2025-100-LongBench]] — "动态预算"与"诚实评测"的方法论共识
+
+## 更正记录
+
+- **2026-10-29**：按 ACL Anthology 条目页（2026.findings-acl.1926）更正作者 `Robert Li` → `Jianing Li`；venue 由 `arXiv (internship at Cohere)` 补为 `Findings of ACL 2026（arXiv 2025）`。六法名单与数字经 arXiv v2 复核无误，未改。方法级拆解另见[六方法回顾](../../协作/2026-10-29-qoder-sparse-frontier/Sparse-Frontier-六方法回顾.md)，避免本笔记重复维护。
