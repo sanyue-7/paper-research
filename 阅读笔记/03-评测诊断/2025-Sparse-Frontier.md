@@ -40,6 +40,10 @@ status: "已完成"
 | Ada-SnapKV | Decode | Token | 自适应 | 驱逐 |
 | Quest | Decode | 页 | 均匀 | 完整保留 |
 
+### 方法集合边界
+
+上述六法是横跨设计维度的代表性 training-free 样本，不是所有稀疏注意力论文的方法全集。按当前 ACL 版本与作者代码，论文没有直接比较 VecAttention、BlindSight、MMInference、MM-ShiftKV、Arctic-TILT，也没有多页 PDF 的页组 sparse-prefill 预算分配实验。方法层面的近邻仍然存在：Vertical-Slash 覆盖 MInference 式结构化 prefill，FlexPrefill 覆盖 adaptive/coverage 预算，Block-Sparse 提供块稀疏 kernel 背景，Quest 覆盖 query-aware 页选择与完整 KV。因此不能把“不在 Sparse Frontier 六法中”当作新颖性证明。
+
 ### 3. 评测设置
 
 - 模型：Qwen 2.5 (7B-72B)、Llama 3.1 (8B/70B)、Gemma 3 (4B-27B，混合注意力特殊处理)
