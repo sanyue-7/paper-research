@@ -18,6 +18,7 @@ The project interprets “long-context alignment” as query-token rows retainin
 ## Current state
 
 - All 18 cited paper bodies are downloaded, integrity-checked, and structured into reading notes. The notes are analytical documents, not word-for-word translations.
+- The evidence bundle is uploaded to the private [`sanyue-7/paper-research` repository](https://github.com/sanyue-7/paper-research/commit/5078c4ca1524585701fb5c5e2953fb0b8a889958): 18 paper-body PDFs, 18 reading notes, four course PDFs, and the final report PDF. Supplementary Information was not downloaded or uploaded.
 - The revised report is a 20-page working draft against a 20-page maximum, including cover and references. It should not be submitted unchanged while its cover placeholders remain.
 - Current candidate title and method are conditional. No GPU pilot, PDF adapter validation, or RTX 4090 feasibility run is claimed.
 - The reviewed course materials do not specify report language or an AI-use declaration rule. Check the latest formal instructions before submission.
