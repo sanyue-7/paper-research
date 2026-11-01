@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-01",
+  "repository": "https://github.com/microsoft/MInference",
+  "commit": "29ef1974fcb5a1440ccf92d7d7996900230fddcf",
+  "scanned": [
+    "minference/",
+    "examples/",
+    "setup.py"
+  ],
+  "pattern": "qwen2_5_vl|qwen2.?5.?vl|Qwen2VL|mrope|modality|q.boundary|2d.boundary|grid.shape",
+  "hit_count": 0,
+  "hits": [],
+  "issue": "https://github.com/microsoft/MInference/issues/175",
+  "meaning": "No matching integration markers in specified scope; does not prove all branches or forks lack implementation.",
+  "cache": "C:\\Users\\xining\\AppData\\Local\\Temp\\codex-mminference-audit-20261101"
+}

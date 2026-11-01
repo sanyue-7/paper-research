@@ -1,0 +1,8 @@
+# Keep local build products out of Git. The 18 body PDFs and final v2 deliverable
+# are tracked in this private repository at the user's explicit request.
+/04_build/*
+!/04_build/.gitkeep
+/02_references/papers/*.pdf
+/05_delivery/*.pdf
+!/05_delivery/Proposal_Report_EN_v2_2026-11-02.pdf
+/01_source/.vscode/settings.json

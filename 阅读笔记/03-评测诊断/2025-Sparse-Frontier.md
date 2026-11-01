@@ -1,8 +1,8 @@
 ---
 title: "The Sparse Frontier: Sparse Attention Trade-offs in Transformer LLMs"
-author: "Piotr Nawrot, Robert Li, Renjie Huang, Sebastian Ruder, Kelly Marchisio, Edoardo M. Ponti (Cohere / Univ. Edinburgh)"
+author: "Piotr Nawrot, Jianing Li, Renjie Huang, Sebastian Ruder, Kelly Marchisio, Edoardo Ponti (Cohere / Univ. Edinburgh)"
 year: 2025
-journal: "arXiv (internship at Cohere)"
+journal: "Findings of ACL 2026（arXiv 2025）"
 tags: [评测/实证分析, 任务/长上下文, 方法/评测方法, 技术/稀疏注意力]
 keywords: ["Sparse Frontier", "training-free 稀疏注意力", "四轴分类", "prefill/decode", "Pareto前沿", "稀疏度-长度关系"]
 pdf_link: ""
@@ -40,6 +40,10 @@ status: "已完成"
 | Ada-SnapKV | Decode | Token | 自适应 | 驱逐 |
 | Quest | Decode | 页 | 均匀 | 完整保留 |
 
+### 方法集合边界
+
+上述六法是横跨设计维度的代表性 training-free 样本，不是所有稀疏注意力论文的方法全集。按当前 ACL 版本与作者代码，论文没有直接比较 VecAttention、BlindSight、MMInference、MM-ShiftKV、Arctic-TILT，也没有多页 PDF 的页组 sparse-prefill 预算分配实验。方法层面的近邻仍然存在：Vertical-Slash 覆盖 MInference 式结构化 prefill，FlexPrefill 覆盖 adaptive/coverage 预算，Block-Sparse 提供块稀疏 kernel 背景，Quest 覆盖 query-aware 页选择与完整 KV。因此不能把“不在 Sparse Frontier 六法中”当作新颖性证明。
+
 ### 3. 评测设置
 
 - 模型：Qwen 2.5 (7B-72B)、Llama 3.1 (8B/70B)、Gemma 3 (4B-27B，混合注意力特殊处理)
@@ -74,3 +78,7 @@ status: "已完成"
 - [[2025-Twilight]] — Top-p 动态预算 vs 本文 FlexPrefill 不稳定结论的张力
 - [[KV-Cache 压缩]] — SnapKV/Quest 的 KV 管理策略对比
 - [[2025-100-LongBench]] — "动态预算"与"诚实评测"的方法论共识
+
+## 更正记录
+
+- **2026-10-29**：按 ACL Anthology 条目页（2026.findings-acl.1926）更正作者 `Robert Li` → `Jianing Li`；venue 由 `arXiv (internship at Cohere)` 补为 `Findings of ACL 2026（arXiv 2025）`。六法名单与数字经 arXiv v2 复核无误，未改。方法级拆解另见[六方法回顾](../../协作/2026-10-29-qoder-sparse-frontier/Sparse-Frontier-六方法回顾.md)，避免本笔记重复维护。

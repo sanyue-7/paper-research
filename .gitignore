@@ -1,5 +1,8 @@
-# ---- 论文 PDF：版权敏感 + 体积大（74.9MB），不入库 ----
+# ---- 现有论文库 PDF：版权敏感 + 体积大，不入库；本 Proposal 私有工作区按用户指示跟踪 18 篇正文 ----
 *.pdf
+!开题准备/Proposal_跨页连接预算分配_2026-11/02_references/papers/PDFs/*.pdf
+!开题准备/Proposal_跨页连接预算分配_2026-11/03_course_evidence/course_materials/*.pdf
+!开题准备/Proposal_跨页连接预算分配_2026-11/05_delivery/Proposal_Report_EN_v2_2026-11-02.pdf
 
 # ---- PDF 提取的原文中间产物：可随时重新生成 ----
 **/_raw/
