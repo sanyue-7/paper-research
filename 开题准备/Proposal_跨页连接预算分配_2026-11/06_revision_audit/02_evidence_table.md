@@ -14,6 +14,7 @@
 | Qwen2.5-VL-7B is a plausible multimodal long-context backbone, but its image token count varies by resolution and page. | Qwen2.5-VL report pp. 3–5, 8–15 | Evidence-backed model characteristics; feasibility in the target environment remains untested. |
 | Page-aware budget allocation is not yet established as a novel or superior method. | Cross-source comparison of all 18 reader documents, especially FlexPrefill/CRISP/AnchorKV plus Kang/SV-RAG/PDF-WuKong | Conditional inference from the covered corpus, not exhaustive novelty proof. Use “we test whether…” and retain a no-method-gain outcome. |
 | A matched-budget evaluation can distinguish the intervention from external page retrieval or KV eviction. | Proposed protocol; distinction supported by relevant method sources above | Study design claim, not an existing empirical result. Keep exact implementation and all controls conditional on correctness gates. |
+| The public VecAttention implementation uses pooled query groups and per-group key-token indices; its vision-span dispatch may leave post-vision question tokens dense. | Pinned source audit: `anminliu/VecAttention@0c0bfcd`; sparse-kernel submodule `anminliu/vllm-flash-attention@4a6393c`; source paths and exact links in `10_vecattention_code_audit_2026-11-02.md` | Static implementation evidence only. The Proposal must use query-group/key-column units, pin the code revision, and treat question-span routing/page-token mapping as adapter correctness gates. This is not an executed adapter result. |
 | A pre-submission GPU pilot is not a known formal requirement in the reviewed course materials. | PSP406TC Marking Scheme and Seminar 3 copies in `03_course_evidence/`; local review recorded in PLANS 2026-11-01 | Evidence-backed within the reviewed copies. Still verify latest language/AI-disclosure instructions. |
 
 ## Rules for the revised report
@@ -22,3 +23,4 @@
 - Report results from papers with their model, task, phase, budget, and hardware qualifier; do not transfer metrics across settings.
 - Keep paper DOI/title/venue metadata aligned to the authoritative Paper index; when a preprint is not confirmed peer-reviewed, label it as a preprint.
 - Every numerical dataset/hardware claim in the report must have a visible citation or a traceable project source.
+- Do not describe the current VecAttention API as question-row-specific or page-aware; cite the pinned repository snapshot when discussing its native q-group/key-column interface.

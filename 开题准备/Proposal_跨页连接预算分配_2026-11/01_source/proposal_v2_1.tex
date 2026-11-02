@@ -1,0 +1,314 @@
+\documentclass[11pt,oneside]{book}
+\usepackage{xjtlu}
+\usepackage{amsmath,amssymb,booktabs,array,longtable,enumitem,url}
+\hypersetup{urlcolor=black}
+\setlist{nosep,leftmargin=1.45em}
+\setlength{\emergencystretch}{2.5em}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\ganttbar}{\textcolor{blue!70!black}{\rule{1.2em}{1.5ex}}}
+
+\reporttitle{Query-to-Evidence Connectivity under Sparse Prefill\\
+for Long-Context Multi-Page PDF Question Answering\\[0.4ex]
+\large A Matched-Budget Study}
+\student{[Name and ID to be completed]}
+\module{PSP406TC}
+\lecturer{[To be confirmed]}
+\finishdate{2 November 2026}
+
+\begin{document}
+\input{template/xjtlu_cover}
+\setlength{\baselineskip}{14.5pt}
+\setlength{\parskip}{3pt}
+\frontmatter
+\chapter{Abstract}
+Long multi-page PDFs combine prose, tables, charts, images, and layout cues. Feeding rendered pages to a vision-language model (VLM) preserves this visual information, but can create long visual-token sequences and costly prefill attention. Here, query-to-evidence alignment means how sparse prefill allocates key-token columns to the implementation's pooled query groups, with page ownership used to study access to answer-supporting pages; it does not mean training-based preference or instruction alignment. This proposal tests whether evidence-page span predicts answer-quality loss under sparse prefill, and whether page-group allocation changes that loss at a matched count of causally legal query-key token pairs.
+
+The planned study fixes the primary model, Qwen2.5-VL-7B-Instruct, the ordered page input, prompt, complete key-value (KV) cache, dense decoding path, and per-layer/head budget measured as legal query-key token pairs induced by selected key columns and the common forced set. It uses the frozen MMLongBench-Doc snapshot and the pinned VecAttention implementation as a conditional adaptation starting point. Its native sparse index associates selected key-token columns with pooled query groups; all rows in a group share the selected columns. A page-group selector is conditional on a PDF adapter and correctness gates, not an established contribution. Comparisons include dense attention, global query-score sparsity, the same-score selector without a page term, attention-mass coverage where a matched implementation is feasible, static page templates, random and uniform page quotas, and an offline gold-page diagnostic.
+
+The hypotheses remain open tests. Evidence-page span may be associated with sparse-prefill answer loss after accounting for input length and evidence type; page-group allocation may or may not help beyond simple quotas; and any quality change may or may not justify selector overhead. Evaluation will pair each sparse run with a dense run, report short-answer F1 and accuracy, treat coverage as a diagnostic, and separate selector, prefill, end-to-end latency, and peak memory. No GPU experiment or pilot is claimed as complete. A single RTX 4090 is only a planning assumption; access and runtime feasibility remain unverified.
+
+\textbf{Keywords:} sparse attention; sparse prefill; multi-page PDF question answering; query-to-evidence alignment; vision-language models; matched budget
+
+\mainmatter
+
+\chapter{Problem and Objectives}
+\section{Background and motivation}
+Long-document question answering can depend on evidence distributed across pages and represented in different forms. A supporting fact may appear in prose, a table, a chart, or page layout. Sending rendered pages directly to a VLM can preserve visual structure that text extraction may lose, but high-resolution page images can expand the visual-token sequence. The prefill stage must then process many query-key interactions before answer generation begins. Prior long-context work shows that some of this computation can be skipped, while the quality and cost of a sparse pattern depend on the model, input, attention head, and task \cite{minference,flexprefill,sparsefrontier}.
+
+This proposal isolates the allocation of prefill connections. Every method will receive the same complete PDF pages; all key and value states will be retained, and decoding will remain dense. Only the legal query-key connections computed during prefill will vary. “Alignment” is operationalized at the native index level: each selected key-token column is shared by the rows in a pooled query group, and page ownership is used to analyze access to annotated answer-supporting pages. A group may contain both question and non-question rows. This keeps the planned intervention distinct from page retrieval, page deletion, OCR conversion, visual-token pruning, and KV-cache eviction.
+
+\section{Problem statement}
+Let an ordered PDF contain rendered pages $X=(x_1,\ldots,x_P)$, let $q$ be a question, and let a fixed VLM produce answer $y$. Dense prefill computes all causally legal attention connections. A sparse method computes a subset under a connection budget. For method $M$, define the paired answer-quality change for question $q$ as
+\[
+  \Delta_q(M)=S(M,q)-S(\mathrm{Dense},q),
+\]
+where $S$ is the frozen answer score. This study asks whether sparse prefill has a larger quality cost on questions with evidence spanning multiple pages, and whether allocating a fixed legal-pair budget to page-group coverage changes that cost beyond query relevance alone or simple page quotas.
+
+The research problem is narrower than applying sparse attention to PDFs. It concerns the association between evidence-page span and paired sparse-dense answer change, and the effect of page-group allocation when the input, query score, forced connections, and attention-operation budget are held constant. Page coverage is not equivalent to evidence use or answer correctness; it will therefore be treated as a diagnostic, while answers are evaluated directly.
+
+\section{Objectives and scope}
+The objectives are to:
+\begin{enumerate}
+  \item establish a reproducible full-page PDF input and sparse-prefill evaluation path for a fixed VLM;
+  \item estimate the paired sparse-dense quality difference for single-page and cross-page questions;
+  \item test whether page-group coverage has an effect beyond query-score selection, static templates, random quotas, and uniform quotas; and
+  \item measure the quality-efficiency trade-off, including selector overhead and peak memory.
+\end{enumerate}
+
+The primary model is Qwen2.5-VL-7B-Instruct \cite{qwen25vl}. The primary task is short-answer question answering on MMLongBench-Doc \cite{mmlongbench}. The initial experiment will use complete inputs at 8K and 16K language-context settings; a 32K condition is conditional on the input path and memory checks. The planned core experiments are inference-time studies and do not alter model weights. The study will not remove pages, prune visual tokens, compress or evict KV states, or change decoding. Any later extension to another model must repeat every comparison under that model and will be reported separately.
+
+\chapter{Literature Review and Research Questions}
+\section{Sparse prefill masks and budgets}
+MInference assigns heads to structured patterns and selects indices during prefill; FlexPrefill routes heads using JSD and applies attention-mass coverage thresholds \cite{minference,flexprefill}. CRISP directly analyzes this dynamic routing family and changes both its routing proxy and VS-path thresholding; \emph{The Sparse Frontier} compares several sparse methods and shows that quality-efficiency trade-offs depend on model, task, sparsity, and length \cite{crisp,sparsefrontier}. These works establish that query-aware routing, adaptive support selection, and score-mass budgets are not new on their own. The present question is narrower: whether the span of annotated PDF evidence is associated with sparse-dense answer loss and whether explicit page grouping changes outcomes at equal attention-operation cost.
+
+\section{Multimodal masks and kernels}
+MMInference uses modality-aware grid patterns and cross-modality permutations; BlindSight derives per-head masks from multi-image input templates; VecAttention provides vector-wise selection and a sparse kernel with Qwen2.5-VL experiments \cite{mminference,blindsight,vecattention}. Arctic-TILT uses fixed chunk/block-sparse encoder attention in a separately trained document model \cite{arctic}. These works make modality boundaries, image structure, block sparsity, and efficient kernels established design elements. VecAttention is only a conditional implementation starting point; a PDF adapter is not verified. A static boundary mask is a control, not a claimed contribution.
+
+\section{Page retrieval and evidence sampling}
+Multi-page document QA has used a self-attention scorer to rank question-page pairs; SV-RAG trains a multimodal retriever and selects Top-$k$ pages; PDF-WuKong trains a multimodal sampler that selects text and image evidence blocks for long-PDF QA \cite{multipagevqa,svrag,pdfwukong}. These are the closest task-level neighbors: query-relevant pages and evidence blocks are already selected before answer generation. The planned distinction is the intervention stage: this study retains the full page sequence and KV states and changes only the sparse prefill QK connections inside the model. It does not claim that query-to-page relevance or sparse evidence retrieval is new.
+
+\section{KV retention, decoding, and document structure}
+Quest selects KV memory pages at decode time; SSA combines deterministic retrieval and score-guided residual sampling for sparse decode; MM-ShiftKV compresses KV states at the end of multimodal prefill; AnchorKV uses block-wise coverage, key diversity, and causal-attention importance for prefill-time KV compression \cite{quest,ssa,mmshiftkv,anchorkv}. These methods are adjacent because they manage query relevance or coverage, but they alter KV reads/retention rather than the same-model prefill attention-edge set. Structured Attention shows that preserving document structure in OCR-derived input can change VLM attention and QA, so input representation must be fixed as a potential confound \cite{structuredattention}. Qwen2.5-VL is a plausible model due to document and long-context training, but its dynamic-resolution image processing makes page-token mapping a required correctness check \cite{qwen25vl}.
+
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\caption{Positioning against the closest method families.}
+\begin{tabular}{P{3.0cm}P{5.3cm}P{5.3cm}}
+\toprule
+Family & What prior work changes & Difference tested here \\
+\midrule
+Sparse prefill \cite{minference,flexprefill,crisp,sparsefrontier} & Structured masks, dynamic routing, and attention-mass support thresholds & Test evidence-page span and page grouping at matched token-pair cost \\
+Multimodal masks \cite{vecattention,blindsight,mminference,arctic} & Vector-wise, template-aware, modality-aware, or fixed block attention & Use complete Qwen PDF inputs; verify page-token mapping and hold cost fixed \\
+Page/evidence retrieval \cite{multipagevqa,svrag,pdfwukong} & Rank pages or sample evidence before answer generation & Retain the full input; intervene only on in-model prefill QK edges \\
+KV selection \cite{quest,mmshiftkv,anchorkv,ssa} & Select, compress, or sample KV entries at prefill/decode stages & Keep complete KV and dense decoding; study prefill edge selection \\
+Document structure \cite{structuredattention,qwen25vl} & Change OCR/layout representation or multimodal model input & Freeze rendering and structured inputs; report source/evidence-type strata \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The remaining distinction is conditional: under the same full input, complete KV, shared pooled-query/key-column candidate representation, and matched legal QK token-pair budget, is sparse QA loss associated with evidence-page span, and does a page-group allocation whose page weights use exact question-query scores add value beyond global selection or simple quotas? The selected column remains shared by every row in its query group, so this is not exact question-row-only sparsification. The 18-paper review does not establish an exhaustive literature gap or a novel method. If the adapter cannot apply the sparse path to question-bearing groups, if mixed-row spill cannot be characterized, or if a matched-budget ablation shows equivalence to existing routing or simple quotas, the page-group method claim will be dropped and the project will be reported as a sparse-versus-dense boundary study.
+
+\section{Research questions and testable expectations}
+\textbf{RQ1.} Under the same model and full input, is the per-question sparse-dense answer change associated with the number/span of annotated evidence pages after accounting for input length, source/evidence type, and question/answer format?
+
+\textbf{H1.} A larger evidence-page span may be associated with a more negative sparse-dense answer change. This is an association, not a causal claim: cross-page questions may also differ in document length, page count, evidence modality, source, or difficulty. The primary estimate will pair dense and sparse outcomes per question, use within-document comparisons where available, and adjust for pre-specified input length, evidence/source type, question length, and answer format; uncertainty will be clustered by document. If covariate overlap is insufficient, the result will be reported as descriptive stratification only.
+
+\textbf{RQ2.} Under the same pooled-query/key-column candidate pool, forced set, and matched legal QK token-pair budget, does a page-group allocation weighted by exact question-query scores change answer quality or evidence-page coverage beyond global selection, a global attention-mass coverage control, a static template, and random or uniform page quotas?
+
+\textbf{H2.} A page-group reward may help when question-relevant connections are concentrated on a subset of pages, but it may be redundant with global score/mass selection or simple quotas. Exact question-query vectors may determine page weights, but annotated gold pages will not enter selection; selected columns remain shared across each native query group. Evidence will be the same-question paired comparison against each control, with induced legal QK token-pair counts, selected columns, and compute-block counts reported separately. If matched cost cannot be achieved within the pre-specified tolerance, quality comparisons will use budget curves and will not be called fixed-budget effects.
+
+\textbf{RQ3.} What selector, attention-operation, prefill, and end-to-end costs accompany any quality change, and how does the trade-off vary by input length?
+
+\textbf{H3.} Page grouping may improve some answer scores but add selector cost, or provide no quality or end-to-end efficiency gain. Equal token-pair budgets do not guarantee equal kernel latency because block utilization differs; mask cost and measured latency will both be reported. Evidence coverage alone is not evidence of answer-quality gain.
+
+\chapter{Methodology}
+\section{Input and controlled conditions}
+Every sample will use the same ordered PDF pages, rendering configuration, processor, question, system prompt, output limit, and decoding parameters in every arm. Gold evidence pages will not be visible to the selector. The question span $Q_{\mathrm{question}}$ is the natural-language question body in the final user message, identified from processor/tokenizer offsets before the answer boundary and excluding chat/image delimiters. Query groups $G_g$ follow the pinned implementation's pooling configuration (64 or 128 consecutive query rows); they will not be split at the question boundary. For each group, the adapter will record $G_g\cap Q_{\mathrm{question}}$ and the number and fraction of non-question rows sharing selected columns with question rows. The page-group arm is called question-conditioned only if exact question-query vectors contribute to its page weights and this mixed-row spill is logged. If question offsets or group membership cannot be verified, that arm fails its correctness gate.
+
+For each layer $\ell$ and head $h$, let $G_g$ be one native pooled query group and $j$ a selected key-token column. The candidate index is $e=(g,j)$; selection applies column $j$ to all query rows in $G_g$, subject to the kernel's causal mask. Let $A_{\ell h}(e)$ be the legal scalar QK pairs induced by this index, and let $M_{\ell h}$ be the common forced-pair set (for example, required local or sink structure), identical across sparse arms. The primary budget is the exact cardinality of the union of induced legal pairs, $B_{\ell h}=|M_{\ell h}\cup\bigcup_{e\in C_{\ell h}}A_{\ell h}(e)|$, not the count of indices or compute blocks. The incremental cost of a candidate is $c_e=|A_{\ell h}(e)\setminus M_{\ell h}|$; the adapter will verify this against the actual mask and sequence offsets. Because query groups partition query rows, distinct $(g,j)$ indices induce disjoint pair sets, so $B^{\mathrm{disp}}_{\ell h}=B_{\ell h}-|M_{\ell h}|=\sum_{e\in C_{\ell h}}c_e$. The corresponding QK multiply count is $d_h B_{\ell h}$. The discretionary budget is
+\[
+  B^{\mathrm{disp}}_{\ell h}=B_{\ell h}-|M_{\ell h}|.
+\]
+Configurations with a negative discretionary budget will be rejected rather than silently exceeding the limit.
+
+\section{Page mapping and candidate score}
+The implementation will start from the pinned public VecAttention VLM path \cite{vecattention,vecattentioncode}. Its native selector pools consecutive query rows (configured as 64 or 128) and returns selected key-token columns for each query group; this revision exposes neither a PDF page map nor a question-span boundary input. A custom adapter must map each key position $j$ to a PDF page $\pi(j)$ using verified processor offsets or vision-token boundaries. Positions without a reliable page assignment may remain eligible under the shared base score but receive no page reward. The pinned path also needs a boundary-aware dispatch if question rows follow the vision span; the existing $\texttt{vision\_end}$ route is not assumed to sparsify those post-vision rows.
+
+For candidate $e=(g,j)$, let $\bar{s}_{g,j}\in[0,1]$ be the normalized pooled-query score used by the common candidate pool. Let $s_{i,j}^{Q}$ be the normalized score from exact question-query row $i$ to key position $j$. The page relevance score $r_{p,j}=\max_{i\in Q_{\mathrm{question}},\,\pi(j)=p}s_{i,j}^{Q}$ uses question vectors, not gold labels. Define $n_p^Q(C_D)$ as the number of distinct key columns on page $p$ selected for at least one group that intersects $Q_{\mathrm{question}}$. Because one such index applies to the entire group, non-question rows in that group share the selected column; this spill will be reported. Columns with unknown page ownership do not enter $n_p^Q$.
+
+\section{Page-group allocation rule}
+For each layer and head, the candidate objective is
+\[
+F_{\ell h}(C_D)=\sum_{e=(g,j)\in C_D}\bar{s}_{g,j}+
+\lambda\sum_{p=1}^{P}w_p\log\left(1+n_p^Q(C_D)\right),
+\qquad \sum_{e\in C_D}c_e\leq B^{\mathrm{disp}}_{\ell h},
+\]
+where $\lambda\geq0$. The first term preserves high-scoring pooled-query/key-column candidates. The second gives a diminishing-return reward for distinct page-owned key columns selected for question-intersecting groups; it does not imply question-row-only connectivity. This is a candidate design for testing, not a literature-established novelty claim.
+
+For each page $p$, sort the valid key-column relevance scores $r_{p,j}$ and define $\tilde{r}_p$ as the mean of the top $m$ values on that page. Normalize them to form $w_p=\tilde{r}_p/\sum_{p'}\tilde{r}_{p'}$. If the denominator is zero, the coverage term is inactive. Both $m$ and $\lambda$ will be selected on development documents and frozen before held-out testing. No gold evidence page will enter $r_{p,j}$, $w_p$, or any selection step.
+
+\section{Bounded greedy selection}
+Starting from $C_D=\varnothing$, for a candidate $e=(g,j)$ with known page $p=\pi(j)$, the marginal gain is
+\[
+\begin{aligned}
+\Delta((g,j)\mid C_D)
+&=\bar{s}_{g,j}+\mathbf{1}\!\left[G_g\cap Q_{\mathrm{question}}\ne\varnothing,\,j\notin\mathcal{J}_{p}^Q(C_D)\right]\lambda w_p\\
+&\quad\times\left[\log\{n_{p}^Q(C_D)+2\}-\log\{n_{p}^Q(C_D)+1\}\right],
+\end{aligned}
+\]
+where $\mathcal{J}_p^Q(C_D)$ is the set of page-$p$ key columns already selected for question-intersecting groups. If $j$ has no reliable page assignment, its coverage bonus is zero. The selector ranks candidates by marginal gain per incremental legal pair, skips candidates that exceed the remaining budget, and fills any residual budget with the highest-scoring feasible candidates. A deterministic tie rule will be fixed. This is a bounded heuristic, not an optimality guarantee. Comparisons will target the same per-layer/head induced legal-pair budget; if exact equality is infeasible, the primary fixed-budget comparison is allowed only within a pre-registered 1\% tolerance, with cost-response curves also reported. Selected key columns, unique 64-key compute blocks touched, block utilization, estimated attention FLOPs, exact legal-pair count, and measured latency will be reported separately. Equal legal-pair counts do not imply equal kernel work. Candidate enumeration, scoring, heap construction and updates, mask construction, and data transfer will be timed separately.
+
+\begin{figure}[htbp]
+\centering
+\small
+\begin{tabular}{c@{$\,\rightarrow\,$}c@{$\,\rightarrow\,$}c@{$\,\rightarrow\,$}c@{$\,\rightarrow\,$}c}
+\fbox{\parbox[c][1.5cm][c]{1.8cm}{\centering PDF pages\\Fixed question}} &
+\fbox{\parbox[c][1.5cm][c]{1.8cm}{\centering Rendering\\Page-token\\map}} &
+\fbox{\parbox[c][1.5cm][c]{1.8cm}{\centering Score\\Budget mask}} &
+\fbox{\parbox[c][1.5cm][c]{1.8cm}{\centering Complete KV\\Dense decode}} &
+\fbox{\parbox[c][1.5cm][c]{1.8cm}{\centering Paired answer\\Cost analysis}}
+\end{tabular}
+\caption{Planned evaluation path. Sparse arms share the input, pooled-query/key-column candidate representation, forced set, and induced legal query-key token-pair budget; the candidate changes page allocation for groups intersecting the question span. Selected columns remain shared by all rows in each group. Gold evidence pages are reserved for offline stratification, coverage diagnosis, and the oracle.}
+\label{fig:method}
+\end{figure}
+
+\section{Experimental arms}
+\begin{enumerate}
+  \item \textbf{Dense:} all legal prefill connections; quality reference.
+  \item \textbf{VecAttention:} the original query-aware sparse-prefill method \cite{vecattention}.
+  \item \textbf{Same-score $\lambda=0$:} the same query-group/key-column candidate pool and induced-pair budget with the page reward disabled. If the adapter prevents equivalence to the original selector, this will be described as a same-score reimplementation.
+  \item \textbf{Static template:} a same-budget page/image-boundary mask inspired by BlindSight \cite{blindsight}.
+  \item \textbf{Random page quota:} randomly allocate page quotas and rank within each page using the shared query score; freeze the rule and seeds on development data.
+  \item \textbf{Uniform page quota:} distribute the same discretionary budget as evenly as legal page candidates permit.
+  \item \textbf{Global attention-mass coverage:} a FlexPrefill/CRISP-style global coverage control, only if a faithful implementation can be formed at the same backbone, mask granularity, and token-pair budget; otherwise retained as literature context rather than a direct runtime comparison.
+  \item \textbf{Proposed:} the shared pooled-query score plus page weights computed from exact question-query vectors; each selected column applies to its full query group.
+  \item \textbf{Gold-page oracle:} use gold pages only for an offline diagnostic upper bound; this is not a deployable method.
+\end{enumerate}
+
+Random and uniform quotas must use the same legal token-pair budget as the proposed arm. If exact matching is unavailable due to mask granularity, the pre-registered 1\% tolerance applies; otherwise the result is a budget curve, not a fixed-budget comparison. Matching selected-index counts alone is insufficient.
+
+\section{Correctness gates and alternatives}
+Before any quality experiment, the engineering pilot will check that the dense path reads the intended pages and question; processor offsets identify the question rows; native group membership and mixed-row spill are logged; the sparse dispatch affects the intended question-bearing groups; the page-to-key-position map is stable; every arm uses the same forced set; induced legal-pair counts match; selected indices satisfy causal constraints; and synthetic dense/sparse outputs agree with the declared mask. The $\lambda=0$ condition must reduce to top-scoring candidates in the same query-group/key-column pool, and gold-page labels must be absent from selector inputs and traces.
+
+The code and submodule revisions are pinned, but the PDF adapter, question offsets, query-group membership, sparse dispatch on post-vision question rows, page map, kernel mask semantics, and pair-budget counter remain unvalidated. The official index does not isolate exact question rows: if question-bearing groups cannot be affected by the sparse path, if mixed-row spill cannot be measured, if mapping or mask correctness fails, or if exact induced-pair budgets cannot be formed, drop the page-group arm and its question-conditioned claim. The fallback is the prespecified sparse-versus-dense evidence-span boundary analysis only, with no claim of exact question-row alignment. The study will not silently substitute page retrieval, token pruning, KV eviction, or an incompatible kernel and retain the same method claim.
+
+\chapter{Data, Evaluation, and Decision Rules}
+\section{Dataset and grouping}
+The primary dataset is MMLongBench-Doc \cite{mmlongbench,mmlongbenchrepo}. The planned snapshot is repository commit `d73f0dc0be7e0a2ff6a403d5fe65fcd96461f384`, file `data/samples.json`. The current static audit counted 1,082 questions across 135 documents. Using the number of distinct annotated evidence pages, it classified 358 questions as cross-page, 496 as single-page, and 228 as having no evidence-page annotation; the original list-length counts are retained in the audit record for version checking \cite{mmlongbenchrepo}.
+
+The primary RQ1 analysis will compare answerable questions by distinct evidence-page count and normalized page span; single-page vs cross-page is a prespecified summary. The no-evidence group will not be mixed into these evidence-span groups; any secondary analysis of that group will follow the frozen dataset evaluator. Before the experiment, the repository commit, file hash, question counts, document identifiers, license, rendering settings, and evaluator version will be recorded. The license and any applicable terms for derived rendered inputs remain a pre-run check.
+
+\section{Development and held-out split}
+Documents, rather than individual questions, will be assigned to development and held-out sets so that questions about the same PDF cannot cross the split. The allocation will be deterministic and will preserve evidence-span strata where the document distribution permits. The development set will be used to select $\lambda$, $m$, rendering settings, and any prompt details; the held-out set will be evaluated once after the protocol is frozen. For RQ1, the primary model will estimate the association between per-question Sparse-Dense score change and evidence-page count/span, adjusting for pre-specified input token length, total page count, evidence/source type, question length, and answer format with document-level clustering. Within-document comparisons will be reported where the same document has questions in multiple evidence-span groups. If there is insufficient overlap for adjustment, results will be presented descriptively without a causal interpretation. The target is at least 100 questions in each evidence-span group in the held-out set if document-level allocation permits; actual counts and uncertainty will be reported.
+
+\section{Metrics and analysis}
+\begin{itemize}
+  \item \textbf{Answer quality:} the benchmark short-answer F1 and exact accuracy where the answer format supports strict matching. The same extraction and evaluator configuration will be applied to every method.
+  \item \textbf{Paired change:} per-question Sparse-Dense F1 and accuracy changes. Comparisons will be paired by question rather than inferred from separate group averages.
+  \item \textbf{Confounding checks:} adjusted association with evidence-page count/span using input token length, total page count, evidence/source type, question length, and answer format; document-cluster intervals; within-document contrasts where supported. Report common-support failures and do not call observational differences causal.
+  \item \textbf{Reliability strata:} unique evidence-page count, normalized evidence-page span, document/source type, and input length. Source-type labels will be checked before interpretation.
+  \item \textbf{Statistical uncertainty:} document-cluster bootstrap confidence intervals for score differences; McNemar's test for paired binary correctness. Questions from one PDF will not be treated as independent documents.
+  \item \textbf{Coverage diagnostic:} the proportion of annotated evidence-page key positions selected for at least one question-intersecting query group. This measures mask access, not evidence use or answer correctness.
+  \item \textbf{Efficiency:} induced legal QK token-pair budget, selected key-column count, unique 64-key compute blocks, block utilization, estimated attention FLOPs, time-to-first-token, prefill time, selector components, total latency, and peak GPU memory under fixed software, batch, warm-up, and output settings. Equal pair budgets are not treated as equal kernel work. Score-dump and I/O costs will be reported separately.
+  \item \textbf{Reproducibility:} hardware and software versions, rendering parameters, budgets, random seeds, raw outputs, evaluator version, and configuration hashes.
+\end{itemize}
+
+\section{Experiment sequence}
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\caption{Planned evidence sequence. All experiments occur after Proposal submission and are conditional on the correctness gates and resources.}
+\begin{tabular}{P{1.5cm}P{3.1cm}P{4.6cm}P{4.6cm}}
+\toprule
+Stage & Sample / setting & Comparison & Evidence required \\
+\midrule
+E0 & Small fixed PDFs and synthetic masks & Dense, VecAttention, shared mask factory & Question offsets and q-group membership, sparse dispatch, page mapping, causal legality, exact induced budgets, $\lambda=0$, synthetic output check, no gold leakage \\
+E1 & Development subset across evidence spans and lengths & All planned arms & Freeze rendering, budget, $\lambda$, $m$, random seeds, and timing protocol \\
+E2 & Document-held-out subset; target at least 100 questions per evidence-span group if feasible & Dense, VecAttention, random, uniform, proposed & Answer RQ1 and RQ2 with paired estimates and uncertainty \\
+E3 & Cross-page and representative single-page items & $\lambda=0$, static, random, uniform, proposed & Test whether the coverage term has an independent effect \\
+E4 & Fixed input and output lengths & Representative arms & Decompose selector, prefill, TTFT, total latency, and peak memory \\
+E5 & Frozen length, page-span, and source-type strata & Proposed and strongest valid control & Describe applicability boundary and failure modes \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Decision and stop rules}
+The method hypothesis will be retained only if the proposed selector shows a reproducible paired improvement over random and uniform page quotas at the same total budget, without gold-page leakage and without changing the full input or complete-KV conditions. A higher evidence-page coverage rate without better answer quality will count as proxy failure, not method success. If a simple quota performs equally well, the method claim will be rejected.
+
+The broad PDF method question will stop or be reframed as a boundary study if the dense path fails the relevant visual tasks, page mapping is unreliable, a fair matched-budget sparse baseline cannot be formed, or the implementation changes into page selection, token pruning, or KV compression. If selector overhead removes any end-to-end efficiency gain, the report will state the quality-cost trade-off and will not describe the method as faster.
+
+\chapter{Planning and Feasibility}
+\section{Resources and current feasibility}
+The planned primary model is Qwen2.5-VL-7B-Instruct. A static project estimate for BF16 weights plus a full KV cache, batch size one, and 512 reserved output tokens is about 15.91 GiB at 8K input and 16.35 GiB at 16K input. The estimate excludes visual encoder activations, temporary activations, logits, CUDA context, allocator reservation, and kernel workspace; it is not a measured peak-memory bound \cite{qwen25vl}.
+
+VecAttention's public VLM code is a possible adaptation starting point, but the PDF adapter has not been tested. Its paper reports experiments on A100 80 GB; repository architecture settings mentioning RTX 4090 do not establish peak memory, correctness, speed, or stability on a 4090. No 4090 is available for this round of verification. The practical experiment therefore depends on later access to a suitable device and a successful mask-correctness pilot. No GPU result or hardware feasibility pass is claimed here.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Resources, evidence, and unresolved dependencies.}
+\begin{tabular}{P{3.1cm}P{4.8cm}P{5.8cm}}
+\toprule
+Resource & Current evidence & Planned check \\
+\midrule
+RTX 4090, 24 GB & Planning assumption; no current access for verification & Confirm account, CUDA/Triton environment, peak memory, and available run time after Proposal \\
+Qwen2.5-VL-7B & Public model report and weights \cite{qwen25vl} & Freeze weights, processor, tokenizer, and chat template \\
+VecAttention & Pinned public VLM path and code snapshot \cite{vecattention,vecattentioncode}; PDF mapping unverified & Adapt and verify q-group/key-column indices, post-vision dispatch, page map, forced-set parity, and legal-pair counter \\
+MMLongBench-Doc & Fixed repository commit and static count audit \cite{mmlongbenchrepo} & Verify hash, license, evaluator, document split, and rendering pipeline \\
+External judge & May be needed for benchmark scoring; price and version not frozen & Prefer the official evaluator; if an external judge is required, freeze model/version, cost, and manual audit before the main set \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The course materials reviewed do not require a pilot before Proposal submission. The planned engineering pilot is a post-submission milestone and is required before any Dissertation-scale claim about answer quality or feasibility.
+
+\section{Risks and mitigation}
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\caption{Main technical and research risks.}
+\begin{tabular}{P{3.0cm}P{4.0cm}P{6.5cm}}
+\toprule
+Risk & Trigger & Response \\
+\midrule
+Page-to-token mapping fails & Unstable ownership of key positions or mixed-row q-groups cannot be characterized & Validate a mask-only path; if mapping remains unreliable, drop the page-reward arm and retain only the boundary analysis \\
+Sparse patch changes semantics & Abnormal outputs or a failed $\lambda=0$ control & Compare patched and unpatched paths; exclude ambiguous runs \\
+Dense baseline fails visual questions & Dense answers show a capability floor & Report the floor and narrow the question type; do not attribute errors to sparsity \\
+GPU access or memory is insufficient & No account, OOM, or unusable kernel & Reduce context or sample count while preserving complete pages; renegotiate feasibility if access remains absent \\
+Simple quotas match the candidate & No reproducible paired difference at equal budget & Reject the method hypothesis and report the measured boundary \\
+Selector overhead removes savings & End-to-end latency is not improved & Report component timings and the measured quality-efficiency trade-off \\
+Dataset or judge drifts & Counts, terms, or scoring outputs change & Freeze commit and versions; save raw outputs and audit a sample \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The study uses a public research benchmark and plans no new human-participant or clinical data collection. Relevant considerations are dataset and derived-input licensing, potentially sensitive document content, the cost and error of any external judge, and the risk of overgeneralizing from a benchmark. The work is for research evaluation and will not be presented as a legal, medical, or financial decision system. Current course materials only call attention to AI use; they do not specify an AI-use disclosure rule. The applicable formal course and university guidance will be checked before final submission.
+
+\section{Schedule and milestones}
+The schedule separates the Proposal submission from the planned engineering pilot. Dates after the Proposal deadline depend on topic approval and access to suitable computing resources.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Gantt-style plan and dependencies. A filled block indicates planned work, not completed work.}
+\begin{tabular}{P{4.0cm}ccccccc}
+\toprule
+Milestone & Nov 26 & Dec 26 & Jan 27 & Feb 27 & Mar 27 & Apr 27 & May 27 \\
+\midrule
+Proposal report and final source checks & \ganttbar & & & & & & \\
+PDF rendering, dense path, sparse adapter & \ganttbar & \ganttbar & & & & & \\
+Correctness gates and 8K pilot & & \ganttbar & \ganttbar & & & & \\
+16K held-out and conditional 32K check & & & & \ganttbar & & & \\
+Matched-budget ablations and error analysis & & & & & \ganttbar & & \\
+Dissertation writing and reproduction package & & & & & & \ganttbar & \ganttbar \\
+Dissertation submission by 7 May 2027 & & & & & & & \ganttbar \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{itemize}
+  \item \textbf{1-6 November 2026:} submit the Proposal by 23:59 on 6 November; finish source, citation, and page-limit checks. No GPU pilot is scheduled before submission.
+  \item \textbf{November-December 2026:} validate PDF rendering, the dense path, and sparse-mask adapter; save correctness logs and configurations.
+  \item \textbf{January 2027:} complete an 8K development pilot and freeze split, budgets, and parameters after E0 passes.
+  \item \textbf{February 2027:} run held-out 16K experiments and a conditional 32K feasibility check.
+  \item \textbf{March-April 2027:} complete matched-budget ablations, subgroup and error analyses, dissertation writing, and the reproduction package.
+  \item \textbf{By 7 May 2027:} submit the Dissertation, subject to the course deadline.
+\end{itemize}
+
+\section{Expected outcomes and contribution boundary}
+Three outcomes are possible. If cross-page questions show greater sparse loss and the proposed rule outperforms simple quotas, the result would support a limited page-allocation contribution for the tested model and settings. If cross-page questions degrade but the rule has no independent effect, the project would characterize a task boundary without claiming a new selector. If cross-page questions do not show greater loss, the study would show that page span alone does not explain sparse-prefill errors in the tested benchmark subset. In each case, disagreement between coverage and answer quality, along with selector cost, can identify limits of the proposed proxy.
+
+The planned contribution is a controlled full-input, complete-KV comparison; a matched induced-pair-budget test of query-group/key-column page allocation against dynamic, static, random, and uniform controls, conditional on a verified adapter; and a quality-efficiency analysis by evidence span and input length. The proposal does not claim that the rule is novel, effective, faster, or feasible on one GPU. Those claims depend on focused overlap checks, correctness work, and future measurements.
+
+\chapter{Conclusion}
+This proposal tests whether page-group allocation over native pooled-query/key-column indices changes the quality cost of sparse prefill for multi-page PDF question answering when the candidate score, complete input, complete KV, dense decoding, and induced legal-pair budget are controlled. Each selected column is shared by all rows in its query group, so exact question-row isolation is not assumed. Its central expectation is deliberately falsifiable. A negative result would still define whether the tested sparse-prefill methods show a page-span effect and whether page coverage is a useful proxy for answer quality. The project remains conditional until adapter correctness, matched-budget distinction, and runtime feasibility are established.
+
+\backmatter
+\bibliographystyle{ieeebib}
+\bibliography{references_v2_1}
+\addcontentsline{toc}{chapter}{References}
+\end{document}

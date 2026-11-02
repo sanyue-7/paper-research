@@ -1,4 +1,6 @@
-# Proposal v2 delivery status
+# Proposal v2 delivery status (archived)
+
+V2 remains preserved as the original 20-page delivery. V2.1 is the current method-description revision; see [`status_v2_1.md`](status_v2_1.md) for its PDF, source, build, and rubric status.
 
 - **Artifact:** English Proposal v2 working draft.
 - **Working title:** *Query-to-Evidence Connectivity under Sparse Prefill for Long-Context Multi-Page PDF Question Answering: A Matched-Budget Study*.
