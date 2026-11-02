@@ -31,5 +31,7 @@ The project operationalizes “long-context alignment” through sparse-prefill 
 - [Course evidence register](03_course_evidence/evidence-register.md)
 - [Research canon](06_revision_audit/01_research_canon.md)
 - [Literature comparison matrix](06_revision_audit/05_literature_matrix_18.md)
+- [V2.1 中文全文阅读稿](06_revision_audit/15_Proposal_v2_1_中文全文阅读稿_2026-11-02.md)
+- [V2.1 章节摘要与要求对应](06_revision_audit/16_Proposal_v2_1_章节摘要与要求对应_2026-11-02.md)
 - [V2.1 delivery status](05_delivery/status_v2_1.md)
 - [Archived V2 delivery status](05_delivery/status.md)
