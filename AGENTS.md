@@ -10,7 +10,7 @@
 
 硕士开题课题《**Long Context Alignment in LLMs**》的研究库，主要以 Markdown 资产按 Obsidian 风格组织；开题 Proposal 工作区另含本轮必要 PDF 与交付材料。
 
-**PDF 范围：** `Paper/` 文献库的40篇 PDF（74.9 MB）仍只在本地并由 `.gitignore` 排除；不要据此假定云端任务可访问它们。例外：用户于 2026-11-02 明确要求把当前 Proposal 所涉及的18篇正文 PDF、4份课程证据 PDF、V2 与 V2.1 工作稿 PDF 推送到私有 GitHub；V2 与首批证据材料在 `sanyue-7/paper-research` 的 `main` commit `5078c4ca1524585701fb5c5e2953fb0b8a889958`，V2.1 与对应方法审计在 2026-11-02 的后续提交中。此例外不代表将整个 `Paper/` PDF 库纳入版本库。正文笔记/来源登记为可追溯阅读入口；引文细节仍须回到对应 PDF 和权威索引核对。
+**PDF 范围：** `Paper/` 文献库的40篇 PDF（74.9 MB）仍只在本地并由 `.gitignore` 排除；不要据此假定云端任务可访问它们。例外：用户于 2026-11-02 明确要求把当前 Proposal 所涉及的18篇正文 PDF、4份课程证据 PDF、V2 与 V2.1 工作稿 PDF 推送到私有 GitHub；V2 与首批证据材料在 `sanyue-7/paper-research` 的 `main` commit `5078c4ca1524585701fb5c5e2953fb0b8a889958`，V2.1 与对应方法审计在 [`ed3bd1b`](https://github.com/sanyue-7/paper-research/commit/ed3bd1b89fb315fa8b7296631813b378673dabe3)。此例外不代表将整个 `Paper/` PDF 库纳入版本库。正文笔记/来源登记为可追溯阅读入口；引文细节仍须回到对应 PDF 和权威索引核对。
 
 ---
 
