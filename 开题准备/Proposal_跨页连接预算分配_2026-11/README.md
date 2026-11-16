@@ -13,7 +13,8 @@ The project operationalizes “long-context alignment” through sparse-prefill 
 3. `06_revision_audit/` — research framing, claim-evidence table, argument map, section contracts, and the 18-paper comparison matrix.
 4. `01_source/proposal_v2_1.tex` and `01_source/references_v2_1.bib` — current V2.1 source and bibliography. `proposal.tex` / `references.bib` remain the archived V2 source.
 5. `03_course_evidence/` — four course source PDFs and the requirement/hash register.
-6. `05_delivery/` — V2 and V2.1 report PDFs and version-specific status notes. Personal cover fields and final course-policy checks are still outstanding.
+6. `05_delivery/` — V2–V2.4 report PDFs and version-specific status notes. V2.4 was submitted by the 2026-11-06 deadline; formal grade and written supervisor feedback are still pending.
+7. `07_dissertation_E0/` — post-proposal E0 correctness-check execution list and offline analysis scripts/outputs (page-support statistics). GPU-dependent items are pending 4090 login access per D-043.
 
 ## Current state
 

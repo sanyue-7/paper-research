@@ -1,0 +1,47 @@
+{
+  "snapshot_commit": "d73f0dc0be7e0a2ff6a403d5fe65fcd96461f384",
+  "generated_for": "E0.8 页面支持量（离线部分）",
+  "n_questions": 1082,
+  "n_documents": 135,
+  "regression_check_expected": {
+    "multi_raw": 360,
+    "multi_dedup": 358,
+    "single": 496,
+    "none": 228
+  },
+  "observed": {
+    "multi_raw": 360,
+    "multi_dedup": 358,
+    "single": 496,
+    "none": 228
+  },
+  "no_evidence_answer_string_count": 0,
+  "docs_with_at_least_one_multipage_q": 123,
+  "evidence_pages_union_per_doc": {
+    "min": 1,
+    "median": 8,
+    "p90": 14,
+    "max": 28
+  },
+  "answer_format_counts": {
+    "Str": 250,
+    "Int": 299,
+    "List": 151,
+    "Float": 159,
+    "None": 223
+  },
+  "doc_type_counts_questions": {
+    "Research report / Introduction": 292,
+    "Tutorial/Workshop": 138,
+    "Academic paper": 199,
+    "Guidebook": 155,
+    "Brochure": 100,
+    "Administration/Industry file": 81,
+    "Financial report": 117
+  },
+  "known_gaps": [
+    "文档总页数需从 PDF 渲染阶段获得，evidence_pages 不含该信息",
+    "64K 完整文档准入量、视觉 token 数、峰值显存与时延为 GPU 依赖项，未测",
+    "223 不可回答题的官方口径需对 answer/no evidence 字段另行核对，本脚本仅报告 'No evidence' 字符串计数"
+  ]
+}
