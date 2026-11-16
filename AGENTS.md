@@ -10,17 +10,17 @@
 
 硕士开题课题《**Long Context Alignment in LLMs**》的研究库，主要以 Markdown 资产按 Obsidian 风格组织；开题 Proposal 工作区另含本轮必要 PDF 与交付材料。
 
-**PDF 范围：** `Paper/` 文献库的40篇 PDF（74.9 MB）仍只在本地并由 `.gitignore` 排除；不要据此假定云端任务可访问它们。例外：用户于 2026-11-02 明确要求把当前 Proposal 所涉及的18篇正文 PDF、4份课程证据 PDF、V2 与 V2.1 工作稿 PDF 推送到私有 GitHub；V2 与首批证据材料在 `sanyue-7/paper-research` 的 `main` commit `5078c4ca1524585701fb5c5e2953fb0b8a889958`，V2.1 与对应方法审计在 [`ed3bd1b`](https://github.com/sanyue-7/paper-research/commit/ed3bd1b89fb315fa8b7296631813b378673dabe3)。此例外不代表将整个 `Paper/` PDF 库纳入版本库。正文笔记/来源登记为可追溯阅读入口；引文细节仍须回到对应 PDF 和权威索引核对。
+**PDF 范围：** `Paper/` 文献库的40篇 PDF（74.9 MB）仍只在本地并由 `.gitignore` 排除；不要据此假定云端任务可访问它们。例外：用户于 2026-11-02 明确要求把当前 Proposal 所涉及的18篇正文 PDF、4份课程证据 PDF、V2 与 V2.1 工作稿 PDF 推送到私有 GitHub；V2 与首批证据材料在 `sanyue-7/paper-research` 的 `main` commit `5078c4ca1524585701fb5c5e2953fb0b8a889958`，V2.1 与对应方法审计在 [`ed3bd1b`](https://github.com/sanyue-7/paper-research/commit/ed3bd1b89fb315fa8b7296631813b378673dabe3)。2026-11-16 用户授权把 V2.2–V2.4 全部本地成果（含各版本交付 PDF 与审计记录）归档推送，远端 `main` 至 `9f9f5e1`。此例外不代表将整个 `Paper/` PDF 库纳入版本库。正文笔记/来源登记为可追溯阅读入口；引文细节仍须回到对应 PDF 和权威索引核对。
 
 ---
 
-## 二、当前状态（截至 2026-11-03）
+## 二、当前状态（截至 2026-11-16）
 
 | 项 | 取值 |
 |:---|:---|
 | **开题方向** | 导师已确认“长上下文能力拓展”大方向；当前以长文本 selective / sparse attention 为技术主线 |
-| **报告截止** | 2026-11-06 23:59；不超过 20 页（以课程要求 PDF 为准） |
-| **当前阶段** | Proposal 已阅读23篇正文论文并形成对应阅读记录，参考文献共25条（含2条代码/数据快照）；V2.1 按 VecAttention 原生 query-group/key-column 接口修订并控制在20页内；选题、创新增量及 PDF adapter/硬件可行性仍未冻结或验证 |
+| **报告截止** | 2026-11-06 23:59 已过；课程提交回执未在项目记录中登记，实际提交状态待用户确认 |
+| **当前阶段** | Proposal V2.4 已于 2026-11-06 完成 20 页本地交付（28 条来源），内部课程 rubric 估分 81/100（非正式）；2026-11-16 全部成果已归档推送至私有仓库；选题、创新增量及 PDF adapter/硬件可行性仍未冻结或验证 |
 | **算力** | 按 1×RTX 4090（24GB）作规划下限；用户当前明确没有可用于本轮核验的 4090，实际环境、峰值显存与运行结果均未验证 |
 
 ---
