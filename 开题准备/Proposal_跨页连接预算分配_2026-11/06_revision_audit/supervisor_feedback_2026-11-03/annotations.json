@@ -1,0 +1,326 @@
+{
+  "source_path": "D:\\xwechat_files\\wxid_3gvu54o9crqf22_137b\\msg\\file\\2026-11\\Proposal_Report_JiamingLing_3(3).pdf",
+  "archived_path": "E:\\Paper Research\\开题准备\\Proposal_跨页连接预算分配_2026-11\\06_revision_audit\\supervisor_feedback_2026-11-03\\Proposal_Report_JiamingLing_3(3).pdf",
+  "source_sha256": "fdab095fdf1aa59642a400e86f01be05bcbbb5c7b765c641492fa40003b8628f",
+  "extracted_on": "2026-11-03",
+  "page_numbering": "1-based physical PDF pages, including cover and contents",
+  "annotation_count": 21,
+  "text_matches_local_v2_1_pdf": true,
+  "comments": [
+    {
+      "id": "S01",
+      "pdf_page": 1,
+      "type": "Highlight",
+      "annotation_id": "f760bc53-b14f-fa43-bfb3-21a512103d43",
+      "author_field": "mazongyang",
+      "comment": "PDF是啥",
+      "marked_text": " PDF",
+      "rect": [
+        425.9429931640625,
+        321.77899169921875,
+        475.52398681640625,
+        343.7540283203125
+      ]
+    },
+    {
+      "id": "S02",
+      "pdf_page": 4,
+      "type": "Highlight",
+      "annotation_id": "2a020fdc-eaef-ff40-a012-f90b3d455807",
+      "author_field": "mazongyang",
+      "comment": "这边document的主要形式是什么 table chart？  如果document里含有大量的table chart  应该是特定领域的QA吧  譬如说财报  如果是charts 是不是涉及到多模态",
+      "marked_text": "Long-document QA may require evidence spread across prose, tables, charts, and page lay-\nout. Rendering pages preserves visual structure but can create long visual-token sequences",
+      "rect": [
+        85.83209991455078,
+        284.49200439453125,
+        511.3340148925781,
+        313.01904296875
+      ]
+    },
+    {
+      "id": "S03",
+      "pdf_page": 4,
+      "type": "Highlight",
+      "annotation_id": "22556b0f-d0d4-7e41-b146-087454e151d3",
+      "author_field": "mazongyang",
+      "comment": "这是什么",
+      "marked_text": "s prefill-connection allocation:",
+      "rect": [
+        191.91799926757812,
+        352.2380065917969,
+        330.031005859375,
+        363.8290100097656
+      ]
+    },
+    {
+      "id": "S04",
+      "pdf_page": 4,
+      "type": "Highlight",
+      "annotation_id": "cb29726a-fa6b-114e-88ee-355407f62f2e",
+      "author_field": "mazongyang",
+      "comment": "arms指的是什么",
+      "marked_text": " arms ",
+      "rect": [
+        355.4880065917969,
+        352.2380065917969,
+        379.2749938964844,
+        363.8290100097656
+      ]
+    },
+    {
+      "id": "S05",
+      "pdf_page": 4,
+      "type": "Highlight",
+      "annotation_id": "83653f3c-b601-434b-b039-59211828a7f6",
+      "author_field": "mazongyang",
+      "comment": "PDF是PDF格式吗",
+      "marked_text": "PDF ",
+      "rect": [
+        85.83209991455078,
+        369.17401123046875,
+        109.36799621582031,
+        380.7650146484375
+      ]
+    },
+    {
+      "id": "S06",
+      "pdf_page": 4,
+      "type": "Highlight",
+      "annotation_id": "ea852db5-5d56-4c44-bf89-b1711481d32f",
+      "author_field": "mazongyang",
+      "comment": "page是如何定义的",
+      "marked_text": " Page ",
+      "rect": [
+        248.38800048828125,
+        403.0470275878906,
+        271.9460144042969,
+        414.63800048828125
+      ]
+    },
+    {
+      "id": "S07",
+      "pdf_page": 4,
+      "type": "Highlight",
+      "annotation_id": "88d2efac-7381-d645-b4f8-7ed9502444af",
+      "author_field": "mazongyang",
+      "comment": "background 没有很好的定义  描述下具体的使用场景    以及现有模型如何解决的  存在哪些挑战",
+      "marked_text": "Background and motivation",
+      "rect": [
+        122.46499633789062,
+        254.0670166015625,
+        319.50299072265625,
+        269.32501220703125
+      ]
+    },
+    {
+      "id": "S08",
+      "pdf_page": 4,
+      "type": "Highlight",
+      "annotation_id": "a2ae3eda-b02b-8043-9273-af0c4e881304",
+      "author_field": "mazongyang",
+      "comment": "没看懂公式要表达什么   公式里面的每一个符号都需要解释下",
+      "marked_text": "dq(M) = sq(M) −sq(Dense),\ntq = sq(P-question) −sq(G-question).",
+      "rect": [
+        128.3769989013672,
+        625.8190307617188,
+        469.1300048828125,
+        641.0670166015625
+      ]
+    },
+    {
+      "id": "S09",
+      "pdf_page": 5,
+      "type": "Highlight",
+      "annotation_id": "3824f701-edf1-e447-acd0-d814caebde8c",
+      "author_field": "mazongyang",
+      "comment": "这边先不用说具体的模型",
+      "marked_text": " Qwen2.5-VL-7B-Instruct [4]",
+      "rect": [
+        210.40899658203125,
+        237.6669921875,
+        341.3599853515625,
+        249.25799560546875
+      ]
+    },
+    {
+      "id": "S10",
+      "pdf_page": 6,
+      "type": "Highlight",
+      "annotation_id": "11ac9020-19b6-f04b-9d3f-7f79f5e624ed",
+      "author_field": "mazongyang",
+      "comment": "literature review 独立成为一个section  并且目前每一个subscection内容太少了     research question 可以放到introduction里面",
+      "marked_text": "Literature Review and Research\nQuestions",
+      "rect": [
+        85.39759826660156,
+        188.12603759765625,
+        480.71600341796875,
+        244.37701416015625
+      ]
+    },
+    {
+      "id": "S11",
+      "pdf_page": 7,
+      "type": "Highlight",
+      "annotation_id": "84894af9-17dc-ee4b-9c82-716f1a3666ca",
+      "author_field": "mazongyang",
+      "comment": "这个用符号表示",
+      "marked_text": " G-pool minus Dense score ",
+      "rect": [
+        214.85400390625,
+        462.2590026855469,
+        340.93499755859375,
+        473.8500061035156
+      ]
+    },
+    {
+      "id": "S12",
+      "pdf_page": 7,
+      "type": "Highlight",
+      "annotation_id": "19486961-a90f-b04f-af6c-2b07422742f5",
+      "author_field": "mazongyang",
+      "comment": "什么是p question",
+      "marked_text": "does P-question ",
+      "rect": [
+        85.83209991455078,
+        597.7509765625,
+        163.23699951171875,
+        609.342041015625
+      ]
+    },
+    {
+      "id": "S13",
+      "pdf_page": 8,
+      "type": "Highlight",
+      "annotation_id": "23a6b361-7192-f04c-a9f6-b3cc7ce1a70a",
+      "author_field": "mazongyang",
+      "comment": "3.1 尽量写成task definition   就是模型的input output是什么",
+      "marked_text": "3.1\nInput and controlled conditions",
+      "rect": [
+        85.72419738769531,
+        254.0670166015625,
+        346.1440124511719,
+        269.32501220703125
+      ]
+    },
+    {
+      "id": "S14",
+      "pdf_page": 8,
+      "type": "Highlight",
+      "annotation_id": "e4d906ab-0445-3142-bb6b-f025a760b4d8",
+      "author_field": "mazongyang",
+      "comment": "这边强调下之前的methods",
+      "marked_text": "Page mapping and shared candidate score",
+      "rect": [
+        122.46499633789062,
+        620.8460083007812,
+        419.9989929199219,
+        636.10400390625
+      ]
+    },
+    {
+      "id": "S15",
+      "pdf_page": 9,
+      "type": "Highlight",
+      "annotation_id": "c6bf7c6c-33d2-f444-8dc0-41d3fc048350",
+      "author_field": "mazongyang",
+      "comment": "3.2 3.3 3.4 相当于这个问题的3个step  每一个step 都可以说一下 目前的工作怎么做的 以及你的改进方向",
+      "marked_text": "Page-group allocation rule",
+      "rect": [
+        122.46499633789062,
+        303.946044921875,
+        309.4320068359375,
+        319.2030029296875
+      ]
+    },
+    {
+      "id": "S16",
+      "pdf_page": 10,
+      "type": "Highlight",
+      "annotation_id": "04a7b404-d6d9-d748-a73e-6df7dfacd60a",
+      "author_field": "mazongyang",
+      "comment": "不理解arms是什么",
+      "marked_text": "Experimental arms",
+      "rect": [
+        122.46499633789062,
+        258.551025390625,
+        257.7860107421875,
+        273.80902099609375
+      ]
+    },
+    {
+      "id": "S17",
+      "pdf_page": 10,
+      "type": "Highlight",
+      "annotation_id": "0f531e92-207b-9b4c-94bd-e85ae91cd1ad",
+      "author_field": "mazongyang",
+      "comment": "这个section内容太少了",
+      "marked_text": "Correctness gates and alternatives",
+      "rect": [
+        122.46499633789062,
+        583.281982421875,
+        365.7120056152344,
+        598.5400390625
+      ]
+    },
+    {
+      "id": "S18",
+      "pdf_page": 11,
+      "type": "Highlight",
+      "annotation_id": "c7363014-7ec6-ad43-b297-c28534b9ae9c",
+      "author_field": "mazongyang",
+      "comment": "对数据要进行详细的分析 譬如QA的类型是什么  最好show一个real example  有图表支撑",
+      "marked_text": "Dataset and grouping",
+      "rect": [
+        122.46499633789062,
+        283.95501708984375,
+        276.3210144042969,
+        299.2130126953125
+      ]
+    },
+    {
+      "id": "S19",
+      "pdf_page": 13,
+      "type": "Highlight",
+      "annotation_id": "e38692a2-eda5-2a4a-b2e6-217f7a7f5528",
+      "author_field": "mazongyang",
+      "comment": "这个应该放到plan section里面？",
+      "marked_text": "Experiment sequence",
+      "rect": [
+        122.46499633789062,
+        173.8690185546875,
+        273.3089904785156,
+        189.12701416015625
+      ]
+    },
+    {
+      "id": "S20",
+      "pdf_page": 13,
+      "type": "Highlight",
+      "annotation_id": "b2107825-8101-d54d-86c7-193c6974af60",
+      "author_field": "mazongyang",
+      "comment": "stop rules指什么",
+      "marked_text": "Decision and stop rules",
+      "rect": [
+        122.46499633789062,
+        502.91302490234375,
+        287.89801025390625,
+        518.1710205078125
+      ]
+    },
+    {
+      "id": "S21",
+      "pdf_page": 15,
+      "type": "Highlight",
+      "annotation_id": "4adb8cc8-b050-c948-9582-8607ca97fbbf",
+      "author_field": "mazongyang",
+      "comment": "图太简单 用彩色的",
+      "marked_text": "Figure 5.1: Hardware-agnostic resource gate. The optional 128K condition follows the\nsame checks and does not replace the 64K core.",
+      "rect": [
+        85.83209991455078,
+        383.531005859375,
+        511.4110107421875,
+        408.6710205078125
+      ]
+    }
+  ]
+}

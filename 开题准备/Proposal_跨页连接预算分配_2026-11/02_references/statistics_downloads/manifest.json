@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "generated_at": "2026-11-05T17:20:02.020Z",
+  "request": {
+    "topic": "",
+    "title": "Bootstrapping clustered data",
+    "dois": [],
+    "pdf_url": "https://bemlar.ism.ac.jp/zhuang/Refs/Refs/field2007jrssb.pdf",
+    "si_requested": false,
+    "language_override": "",
+    "route_override": "open_access",
+    "source_url": "",
+    "api_fallback_web": null,
+    "api_fallback_web_for": [],
+    "no_api_fallback_web_for": []
+  },
+  "summary": {
+    "total": 1,
+    "downloaded": 1,
+    "seconds": 0.6
+  },
+  "results": [
+    {
+      "title": "Bootstrapping clustered data",
+      "status": "open_access_downloaded",
+      "provider": "direct_url",
+      "accessMode": "open_access",
+      "ok": true,
+      "file": "E:\\Paper Research\\开题准备\\Proposal_跨页连接预算分配_2026-11\\02_references\\statistics_downloads\\PDFs\\Bootstrapping_clustered_data.pdf",
+      "bytes": 621739,
+      "sha256": "25fe4a7be9eb85f9a860bee2cbb05e6509d24dde30b806d69e1a50b1f679650b",
+      "contentType": "application/pdf",
+      "format": "pdf",
+      "source": "https://bemlar.ism.ac.jp/zhuang/Refs/Refs/field2007jrssb.pdf",
+      "si_requested": false
+    }
+  ]
+}

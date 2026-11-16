@@ -26,3 +26,12 @@
 | qwen25vl | [PDF](../PDFs/Bai_2025_Qwen2.5-VL_arXiv2502.13923.pdf) | [Qwen2.5-VL](Qwen2.5-VL_全文解析.md) |
 
 PDF 来源、版本、页数和 SHA-256 见[下载清单](../download-manifest.json)；文献元数据与正文来源登记见[Proposal 来源登记](../../source-register.md)。
+
+## 2026-11-06 统计方法补读
+
+| 引用键 | PDF | 正文笔记 |
+|---|---|---|
+| fieldwelsh | [PDF](../PDFs/Field_Welsh_2007_Bootstrapping_clustered_data.pdf) | [Field & Welsh](Field_Welsh_2007_全文解析.md) |
+| lakens | [PDF](../PDFs/Lakens_2017_Equivalence_Tests.pdf) | [Lakens](Lakens_2017_全文解析.md) |
+
+两篇均仅下载正文；来源与SHA-256写在各自笔记，Crossref元数据副本位于 `02_references/audit_snapshots_2026-11-06/`。

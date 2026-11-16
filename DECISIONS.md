@@ -240,11 +240,11 @@
 
 ### D-035 — 操作化 PDF 页组预算并完成 Sparse Frontier 定向覆盖审计
 
-- **状态 / 日期：** 已确认本轮工作产物与结论边界；条件性主方案和最终题目仍未冻结 / 2026-11-01。
-- **决定：** 将“跨页覆盖约束”从抽象公式改为 kernel 可执行的 tile 级规则：预算按每层每 head 的 `query tile × key tile` 连接计数，先扣除局部窗口、sink 等强制连接；页边界处切断 tile；覆盖率只计不同的 key tile，重复连接不重复加分；页权重只由当前查询相关分数形成，gold evidence page 不进入选择器。以最大堆贪心选择边际收益最高的 discretionary 连接，并要求 `λ=0`、随机页配额、均匀页配额、BlindSight 式静态模板与 VecAttention 使用相同输入、完整 KV、query score 和总预算。
+- **状态 / 日期：** Sparse Frontier 文献覆盖审计仍有效；方法操作化已由 D-038 更新 / 2026-11-01 至 2026-11-02。
+- **决定：** 历史版本将“跨页覆盖约束”写为 query-tile × key-tile tile 级规则。此操作化已被 D-038 取代；此处记录只保留旧提案版本的决策理由，不作为当前 VecAttention 候选接口。Sparse Frontier 文献范围和覆盖性结论仍有效。
 - **Sparse Frontier 覆盖结论：** 该文实际比较 Vertical-Slash、FlexPrefill、Block-Sparse、SnapKV、Ada-SnapKV 和 Quest 六种 training-free 方法。它覆盖一般 sparse attention、prefill 块/结构化稀疏、adaptive/coverage 预算、decode query-aware 页选择与完整 KV 等成分，但按本轮已核方法和任务集合，没有直接比较多页 PDF、VecAttention、BlindSight、MMInference、MM-ShiftKV、Arctic-TILT 或“同一 prefill score/预算下仅改变 PDF 页组预算”。Quest、FlexPrefill、Block-Sparse 的覆盖必须在 related work 正面承认。
 - **研究增量：** CRISP、SSA、AnchorKV 已覆盖一般 coverage/diversity 与分数引导残差思想，因此“加入覆盖项”本身不是贡献。当前只保留一个条件交叉：完整 KV、多页 PDF、同一 query-aware sparse-prefill score 与总连接预算下，页组 discretionary budget 分配是否具有独立价值。研究增量仍为 `24/30`，不升级为“已证明新颖”；若实现退化为已有 page routing，或 proposed 相对随机/均匀页配额无稳定差异，按 D-033 降至 `23/30` 以下并淘汰宽泛 PDF 题。
-- **边界：** 本轮是范围受限的定向审计，不是穷尽综述。CRISP、SSA 等新来源尚未全部完成 Paper 索引的 CrossRef/PDF 首页双核验；VecAttention 的实际 block size、query grouping 与 kernel index 映射仍未在本地源码中确认；没有运行模型、kernel、MMLongBench-Doc evaluator 或 4090 实验。不得声称已跑通、已加速或文献空白。
+- **边界：** 本轮文献工作是范围受限的定向审计，不是穷尽综述。D-035 成文时尚未确认 VecAttention 的实际 query grouping 与 index mapping；该技术事实已由 2026-11-02 固定 commit 的静态代码审读更新，见 D-038。没有运行模型、kernel、MMLongBench-Doc evaluator 或 4090 实验；不得声称已跑通、已加速或文献空白。
 - **产物：** [定向增量审计](开题准备/方法调研/PDF跨页稀疏预填_定向增量审计_2026-11-01.md)、[量化评分与方案裁决](开题准备/方法调研/稀疏注意力多模态候选_量化评分与方案裁决_2026-11-01.md)、[Proposal 初稿骨架](开题准备/Proposal_长文本稀疏注意力_开题初稿骨架_2026-11-01.md)。
 - **来源：** 用户标注“把这两件事做了吧”及后续问题“相关的技术是否收录到了 Sparse Frontier 论文上面来进行对比过”；引文与核验层级见上述审计文件。
 
@@ -255,14 +255,50 @@
 - **课程口径更新：** 已直接重读 `PSP406TC_ProposalReport_MarkingScheme.pdf`（3 页）与 `PSP406TC_Seminar3.pdf`（40 页）。Marking Scheme 明确最低及格线 50/100，并补充问题原创性/重要性、近 3–5 年高质量同行评审来源、方法假设与替代方案、Gantt 或等效计划和一致引用等要求；两份新文件均未要求 Proposal 提交前完成 pilot。课程要求汇总已补入这些信息。
 - **数据计数纠正：** MMLongBench-Doc 固定 commit `d73f0dc0be7e0a2ff6a403d5fe65fcd96461f384` 的 `samples.json` 共 1,082 题、135 份文档。按原始 `evidence_pages` 列表长度统计为 360 道多页题、494 道单页题、228 道无证据页题；按不同页号去重后为 358、496、228。RQ1 的“跨页”按不同页数定义，主分析使用去重口径，原始口径保留用于版本核验。
 - **写作规范：** 正文与参考文献统一按 IEEE 数字引用工作；预印本明确标记 arXiv、版本和日期。图表分别服务于方法流程、受控比较和计划承诺，不制作无数据结果图。当前文档字符数约 2.8 万，英文转写和 20 页排版仍需在导师审阅后压缩。
-- **边界：** 工作稿可进入导师审阅和英文转写，不表示可冻结 Dissertation 题目。研究增量仍为 24/30 条件通过；VecAttention PDF adapter、Dense/稀疏 correctness、严格同预算、无 gold 泄漏、4090 峰值显存与真实时延均未验证，仍沿用 D-033/D-035 的停止条件。
+- **边界：** 工作稿可进入导师审阅和英文转写，不表示可冻结 Dissertation 题目。研究增量仍为 24/30 条件通过；VecAttention PDF adapter、Dense/稀疏 correctness、严格同预算、无 gold 泄漏、4090 峰值显存与真实时延均未验证，D-038 更新具体接口与停机条件。
 - **来源：** 用户要求“形成一个完整的文档”；`E:\Paper Research\PSP406TC_ProposalReport_MarkingScheme.pdf`、`E:\Paper Research\PSP406TC_Seminar3.pdf`；固定数据 commit 与 [数据核查入口](开题准备/方法调研/稀疏注意力多模态候选_量化评分与方案裁决_2026-11-01.md)。
 
 ### D-037 — 按18篇论文正文证据修订 Proposal v2，并将“对齐”操作化为连接
 
-- **状态 / 日期：** 已确认工作顺序；题目与方法仍为 Proposal 级暂定 / 2026-11-02。
-- **决定：** 按用户明确的证据先行顺序，先下载并逐篇解析当前报告所引18篇论文正文，再比较题目、相关工作和方法，最后按课程 rubric 修订报告。用户已把“长上下文对齐”暂定解释为稀疏注意力下问题与支持答案的 PDF 证据页/块连接。为精确表达当前可观测干预，v2 标题采用 `Query-to-Evidence Connectivity`，定义为 question-token query rows 到支持页 key tiles 的预填注意力连接；不表示偏好/指令对齐。
+- **状态 / 日期：** 证据先行顺序已完成；V2 原操作定义由 D-038 修订，题目与候选方法仍为 Proposal 级暂定 / 2026-11-02。
+- **决定：** 按用户明确的证据先行顺序，先下载并逐篇解析当前报告所引18篇论文正文，再比较题目、相关工作和方法，最后按课程 rubric 修订报告。用户已把“长上下文对齐”暂定解释为稀疏注意力下问题与支持答案的 PDF 证据连接。V2 标题采用 `Query-to-Evidence Connectivity`；V2 原先把连接操作化为 question-token query rows 到支持页 key tiles，具体单元与问题行边界假设现已由 D-038 按 VecAttention 原生 query-group/key-column 接口取代。
 - **证据与当前结果：** 18/18 篇正文 PDF 已校验并完成结构化中文阅读笔记；用户要求只下载正文，未下载 SI。全文比较确认动态 query-aware prefill、attention-mass coverage、多页 PDF 页/块检索与 KV coverage/compression 均存在近邻，所以页组分配仅保留为条件实验。Proposal v2 当前20页，内部 rubric 估分73/100（粗略区间69–77，非正式）；详细理由、格式未定规则及逐篇矩阵见[Proposal工作区](开题准备/Proposal_跨页连接预算分配_2026-11/)。
 - **范围与边界：** 本轮18篇是当前引文集，不是穷尽全领域撞车审计；研究新颖性、页组选择器的独立效果、PDF adapter correctness、实际 token-pair 匹配与 RTX 4090 运行均未知。报告可作为提交基础，但当前个人信息占位符与课程规则核实尚未完成。
-- **文件与远端：** 用户明确要求完成后上传相关 Proposal 材料，并明确要求包含本轮18篇论文正文 PDF 和逐篇正文笔记。仅把18篇研究正文、4份课程依据 PDF、工作稿 PDF 与相关源稿/审计记录纳入这次私有仓库提交；`Paper/` 其余 PDF 与 SI 不在本次上传范围。远端推送结果在提交完成后补记。
+- **文件与远端：** 用户明确要求完成后上传相关 Proposal 材料，并明确要求包含本轮18篇论文正文 PDF 和逐篇正文笔记。仅把18篇研究正文、4份课程依据 PDF、工作稿 PDF 与相关源稿/审计记录纳入私有仓库；`Paper/` 其余 PDF 与 SI 不在本次上传范围。已推送至 `sanyue-7/paper-research` 私有仓库 `main`，内容 commit 为 [`5078c4c`](https://github.com/sanyue-7/paper-research/commit/5078c4ca1524585701fb5c5e2953fb0b8a889958)；远端树 SHA `5ca921f44b153ed4ecd5ee7207219df0a1c30e59` 与本地报告提交树核对一致，包含18篇正文 PDF、18份全文笔记、4份课程 PDF 和最终报告 PDF。
 - **来源：** 用户 2026-11-02 的“先下载解析全文—再定题和写报告”要求、对 alignment 含义的答复及“将此次涉及的 PDF 和论文正文笔记也推送上去”。
+### D-038 — 按 VecAttention 原生 query-group/key-column 接口修订 Proposal V2.1
+
+- **状态 / 日期：** 已确认作为 V2.1 报告的实现口径；研究题目、页组方法和新颖性仍是条件性 / 2026-11-02。
+- **证据范围：** 对官方 `anminliu/VecAttention` commit `0c0bfcd98c273ca20ae6d662641ca826d3c68c67` 及稀疏注意力子模块 commit `4a6393c19c953bab156d763d5091ece18c40817b` 作静态代码审读。此审读不是 adapter、kernel、模型或 GPU 执行。
+- **当前操作定义：** native candidate unit 为 `(layer, head, query-group, key-token-column)`；一个选中 key 列应用到整个 pooled query group。主预算是实际 causal mask 下由选中列与各 sparse arm 共用的 forced-pair set 诱导的合法 scalar QK pair 去重计数。选中 key columns、64-key compute blocks、block utilization、FLOPs、延迟分开报告；相同 pair count 不等于相同 kernel work。
+- **问题行边界：** query group 按连续64或128 query rows pooling，可能混合问题行与内容行。只有 exact question-query scores 实际参与页权重、且 mixed-row spill 被记录时，才可称 page allocation 为 question-conditioned；native index 本身不提供 exact question-row-only sparsification。未经验证的 `vision_end` 分发不能被表述为会稀疏化视觉段后的 question rows。
+- **验证与回退：** adapter 仍须验证 question offsets、group membership、稀疏分发、key-to-page map、causal mask、forced-set parity、synthetic dense/sparse 输出和精确 induced-pair budget。任一关键门槛失败时，删除页组方法主张，只报告 sparse-versus-dense evidence-span boundary analysis，不声称 exact question-row alignment。
+- **结果边界：** Proposal V2.1 已据此完成，20页，内部 rubric 估分74/100（范围70–78；非正式）。这不是创新性、正确性、效果或硬件可行性的证明；无 GPU 或 RTX 4090 结果。个人封面字段及正式课程未定规则仍待补齐。
+- **产物：** [V2.1 PDF 状态](开题准备/Proposal_跨页连接预算分配_2026-11/05_delivery/status_v2_1.md)、[评分](开题准备/Proposal_跨页连接预算分配_2026-11/06_revision_audit/14_rubric_assessment_v2_1.md)、[revision brief](开题准备/Proposal_跨页连接预算分配_2026-11/06_revision_audit/09_revision_brief_v2_1.md)、[VecAttention static code audit](开题准备/Proposal_跨页连接预算分配_2026-11/06_revision_audit/10_vecattention_code_audit_2026-11-02.md)。 已上传至私有 GitHub `main` commit [`ed3bd1b`](https://github.com/sanyue-7/paper-research/commit/ed3bd1b89fb315fa8b7296631813b378673dabe3)。
+- **来源：** 固定 commit 的源文件链接见 `10_vecattention_code_audit_2026-11-02.md`；用户于2026-11-02恢复并要求处理已保存的 V2.1 待办。
+
+### D-039 — 将64K设为 Proposal 核心上下文目标，128K列为条件扩展
+
+- **状态 / 日期：** 已确认 / 2026-11-02。
+- **决定：** 当前主模型仍为 Qwen2.5-VL-7B-Instruct。核心实验以64K完整文档输入上限为目标，8K仅用于工程起步。128K可以在开题报告中作为可选扩展，但只有当显存、正确性、稳定性与可准入完整文档数量均允许时才实施；它不是核心研究完成条件，且须单独报告。超出冻结上限的文档按统一输入规则排除，不截页或逐题改分辨率。
+- **依据与边界：** 用户认为16K不足，明确先定64K，并询问是否可将128K写成视实验条件选择。当前只有静态估算：7B BF16权重、batch 1、完整KV及512个预留输出token下，64K约19 GiB、128K约22.5 GiB；不包括视觉激活、运行时和内核工作区，未作硬件实测。64K文档样本规模、峰值显存及PDF adapter均未知。
+- **产物：** 英文源稿、中文全文稿、英文交付PDF与项目状态记录均按该层级更新；此次未同步远端。
+- **来源：** 用户2026-11-02对64K核心目标与128K条件扩展的确认。
+
+### D-040 — Proposal 实验设计仅固定有证据的数值，其余参数在 E0 后预注册
+
+- **状态 / 日期：** 已确认用于 Proposal V2.3 及后续写作 / 2026-11-04。
+- **决定：** 开题报告中的实验设计只把三类数字写成确定值：来自固定数据或固定实现的事实、课程或研究定义的硬门槛、以及标准统计约定。未经试运行支持的开发/留出文档数、数据拆分数量、随机种子、选择器网格、页面支持量、主/次预算百分比、成本匹配容差和最小有意义增益，不在 Proposal 中伪装成已验证常数；这些参数在 E0 记录准入量、运行时间、显存和 forced-set 占比后，用带时间戳的预分析协议冻结，再进入留出评分。
+- **保留的数值：** MMLongBench-Doc 固定快照的 135 份 PDF、1,082 道题及证据页计数；VecAttention 原生 64/128 查询组和 64-key 块；8K 冒烟、64K 核心上限、128K 条件扩展；95% 文档聚类 bootstrap 区间。静态显存估算继续标明为未实测假设。
+- **理由与影响：** 用户询问开题报告是否应写如此具体的样本数、预算和调参值。直接写入任意数字会造成虚假精度并提前限制实验；只写笼统“后续决定”又会缺少可执行性。本条保留参数冻结程序，把具体取值放在真正能测量或验证它们的阶段。
+- **产物：** Proposal V2.3 英文稿与 PDF、[批注回应](开题准备/Proposal_跨页连接预算分配_2026-11/06_revision_audit/26_导师批注回应清单_v2_3_2026-11-04.md)、[中文阅读稿](开题准备/Proposal_跨页连接预算分配_2026-11/06_revision_audit/25_Proposal_v2_3_中文全文阅读稿_2026-11-04.md)及[交付状态](开题准备/Proposal_跨页连接预算分配_2026-11/05_delivery/status_v2_3.md)。
+- **来源：** 用户 2026-11-04“我们目前的修改方向和导师的批注建议的方向一致吗”及此前对 `40 份 PDF、文档级留出、50% 主预算和开发集调参` 等具体数字的质疑；按用户最新指示执行。
+
+### D-041 — Proposal 以论证连贯为先，20 页只作为上限
+
+- **状态 / 日期：** 已确认用于 V2.3 收口及后续开题写作 / 2026-11-04。
+- **决定：** 开题报告不得为了填满或强行压入 20 页而留下指代不明、前因后果倒置或章节衔接跳跃。先按“问题—定义—操作—证据—解释”的顺序保证段落连续，再在不超过 20 页的硬上限下取舍；重复统计、重复限制和可由图承担的清单可以删除，19 页及更短均可接受。
+- **禁止的实现方式：** 不通过缩小正文字号、压低正文行距或缩小图中文字换页，也不为凑满页数重新添加重复复述。篇幅调整必须来自删除冗余、合并同义段落或调整论述结构。
+- **边界：** 该决定改善写作和论证连贯性，不改变研究证据状态。PDF adapter、模型、GPU、64K 准入、效果、速度和创新性仍未验证；批注“到位”只指写作层面的回应可见，不等于导师已认可。
+- **产物：** Proposal V2.3 最终 20 页 PDF、[行文连贯性修订审计](开题准备/Proposal_跨页连接预算分配_2026-11/06_revision_audit/28_Proposal_v2_3_行文连贯性修订审计_2026-11-04.md)、[质量复核](开题准备/Proposal_跨页连接预算分配_2026-11/06_revision_audit/27_Proposal_v2_3_修改质量与整稿复核_2026-11-04.md)。后续页面复核只在新增内容承担独立论证作用时补写；重复过渡及仅为填补章末空白而加的内容直接删除。p.5 的章节路线和 5.3 的 E0–E4 有效性链因分别承担论证导航与实验依赖说明而保留。
+- **来源：** 用户 2026-11-04 指出“似乎为了卡死 20 页的上限，有很多句子的前后逻辑不是很通顺”，并明确要求“保证句子逻辑通顺为先，部分内容是可舍弃的”；2026-11-05 用户在复核 p.7、p.11 后进一步明确“不需要留了，这两个都删了吧”。

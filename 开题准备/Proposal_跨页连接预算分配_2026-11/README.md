@@ -4,23 +4,24 @@
 
 **Query-to-Evidence Connectivity under Sparse Prefill for Long-Context Multi-Page PDF Question Answering: A Matched-Budget Study**
 
-The project interprets “long-context alignment” as query-token rows retaining useful sparse-prefill connections to answer-supporting PDF page tiles. The proposed page-group selector is a conditional test, not an established novel method. The dissertation topic and contribution remain provisional pending supervisor feedback and implementation checks.
+The project operationalizes “long-context alignment” through sparse-prefill query-group/key-column connections and their access to answer-supporting PDF pages. The page-group selector remains a conditional test, not an established novel method. The dissertation topic and contribution remain provisional pending supervisor feedback and implementation checks.
 
 ## Work sequence and files
 
 1. `02_references/papers/PDFs/` — 18 research-paper main-text PDFs; no supplementary information.
 2. `02_references/papers/readers/` — one structured Chinese full-text reading note per paper, with source-page locations.
 3. `06_revision_audit/` — research framing, claim-evidence table, argument map, section contracts, and the 18-paper comparison matrix.
-4. `01_source/proposal.tex` and `01_source/references.bib` — editable English Proposal source and bibliography.
+4. `01_source/proposal_v2_1.tex` and `01_source/references_v2_1.bib` — current V2.1 source and bibliography. `proposal.tex` / `references.bib` remain the archived V2 source.
 5. `03_course_evidence/` — four course source PDFs and the requirement/hash register.
-6. `05_delivery/` — current report PDF and its status note. Personal cover fields and final course-policy checks are still outstanding.
+6. `05_delivery/` — V2 and V2.1 report PDFs and version-specific status notes. Personal cover fields and final course-policy checks are still outstanding.
 
 ## Current state
 
 - All 18 cited paper bodies are downloaded, integrity-checked, and structured into reading notes. The notes are analytical documents, not word-for-word translations.
-- The revised report is a 20-page working draft against a 20-page maximum, including cover and references. It should not be submitted unchanged while its cover placeholders remain.
+- The evidence bundle is uploaded to the private [`sanyue-7/paper-research` repository](https://github.com/sanyue-7/paper-research/commit/5078c4ca1524585701fb5c5e2953fb0b8a889958): 18 paper-body PDFs, 18 reading notes, four course PDFs, and the V2 report PDF. Supplementary Information was not downloaded or uploaded. V2.1 report, source, scoring and method-audit records were added in [commit `ed3bd1b`](https://github.com/sanyue-7/paper-research/commit/ed3bd1b89fb315fa8b7296631813b378673dabe3); the paper PDFs were not re-uploaded.
+- V2.1 is a 20-page working draft against the 20-page maximum, including cover and references. See [V2.1 delivery status](05_delivery/status_v2_1.md) and [V2.1 rubric assessment](06_revision_audit/14_rubric_assessment_v2_1.md). Do not submit unchanged while its cover placeholders remain.
 - Current candidate title and method are conditional. No GPU pilot, PDF adapter validation, or RTX 4090 feasibility run is claimed.
-- The reviewed course materials do not specify report language or an AI-use declaration rule. Check the latest formal instructions before submission.
+- The reviewed course materials do not specify report language or an AI-use declaration rule. Check the latest formal instructions before submission; other unsettled format rules are listed in `06_revision_audit/08_format_rule_search_log.md`.
 - Root `PLANS.md`, `DECISIONS.md`, and `project-log/` remain the project-level status and decision authorities.
 
 ## Reading order
@@ -30,4 +31,7 @@ The project interprets “long-context alignment” as query-token rows retainin
 - [Course evidence register](03_course_evidence/evidence-register.md)
 - [Research canon](06_revision_audit/01_research_canon.md)
 - [Literature comparison matrix](06_revision_audit/05_literature_matrix_18.md)
-- [Delivery status](05_delivery/status.md)
+- [V2.1 中文全文阅读稿](06_revision_audit/15_Proposal_v2_1_中文全文阅读稿_2026-11-02.md)
+- [V2.1 章节摘要与要求对应](06_revision_audit/16_Proposal_v2_1_章节摘要与要求对应_2026-11-02.md)
+- [V2.1 delivery status](05_delivery/status_v2_1.md)
+- [Archived V2 delivery status](05_delivery/status.md)

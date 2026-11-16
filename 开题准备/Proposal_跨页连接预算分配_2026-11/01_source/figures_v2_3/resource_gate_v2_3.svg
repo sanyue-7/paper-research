@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="420.624pt" height="191.808pt" viewBox="0 0 420.624 191.808" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-04T01:23:07.348368</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 191.808 
+L 420.624 191.808 
+L 420.624 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 108.724016 51.552 
+Q 117.894838 51.552 125.779922 51.552 
+" clip-path="url(#p00797e2821)" style="fill: none; stroke: #6b7785; stroke-width: 1.15; stroke-linecap: round"/>
+    <path d="M 121.379922 49.352 
+L 125.779922 51.552 
+L 121.379922 53.752 
+z
+" clip-path="url(#p00797e2821)" style="fill: #6b7785; stroke: #6b7785; stroke-width: 1.15; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 220.438839 51.552 
+Q 230.623525 51.552 239.522472 51.552 
+" clip-path="url(#p00797e2821)" style="fill: none; stroke: #6b7785; stroke-width: 1.15; stroke-linecap: round"/>
+    <path d="M 235.122472 49.352 
+L 239.522472 51.552 
+L 235.122472 53.752 
+z
+" clip-path="url(#p00797e2821)" style="fill: #6b7785; stroke: #6b7785; stroke-width: 1.15; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 76.25808 89.031606 
+Q 76.25808 93.240787 76.25808 96.164229 
+" clip-path="url(#p00797e2821)" style="fill: none; stroke: #6b7785; stroke-width: 1.15; stroke-linecap: round"/>
+    <path d="M 78.45808 91.764229 
+L 76.25808 96.164229 
+L 74.05808 91.764229 
+z
+" clip-path="url(#p00797e2821)" style="fill: #6b7785; stroke: #6b7785; stroke-width: 1.15; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 210.312 89.031606 
+Q 210.312 93.240787 210.312 96.164229 
+" clip-path="url(#p00797e2821)" style="fill: none; stroke: #6b7785; stroke-width: 1.15; stroke-linecap: round"/>
+    <path d="M 212.512 91.764229 
+L 210.312 96.164229 
+L 208.112 91.764229 
+z
+" clip-path="url(#p00797e2821)" style="fill: #6b7785; stroke: #6b7785; stroke-width: 1.15; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 344.36592 89.031606 
+Q 344.36592 93.240787 344.36592 96.164229 
+" clip-path="url(#p00797e2821)" style="fill: none; stroke: #6b7785; stroke-width: 1.15; stroke-linecap: round"/>
+    <path d="M 346.56592 91.764229 
+L 344.36592 96.164229 
+L 342.16592 91.764229 
+z
+" clip-path="url(#p00797e2821)" style="fill: #6b7785; stroke: #6b7785; stroke-width: 1.15; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 19.792944 68.228352 
+L 104.287536 68.228352 
+Q 112.412016 68.228352 112.412016 64.680192 
+L 112.412016 38.423808 
+Q 112.412016 34.875648 104.287536 34.875648 
+L 19.792944 34.875648 
+Q 11.668464 34.875648 11.668464 38.423808 
+L 11.668464 64.680192 
+Q 11.668464 68.228352 19.792944 68.228352 
+z
+" clip-path="url(#p00797e2821)" style="fill: #eaf1f6; stroke: #3978a8; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 131.504544 68.228352 
+L 215.999136 68.228352 
+Q 224.123616 68.228352 224.123616 64.680192 
+L 224.123616 38.423808 
+Q 224.123616 34.875648 215.999136 34.875648 
+L 131.504544 34.875648 
+Q 123.380064 34.875648 123.380064 38.423808 
+L 123.380064 64.680192 
+Q 123.380064 68.228352 131.504544 68.228352 
+z
+" clip-path="url(#p00797e2821)" style="fill: #e8f3f0; stroke: #318a83; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 245.247264 68.228352 
+L 341.928576 68.228352 
+Q 350.053056 68.228352 350.053056 64.680192 
+L 350.053056 38.423808 
+Q 350.053056 34.875648 341.928576 34.875648 
+L 245.247264 34.875648 
+Q 237.122784 34.875648 237.122784 38.423808 
+L 237.122784 64.680192 
+Q 237.122784 68.228352 245.247264 68.228352 
+z
+" clip-path="url(#p00797e2821)" style="fill: #e8f3f0; stroke: #318a83; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 293.58792 65.74464 
+L 293.58792 87.0336 
+" style="fill: none; stroke: #6b7785; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 76.25808 87.0336 
+L 344.36592 87.0336 
+" style="fill: none; stroke: #6b7785; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 19.792944 151.610112 
+L 132.723216 151.610112 
+Q 140.847696 151.610112 140.847696 148.061952 
+L 140.847696 100.516608 
+Q 140.847696 96.968448 132.723216 96.968448 
+L 19.792944 96.968448 
+Q 11.668464 96.968448 11.668464 100.516608 
+L 11.668464 148.061952 
+Q 11.668464 151.610112 19.792944 151.610112 
+z
+" clip-path="url(#p00797e2821)" style="fill: #f8e9e6; stroke: #a4564b; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 153.846864 151.610112 
+L 266.777136 151.610112 
+Q 274.901616 151.610112 274.901616 148.061952 
+L 274.901616 100.516608 
+Q 274.901616 96.968448 266.777136 96.968448 
+L 153.846864 96.968448 
+Q 145.722384 96.968448 145.722384 100.516608 
+L 145.722384 148.061952 
+Q 145.722384 151.610112 153.846864 151.610112 
+z
+" clip-path="url(#p00797e2821)" style="fill: #f8e9e6; stroke: #a4564b; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 287.900784 151.610112 
+L 400.831056 151.610112 
+Q 408.955536 151.610112 408.955536 148.061952 
+L 408.955536 100.516608 
+Q 408.955536 96.968448 400.831056 96.968448 
+L 287.900784 96.968448 
+Q 279.776304 96.968448 279.776304 100.516608 
+L 279.776304 148.061952 
+Q 279.776304 151.610112 287.900784 151.610112 
+z
+" clip-path="url(#p00797e2821)" style="fill: #fbf1df; stroke: #d49a38; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #214761; font: 700 9.8px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="210.312" y="16.772351" transform="rotate(-0 210.312 16.772351)">Post-approval resource and correctness gate</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #6b7785; font: 7.5px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="210.312" y="26.92537" transform="rotate(-0 210.312 26.92537)">A planned validation sequence; no pilot is required before Proposal submission</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #1f3040; font: 700 7.6px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(20.231928 49.508194)">Confirm usable device;</text>
+    <text style="fill: #1f3040; font: 700 7.6px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(14.318771 57.535931)">freeze model and software</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #1f3040; font: 7.1px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(151.260371 45.87788)">8K smoke test</text>
+    <text style="fill: #1f3040; font: 7.1px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(137.636692 53.387461)">load, render, evaluator,</text>
+    <text style="fill: #1f3040; font: 7.1px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(134.101113 60.897042)">sparse-mask correctness</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #1f3040; font: 700 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(262.473467 45.845141)">Full-page 64K gate</text>
+    <text style="fill: #1f3040; font: 700 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(257.861123 53.330984)">correctness, stability,</text>
+    <text style="fill: #1f3040; font: 700 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(244.196904 60.816828)">complete-document eligibility</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #6b7785; font: 6.7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="76.25808" y="82.557945" transform="rotate(-0 76.25808 82.557945)">adapter / mapping failure</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #6b7785; font: 6.7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="210.312" y="82.557945" transform="rotate(-0 210.312 82.557945)">resource / eligibility failure</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #6b7785; font: 6.7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="344.36592" y="82.556375" transform="rotate(-0 344.36592 82.556375)">pass</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #1f3040; font: 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(37.15433 107.45778)">Adapter / mapping failure</text>
+    <text style="fill: #1f3040; font: 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(76.25808 114.943624)"/>
+    <text style="fill: #1f3040; font: 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(17.890111 122.449811)">Repair the adapter. If page ownership</text>
+    <text style="fill: #1f3040; font: 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(18.674877 129.935655)">or question-bearing dispatch remains</text>
+    <text style="fill: #1f3040; font: 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(19.841908 137.421499)">unverifiable, narrow to the evidence-</text>
+    <text style="fill: #1f3040; font: 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(48.63433 144.825311)">span comparison.</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #1f3040; font: 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(168.684969 111.200702)">Resource / eligibility failure</text>
+    <text style="fill: #1f3040; font: 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(210.312 118.686546)"/>
+    <text style="fill: #1f3040; font: 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(153.505906 126.192733)">If complete 64K documents do not fit</text>
+    <text style="fill: #1f3040; font: 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(149.039031 133.596546)">or remain unstable, reassess resources</text>
+    <text style="fill: #1f3040; font: 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(155.445672 141.000358)">and scope. Keep every page intact.</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #1f3040; font: 700 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(336.192326 107.378702)">Pass</text>
+    <text style="fill: #1f3040; font: 700 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(344.36592 114.772671)"/>
+    <text style="fill: #1f3040; font: 700 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(297.491623 122.269014)">Freeze 64K core settings for</text>
+    <text style="fill: #1f3040; font: 700 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(290.699436 129.754858)">development and held-out work.</text>
+    <text style="fill: #1f3040; font: 700 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(304.110451 137.251202)">Optional 128K only after</text>
+    <text style="fill: #1f3040; font: 700 7px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(307.210686 144.737046)">the same gate passes.</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #6b7785; font: 7.1px 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="210.312" y="170.478405" transform="rotate(-0 210.312 170.478405)">Gold-page labels never enter selection; no page truncation to force eligibility.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p00797e2821">
+   <rect x="7.2" y="7.2" width="406.224" height="177.408"/>
+  </clipPath>
+ </defs>
+</svg>

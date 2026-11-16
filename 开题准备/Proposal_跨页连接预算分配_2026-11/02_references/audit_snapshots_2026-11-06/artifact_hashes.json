@@ -1,0 +1,102 @@
+[
+  {
+    "file": "dataset_tree.json",
+    "sha256": "5c8332e1598e9739c5a01218785378355a9ebe1626ed3b155e229b82b1f601d4",
+    "bytes": 41571
+  },
+  {
+    "file": "data_scorer_resource_verification.json",
+    "sha256": "7c2dfce26dcc14af30da524f84dcf87a9dbe5612ae25ac16949c60958698d7c8",
+    "bytes": 1954
+  },
+  {
+    "file": "data__samples.json",
+    "sha256": "4ffadad60b18cd7ede864155f3e8a366fe4deec2189b3d0a25691b7df4b839e8",
+    "bytes": 421060
+  },
+  {
+    "file": "eval__eval_score.py",
+    "sha256": "cafa268358b08521cfc9a805c67d86732d943677e4408c5751f336123d09631f",
+    "bytes": 7871
+  },
+  {
+    "file": "eval__extract_answer.py",
+    "sha256": "fa6a747bd6a8e96fb6884eb7201663268a5df700ad71d85db3bc5e04a157722f",
+    "bytes": 782
+  },
+  {
+    "file": "eval__prompt_for_answer_extraction.md",
+    "sha256": "96a22c3003c22801f1f19717be45070b1d6b9ce76b42e171e044f63b641de659",
+    "bytes": 3442
+  },
+  {
+    "file": "eval____init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "file": "field_crossref.json",
+    "sha256": "c1bbb670bf931e87530f3f0f7a54af48580b075ddc250466b7bbae98a8844e93",
+    "bytes": 9043
+  },
+  {
+    "file": "Field_Welsh_2007_Bootstrapping_clustered_data.txt",
+    "sha256": "edcc68e2017a57f5691635e8bb9da20fe046e5a3ee0b54aeb94a53cb5d7b0984",
+    "bytes": 61632
+  },
+  {
+    "file": "Lakens_2017_Equivalence_Tests.txt",
+    "sha256": "4a94c25411c8950945d04033da4f23910e0309e13ee0b081c0ec8b17545ff983",
+    "bytes": 46278
+  },
+  {
+    "file": "lakens_crossref.json",
+    "sha256": "5f013b3170f581c36cbc2ae6f96082ed934d8196a1ec16f5be514fb53104def2",
+    "bytes": 8445
+  },
+  {
+    "file": "LICENSE.md",
+    "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6",
+    "bytes": 11558
+  },
+  {
+    "file": "qwen_metadata.json",
+    "sha256": "844bb45e2c9ed077f8dd1b013ed596bd195f9f50a035ae609705af3a49fe87e6",
+    "bytes": 9305
+  },
+  {
+    "file": "qwen__config.json",
+    "sha256": "77d9ec7321cc572e3579e2c84799c9cadaded63c49ce93b101733349fc330c43",
+    "bytes": 1374
+  },
+  {
+    "file": "qwen__model.safetensors.index.json",
+    "sha256": "73b333b0b16e5286ddba615d2caebcd495cf7e616f52eb217a81781393d79de9",
+    "bytes": 57619
+  },
+  {
+    "file": "README.md",
+    "sha256": "658c0c062c0a4bf10e8ff35e52b6446d981f827cd53d18a7670bffb3b28fa421",
+    "bytes": 7581
+  },
+  {
+    "file": "vec__config_args.py",
+    "sha256": "d7e625e550dc294b73945005a81637cb247703685de4f785e76d30bd7df15cc2",
+    "bytes": 5023
+  },
+  {
+    "file": "vec__utils.py",
+    "sha256": "8e1438a342e96a899ba8832d709ba905e8165b61cff757541620cf0f547f107b",
+    "bytes": 25766
+  },
+  {
+    "file": "vec__VecAttention.py",
+    "sha256": "b563058cf15b42eccc84498d979c6b8a150775e896a8e44035eac770c64b0676",
+    "bytes": 5095
+  },
+  {
+    "file": "vec__vecattention_kernels.py",
+    "sha256": "338615b7125731dd2e5c659da02bfc994dc90868c4869927890a26dbc8ce7bf6",
+    "bytes": 19036
+  }
+]

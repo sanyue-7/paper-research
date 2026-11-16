@@ -1,0 +1,84 @@
+{
+  "raw": {
+    "single": 494,
+    "cross": 360,
+    "no_page": 228
+  },
+  "deduplicated": {
+    "single": 496,
+    "cross": 358,
+    "no_page": 228
+  },
+  "questions": 1082,
+  "documents": 135,
+  "unanswerable": 223,
+  "unanswerable_with_evidence": 7,
+  "answerable_without_evidence": 12,
+  "record_60_one_based": {
+    "doc_id": "reportq32015-151009093138-lva1-app6891_95.pdf",
+    "doc_type": "Research report / Introduction",
+    "question": "As of Q3 2015, is vietnam's adoption rate of iOS 9 higher or lower than a global average rate? What is the difference in percentage?",
+    "answer": "['lower', '38']",
+    "evidence_pages": "[7, 15]",
+    "evidence_sources": "['Chart']",
+    "answer_format": "List"
+  },
+  "answer_format": {
+    "Str": 250,
+    "Int": 299,
+    "List": 151,
+    "Float": 159,
+    "None": 223
+  },
+  "doc_type": {
+    "Research report / Introduction": 292,
+    "Tutorial/Workshop": 138,
+    "Academic paper": 199,
+    "Guidebook": 155,
+    "Brochure": 100,
+    "Administration/Industry file": 81,
+    "Financial report": 117
+  },
+  "evidence_sources": {
+    "Chart": 178,
+    "Table": 218,
+    "Pure-text (Plain-text)": 305,
+    "Generalized-text (Layout)": 119,
+    "Figure": 304
+  },
+  "scorer_fixture_checks": [
+    {
+      "type": "Int",
+      "score": 1.0
+    },
+    {
+      "type": "Float",
+      "score": 1.0
+    },
+    {
+      "type": "Str",
+      "score": 0.8
+    },
+    {
+      "type": "None",
+      "score": 1.0
+    },
+    {
+      "type": "List",
+      "score": 1.0
+    }
+  ],
+  "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "weight_tensor_bytes": 16584333312,
+  "weight_GiB": 15.445363998413086,
+  "static": {
+    "65536": {
+      "KV_GiB": 3.52734375,
+      "weights_plus_KV_GiB": 18.972707748413086
+    },
+    "131072": {
+      "KV_GiB": 7.02734375,
+      "weights_plus_KV_GiB": 22.472707748413086
+    }
+  }
+}

@@ -86,3 +86,13 @@ flowchart TD
 - [[2025-SparkTransformer]] — FFN+注意力双稀疏
 - [[2024-MOICE]] — RoPE 角度专家
 - [[2025-REFORM]] — 三阶段压缩（待深读）
+
+## Proposal V2.1 近邻补读（2026-11-03）
+
+以下论文用于补足“多页页面选择”和“视觉 token 稀疏”的直接近邻比较，不表示研究方向已通过新颖性审计：
+
+- [[2026-Attention-as-Selector-CAPS]] — 用 VLM 跨模态注意力做页面检索；改变送入 QA 的页面集合。
+- [[2026-Doc-Vstar]] — 主动检索与取页，逐步聚合多页证据；属于 agentic 文档 QA。
+- [[2025-SparseVILA]] — 解耦预填充 token 压缩与解码 KV 选择，评估多轮与长视频场景。
+- [[2025-ZipVL]] — 按层动态分配视觉 token 稀疏率，同时减少 prefill attention 与保留的 KV。
+- [[2025-NVILA]] — 通过 scale-then-compress 改变 VLM 视觉 token 表示和整体模型效率。

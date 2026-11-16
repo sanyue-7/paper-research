@@ -1,0 +1,69 @@
+{
+  "source_repository": "https://github.com/mayubo2333/MMLongBench-Doc",
+  "commit": "d73f0dc0be7e0a2ff6a403d5fe65fcd96461f384",
+  "samples_path": "data/samples.json",
+  "samples_raw_url": "https://raw.githubusercontent.com/mayubo2333/MMLongBench-Doc/d73f0dc0be7e0a2ff6a403d5fe65fcd96461f384/data/samples.json",
+  "samples_sha256": "4ffadad60b18cd7ede864155f3e8a366fe4deec2189b3d0a25691b7df4b839e8",
+  "row_count": 1082,
+  "unique_document_ids": 135,
+  "page_group_counts_after_per_question_deduplication": {
+    "single-page": 496,
+    "cross-page": 358,
+    "no annotated page": 228
+  },
+  "question_level_document_type_counts": {
+    "Research report / Introduction": 292,
+    "Tutorial/Workshop": 138,
+    "Academic paper": 199,
+    "Guidebook": 155,
+    "Brochure": 100,
+    "Administration/Industry file": 81,
+    "Financial report": 117
+  },
+  "answer_format_counts": {
+    "Str": 250,
+    "Int": 299,
+    "List": 151,
+    "Float": 159,
+    "None": 223
+  },
+  "evidence_source_tag_question_counts_nonexclusive": {
+    "Chart": 178,
+    "Table": 218,
+    "Pure-text (Plain-text)": 305,
+    "Generalized-text (Layout)": 119,
+    "Figure": 304
+  },
+  "no_annotated_page_by_answer_format": {
+    "(True, 'None')": 216,
+    "(True, 'Int')": 8,
+    "(True, 'List')": 2,
+    "(True, 'Str')": 2
+  },
+  "illustrative_example": {
+    "list_index_zero_based": 59,
+    "record_number_one_based": 60,
+    "doc_id": "reportq32015-151009093138-lva1-app6891_95.pdf",
+    "doc_type": "Research report / Introduction",
+    "question": "As of Q3 2015, is vietnam's adoption rate of iOS 9 higher or lower than a global average rate? What is the difference in percentage?",
+    "answer": "['lower', '38']",
+    "evidence_pages": "[7, 15]",
+    "evidence_sources": "['Chart']",
+    "answer_format": "List",
+    "verified_source_pdf_local": "E:\\Paper Research\\开题准备\\Proposal_跨页连接预算分配_2026-11\\06_revision_audit\\supervisor_feedback_2026-11-03\\reportq32015-151009093138-lva1-app6891_95.pdf",
+    "source_pdf_raw_url": "https://raw.githubusercontent.com/mayubo2333/MMLongBench-Doc/d73f0dc0be7e0a2ff6a403d5fe65fcd96461f384/data/documents/reportq32015-151009093138-lva1-app6891_95.pdf",
+    "source_pdf_sha256": "2c9691d3a9dcd6bf400d3b20d2fc7a24bdf01bf0195b6e1ac602997847e2d021",
+    "physical_pdf_pages": 34,
+    "evidence_page_ids": [
+      7,
+      15
+    ],
+    "source_charts_verified": {
+      "global_slide_7_ios9_percent": 51,
+      "vietnam_slide_15_q3_2015_ios9_percent": 13,
+      "difference_percentage_points": 38,
+      "page7_has_rendered_image": true,
+      "page15_has_rendered_image": true
+    }
+  }
+}

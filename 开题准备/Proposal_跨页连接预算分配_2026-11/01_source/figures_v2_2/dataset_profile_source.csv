@@ -1,0 +1,14 @@
+panel,category,question_count,counting_note
+Evidence page count,Cross-page,358,per question; one class
+Evidence page count,Single-page,496,per question; one class
+Evidence page count,No annotated page,228,per question; one class
+Answer format,Integer,299,mutually exclusive
+Answer format,String,250,mutually exclusive
+Answer format,Float,159,mutually exclusive
+Answer format,List,151,mutually exclusive
+Answer format,None,223,mutually exclusive
+Evidence source,Text,305,multi-label; may overlap
+Evidence source,Figure,304,multi-label; may overlap
+Evidence source,Table,218,multi-label; may overlap
+Evidence source,Chart,178,multi-label; may overlap
+Evidence source,Layout text,119,multi-label; may overlap

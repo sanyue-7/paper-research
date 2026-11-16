@@ -37,3 +37,17 @@ On 1 November 2026, all 18 cited research-paper main texts were downloaded from 
 - MMLongBench-Doc metadata and official NeurIPS URL are corrected; dataset counts are tied to the separately pinned repository snapshot.
 
 The JSON manifest records source URLs, hashes, download date, SI status, and integrity checks. Related project records: [D-033 to D-036 in DECISIONS.md](../../../DECISIONS.md), [the quantified ruling](../../方法调研/稀疏注意力多模态候选_量化评分与方案裁决_2026-11-01.md), and [the targeted audit](../../方法调研/PDF跨页稀疏预填_定向增量审计_2026-11-01.md).
+
+## V2.4 full-manuscript citation revision, 6 November 2026
+
+The initial table above records the historical 18-paper download batch. V2.4 cites 28 sources: the existing 23 research papers, two newly read statistical-method papers, and three code/data/model snapshots. The five visual/page-selection additions are registered in the canonical Paper index and their main-library reading notes; the two statistical additions below were read in full before citation. No supporting information was requested or downloaded.
+
+| Key | Verified source | Reading / provenance |
+|---|---|---|
+| fieldwelsh | C. A. Field and A. H. Welsh, JRSS B 69(3), 369–390 (2007), DOI 10.1111/j.1467-9868.2007.00593.x | [PDF](papers/PDFs/Field_Welsh_2007_Bootstrapping_clustered_data.pdf), 22 pages; [reading note](papers/readers/Field_Welsh_2007_全文解析.md). Crossref/PDF checked; SHA-256 `25fe4a7be9eb85f9a860bee2cbb05e6509d24dde30b806d69e1a50b1f679650b`. |
+| lakens | Daniël Lakens, Social Psychological and Personality Science 8(4), 355–362 (2017), DOI 10.1177/1948550617697177 | [PDF](papers/PDFs/Lakens_2017_Equivalence_Tests.pdf), 9 physical pages including repository cover; [reading note](papers/readers/Lakens_2017_全文解析.md). Crossref/PDF checked; SHA-256 `c0401dc3f530894e40cb7fbd9ba2059c9d473892585b0c69c72b0f50d03cee16`. |
+| qwenmodel | [Official model configuration and weight index](https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/tree/cc594898137f460bfe9f0759e9844b3ce807cfb5) | Revision `cc594898137f460bfe9f0759e9844b3ce807cfb5`; downloaded metadata, configuration and index only, not model weights. Index tensor bytes `16,584,333,312` support the rounded 15.45 GiB estimate. |
+
+Raw data/code/configuration, Crossref responses and verification calculations are stored in `audit_snapshots_2026-11-06/`. Dataset commit `d73f0dc0be7e0a2ff6a403d5fe65fcd96461f384` was re-fetched and recounted; `eval/eval_score.py`, extraction code and extraction prompt were read, with deterministic score/aggregation fixtures checked locally. This is not a model evaluation. Record 60 is one-based (array index 59); no-page labels (228) and `Not answerable` references (223) are distinct. The dataset repository contains Apache-2.0 text; this does not independently settle redistribution rights for every source PDF or course AI-disclosure policy.
+
+The two download manifests are retained in `statistics_downloads/` and `statistics_equivalence_download/`; they record the lawful direct PDF URLs, hashes and `si_requested=false`. The canonical Paper index records the verified bibliographic fields. Existing unresolved metadata issues remain as recorded above; this revision does not claim to settle them.

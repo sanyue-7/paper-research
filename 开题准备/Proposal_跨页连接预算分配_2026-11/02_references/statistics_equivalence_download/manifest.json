@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "generated_at": "2026-11-05T17:20:20.115Z",
+  "request": {
+    "topic": "",
+    "title": "Equivalence Tests A Practical Primer for t Tests Correlations and Meta Analyses",
+    "dois": [],
+    "pdf_url": "https://pure.tue.nl/ws/portalfiles/portal/80918653/lakeequi2017.pdf",
+    "si_requested": false,
+    "language_override": "",
+    "route_override": "open_access",
+    "source_url": "",
+    "api_fallback_web": null,
+    "api_fallback_web_for": [],
+    "no_api_fallback_web_for": []
+  },
+  "summary": {
+    "total": 1,
+    "downloaded": 1,
+    "seconds": 0.9
+  },
+  "results": [
+    {
+      "title": "Equivalence Tests A Practical Primer for t Tests Correlations and Meta Analyses",
+      "status": "open_access_downloaded",
+      "provider": "direct_url",
+      "accessMode": "open_access",
+      "ok": true,
+      "file": "E:\\Paper Research\\开题准备\\Proposal_跨页连接预算分配_2026-11\\02_references\\statistics_equivalence_download\\PDFs\\Equivalence_Tests_A_Practical_Primer_for_t_Tests_Correlations_and_Meta_Analyses.pdf",
+      "bytes": 306932,
+      "sha256": "c0401dc3f530894e40cb7fbd9ba2059c9d473892585b0c69c72b0f50d03cee16",
+      "contentType": "application/pdf",
+      "format": "pdf",
+      "source": "https://pure.tue.nl/ws/portalfiles/portal/80918653/lakeequi2017.pdf",
+      "si_requested": false
+    }
+  ]
+}
