@@ -1,2 +1,9 @@
 # Preserve source PDFs byte-for-byte and suppress meaningless text diffs.
 *.pdf binary
+
+# Pinned model-side config snapshots: stored verbatim so their git blob SHA-1 keeps
+# matching the values registered by the pinned Hugging Face revision (D-046). Without
+# this, core.autocrlf=true rewrites LF to CRLF on checkout and the hash no longer checks.
+实验数据/MMLongBench-Doc/model_config/preprocessor_config.json -text
+实验数据/MMLongBench-Doc/model_config/chat_template.json -text
+实验数据/MMLongBench-Doc/model_config/tokenizer_config.json -text

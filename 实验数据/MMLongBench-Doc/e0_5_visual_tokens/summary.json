@@ -1,0 +1,399 @@
+{
+  "generated_utc": "2026-11-16T17:12:29Z",
+  "stage": "E0.5 第一步：纯算术（不读像素、不跑 processor、不用 GPU）",
+  "pinned_data_commit": "d73f0dc0be7e0a2ff6a403d5fe65fcd96461f384",
+  "pinned_model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "pdfs_computed": 135,
+  "pdfs_expected": 135,
+  "pages_computed": 6529,
+  "questions_computed": 1082,
+  "n_geometry_errors": 0,
+  "n_parse_failures": 0,
+  "primary_dpi": 150,
+  "dpi_grid": [
+    64,
+    72,
+    96,
+    128,
+    150,
+    200,
+    264
+  ],
+  "tokenization_params": {
+    "patch_size": 14,
+    "merge_size": 2,
+    "alignment_factor": 28,
+    "min_pixels": 3136,
+    "max_pixels": 12845056,
+    "max_merged_tokens_per_image": 16384,
+    "image_processor_type": "Qwen2VLImageProcessor",
+    "processor_class": "Qwen2_5_VLProcessor",
+    "normalization_mean": [
+      0.48145466,
+      0.4578275,
+      0.40821073
+    ],
+    "normalization_std": [
+      0.26862954,
+      0.26130258,
+      0.27577711
+    ],
+    "wrapper_tokens_per_page": 2,
+    "wrapper_token_names_built_from_codepoints": [
+      "<|vision_start|>",
+      "<|vision_end|>"
+    ],
+    "wrapper_tokens_in_tokenizer_special_tokens": [
+      true,
+      true
+    ],
+    "wrapper_token_occurrences_in_chat_template": [
+      2,
+      2
+    ],
+    "chat_template_has_add_vision_id_branch": true,
+    "smart_resize_source": "transformers.models.qwen2_vl.image_processing_qwen2_vl.smart_resize",
+    "transformers_version": "4.50.1",
+    "torch_version": "2.8.0+cpu",
+    "pt_to_px": "px = (page.rect * Matrix(dpi/72)).irect 的宽高（渲染管线等价）",
+    "px_convention_sensitivity_at_primary_dpi": {
+      "pages_where_naive_round_differs": 5,
+      "max_abs_token_delta": 53,
+      "naive_round_convention": "round(pt * dpi / 72)"
+    },
+    "tokens_formula": "(h_resized/28) * (w_resized/28) + 2"
+  },
+  "tokens_per_document": {
+    "count": 135,
+    "sum": 16386472,
+    "min": 24330,
+    "p50": 76048,
+    "p90": 230860,
+    "p95": 418874,
+    "max": 1271088,
+    "mean": 121381.3
+  },
+  "tokens_per_page": {
+    "count": 6529,
+    "min": 678,
+    "p50": 2716,
+    "p90": 2774,
+    "p95": 2774,
+    "max": 7106,
+    "mean": 2509.8
+  },
+  "tokens_per_question_evidence_union": {
+    "count_with_resolvable_pages": 850,
+    "count_without_any_resolvable_page": 232,
+    "min": 678,
+    "p50": 2774.0,
+    "p90": 8148,
+    "p95": 13580,
+    "max": 58872,
+    "mean": 4751.1
+  },
+  "tokens_per_multi_page_question_union": {
+    "count": 357,
+    "min": 1356,
+    "p50": 5432,
+    "p90": 14212,
+    "max": 58872,
+    "mean": 7831.9
+  },
+  "by_dpi": {
+    "dpi_64": {
+      "pages": 6529,
+      "total_tokens": 2931427,
+      "tokens_per_page_p50": 477,
+      "tokens_per_page_p90": 515,
+      "tokens_per_page_max": 1314,
+      "tokens_per_document_p50": 13356,
+      "tokens_per_document_p90": 40545,
+      "tokens_per_document_max": 223236,
+      "documents_over_64k": 8,
+      "documents_over_128k": 1,
+      "pages_rescaled_by_pixels_cap": 0,
+      "documents_with_rescaled_pages": 0
+    },
+    "dpi_72": {
+      "pages": 6529,
+      "total_tokens": 3743627,
+      "tokens_per_page_p50": 618,
+      "tokens_per_page_p90": 632,
+      "tokens_per_page_max": 1658,
+      "tokens_per_document_p50": 17304,
+      "tokens_per_document_p90": 52530,
+      "tokens_per_document_max": 289224,
+      "documents_over_64k": 12,
+      "documents_over_128k": 1,
+      "pages_rescaled_by_pixels_cap": 0,
+      "documents_with_rescaled_pages": 0
+    },
+    "dpi_96": {
+      "pages": 6529,
+      "total_tokens": 6682441,
+      "tokens_per_page_p50": 1104,
+      "tokens_per_page_p90": 1122,
+      "tokens_per_page_max": 2978,
+      "tokens_per_document_p50": 30912,
+      "tokens_per_document_p90": 93840,
+      "tokens_per_document_max": 516672,
+      "documents_over_64k": 24,
+      "documents_over_128k": 8,
+      "pages_rescaled_by_pixels_cap": 0,
+      "documents_with_rescaled_pages": 0
+    },
+    "dpi_128": {
+      "pages": 6529,
+      "total_tokens": 11886047,
+      "tokens_per_page_p50": 1952,
+      "tokens_per_page_p90": 2016,
+      "tokens_per_page_max": 5250,
+      "tokens_per_document_p50": 54656,
+      "tokens_per_document_p90": 165920,
+      "tokens_per_document_max": 913536,
+      "documents_over_64k": 51,
+      "documents_over_128k": 21,
+      "pages_rescaled_by_pixels_cap": 0,
+      "documents_with_rescaled_pages": 0
+    },
+    "dpi_150": {
+      "pages": 6529,
+      "total_tokens": 16386472,
+      "tokens_per_page_p50": 2716,
+      "tokens_per_page_p90": 2774,
+      "tokens_per_page_max": 7106,
+      "tokens_per_document_p50": 76048,
+      "tokens_per_document_p90": 230860,
+      "tokens_per_document_max": 1271088,
+      "documents_over_64k": 79,
+      "documents_over_128k": 31,
+      "pages_rescaled_by_pixels_cap": 0,
+      "documents_with_rescaled_pages": 0
+    },
+    "dpi_200": {
+      "pages": 6529,
+      "total_tokens": 29120403,
+      "tokens_per_page_p50": 4821,
+      "tokens_per_page_p90": 4958,
+      "tokens_per_page_max": 12674,
+      "tokens_per_document_p50": 134988,
+      "tokens_per_document_p90": 409785,
+      "tokens_per_document_max": 2256228,
+      "documents_over_64k": 129,
+      "documents_over_128k": 70,
+      "pages_rescaled_by_pixels_cap": 0,
+      "documents_with_rescaled_pages": 0
+    },
+    "dpi_264": {
+      "pages": 6529,
+      "total_tokens": 50474763,
+      "tokens_per_page_p50": 8322,
+      "tokens_per_page_p90": 8582,
+      "tokens_per_page_max": 16266,
+      "tokens_per_document_p50": 233016,
+      "tokens_per_document_p90": 707370,
+      "tokens_per_document_max": 3894696,
+      "documents_over_64k": 135,
+      "documents_over_128k": 125,
+      "pages_rescaled_by_pixels_cap": 27,
+      "documents_with_rescaled_pages": 2
+    }
+  },
+  "budget_implications": {
+    "largest_evidence_union": {
+      "doc_id": "dr-vorapptchapter1emissionsources-121120210508-phpapp02_95.pdf",
+      "pages": 24,
+      "tokens": 58872,
+      "headroom_under_64k": 6664
+    },
+    "evidence_union_view": "按标注证据页并集：单题视觉 token 最大 58872，全部低于 64K；预算分配空间来自文本+生成与整文档全量的差额。",
+    "full_document_view": "按整文档全量：@150 dpi 有 79/135 份文档的视觉 token 已超 64K、31 份超 128K，故 64K 准入必须先定 dpi 与是否只送证据页。",
+    "sensitivity": "同一页几何下 dpi 从 64 到 264，单页中位 token 从 477 到 8322，超 64K 文档数从 8 到 135；dpi 未冻结前这些数只能当量纲用（D-040）。"
+  },
+  "cross_check_e0_4_render": {
+    "e0_4_render_dpi": 150,
+    "comparable_to_primary_dpi": true,
+    "e0_4_top_sizes_covered_pages": 5589,
+    "arithmetic_pages_matching_those_sizes": 5589,
+    "distinct_px_sizes_arithmetic": 88,
+    "arithmetic_px_histogram_top": [
+      [
+        "1275x1650",
+        3070
+      ],
+      [
+        "1600x1200",
+        1038
+      ],
+      [
+        "1241x1754",
+        482
+      ],
+      [
+        "1240x1754",
+        349
+      ],
+      [
+        "1600x900",
+        289
+      ],
+      [
+        "1500x1125",
+        132
+      ],
+      [
+        "1600x1238",
+        119
+      ],
+      [
+        "875x1241",
+        110
+      ]
+    ],
+    "per_size": [
+      {
+        "rendered_px_wxh": "1275x1650",
+        "e0_4_rendered_pages": 3070,
+        "arithmetic_pages_same_px": 3070,
+        "count_matches": true
+      },
+      {
+        "rendered_px_wxh": "1600x1200",
+        "e0_4_rendered_pages": 1038,
+        "arithmetic_pages_same_px": 1038,
+        "count_matches": true
+      },
+      {
+        "rendered_px_wxh": "1241x1754",
+        "e0_4_rendered_pages": 482,
+        "arithmetic_pages_same_px": 482,
+        "count_matches": true
+      },
+      {
+        "rendered_px_wxh": "1240x1754",
+        "e0_4_rendered_pages": 349,
+        "arithmetic_pages_same_px": 349,
+        "count_matches": true
+      },
+      {
+        "rendered_px_wxh": "1600x900",
+        "e0_4_rendered_pages": 289,
+        "arithmetic_pages_same_px": 289,
+        "count_matches": true
+      },
+      {
+        "rendered_px_wxh": "1500x1125",
+        "e0_4_rendered_pages": 132,
+        "arithmetic_pages_same_px": 132,
+        "count_matches": true
+      },
+      {
+        "rendered_px_wxh": "1600x1238",
+        "e0_4_rendered_pages": 119,
+        "arithmetic_pages_same_px": 119,
+        "count_matches": true
+      },
+      {
+        "rendered_px_wxh": "875x1241",
+        "e0_4_rendered_pages": 110,
+        "arithmetic_pages_same_px": 110,
+        "count_matches": true
+      }
+    ],
+    "note": "同名尺寸页数完全一致，说明 pt→px 换算与 MuPDF 150 dpi 栅格尺寸一致；processor 是否按同尺寸输出仍属 E0.5 第二步。"
+  },
+  "evidence_page_mapping": {
+    "questions_with_resolvable_pages": 850,
+    "questions_with_empty_page_annotation": 228,
+    "questions_resolved_partly_by_page_labels": 4,
+    "pages_resolved_by_page_labels": 6,
+    "questions_with_unusable_page_values": 5,
+    "unusable_page_values": [
+      0,
+      115,
+      116,
+      1418
+    ],
+    "questions_with_parse_failure": 0,
+    "docs_with_page_labels": 19,
+    "page_label_nondecimal_segments": 10
+  },
+  "budget_view": {
+    "documents_over_8k": 135,
+    "documents_over_32k": 131,
+    "documents_over_64k": 79,
+    "documents_over_128k": 31,
+    "questions_over_8k": 78,
+    "questions_over_32k": 4,
+    "questions_over_64k": 0,
+    "multi_page_questions_over_8k": 78,
+    "multi_page_questions_over_32k": 4
+  },
+  "budget_note": "只计视觉 token；问题文本、system 段、chat template 其余部分与生成长度均未计入。8K/32K/64K/128K 沿用报告 D-039 的核心上限与条件扩展口径；dpi 档位未冻结（D-040），本表为候选网格算术量。",
+  "clamp_note": "rescaled=经 smart_resize 后尺寸与直接取整到 28 倍数不一致的页面，即受 min_pixels/max_pixels 约束改写的页面。",
+  "top5_documents": [
+    {
+      "doc_id": "mmdetection-readthedocs-io-en-v2.18.0.pdf",
+      "pages": 468,
+      "tokens": 1271088
+    },
+    {
+      "doc_id": "ACTIVISIONBLIZZARD_2019_10K.pdf",
+      "pages": 198,
+      "tokens": 549252
+    },
+    {
+      "doc_id": "digitalmeasurementframework22feb2011v6novideo-110221233835-phpapp01_95.pdf",
+      "pages": 196,
+      "tokens": 480788
+    },
+    {
+      "doc_id": "dr-vorapptchapter1emissionsources-121120210508-phpapp02_95.pdf",
+      "pages": 196,
+      "tokens": 480788
+    },
+    {
+      "doc_id": "t480_ug_en.pdf",
+      "pages": 170,
+      "tokens": 461720
+    }
+  ],
+  "bottom5_documents": [
+    {
+      "doc_id": "DSA-278777.pdf",
+      "pages": 21,
+      "tokens": 34179
+    },
+    {
+      "doc_id": "fd76bbefe469561966e5387aa709c482.pdf",
+      "pages": 17,
+      "tokens": 29800
+    },
+    {
+      "doc_id": "2310.07609v1.pdf",
+      "pages": 10,
+      "tokens": 27740
+    },
+    {
+      "doc_id": "2303.05039v2.pdf",
+      "pages": 9,
+      "tokens": 24444
+    },
+    {
+      "doc_id": "0e94b4197b10096b1f4c699701570fbf.pdf",
+      "pages": 15,
+      "tokens": 24330
+    }
+  ],
+  "gaps": [
+    "未运行 image processor 的真实预处理，算术量与 processor 输出的一致性未验证（E0.5 第二步）",
+    "px 换算已对 E0.4 实测栅格尺寸交叉核对（见 cross_check_e0_4_render），但processor 内部 resize/归一化后送进视觉塔的实际张量尺寸仍未直接观测",
+    "未跑模型与 GPU：真实序列长度、峰值显存、时延、64K 准入均未实测（E0.16）",
+    "问题文本 / system / 生成保留 token 未计入，故本表是序列长度的下界分量",
+    "add_vision_id 若开启会额外加 'Picture N:'，本轮按默认关闭计（未验证）",
+    "PageLabels 换算规则尚未进入预注册口径，本轮只登记可换算量（D-045）",
+    "dpi 与预算档位未冻结（D-040）"
+  ],
+  "elapsed_seconds": 1.8
+}

@@ -335,3 +335,13 @@
 - **边界：** 这是数据口径与异常处置决定，不构成任何方法有效性、正确性或硬件可行性证据；异常处理规则的具体取值仍待 E1 冻结（D-040）。
 - **产物：** `实验数据/MMLongBench-Doc/e0_4_page_audit/`、`实验数据/MMLongBench-Doc/e0_4b_snapshot_diff/diff_summary.json`、[E0 执行清单 §6](开题准备/Proposal_跨页连接预算分配_2026-11/07_dissertation_E0/E0_正确性检查执行清单_2026-11-16.md)。
 - **来源：** 2026-11-16 至 2026-11-17 的 E0.4/E0.4b 离线实测；用户“先做后续的其他工作”的指示覆盖执行，但版本口径选择影响评估，故标为暂定。
+
+### D-046 — 视觉 token 以固定 revision 官方参数与渲染等价像素口径计算，E0.5 第一步只到算术量
+
+- **状态 / 日期：** 已确认（口径选择）/ 2026-11-17。
+- **决定：** 视觉 token 计量一律使用 Qwen2.5-VL-7B-Instruct 固定 revision `cc594898137f460bfe9f0759e9844b3ce807cfb5` 的 `preprocessor_config.json`（patch_size 14、merge_size 2 → 对齐因子 28；min_pixels 3,136；max_pixels 12,845,056，即单图 16,384 个合并 token 上限）与同 revision 的 `chat_template.json`/`tokenizer_config.json`（每页由一对视觉起止特殊记号包裹，故每页另占 2 个序列 token）。三份配置由 hf-mirror 取回后逐文件与 HF tree 登记的 git blob SHA-1 比对一致，登记在 `model_config/provenance.json`；未下载模型权重。pt→px 采用渲染管线等价口径 `(page.rect * Matrix(dpi/72)).irect`，不用 `round(pt*dpi/72)`。
+- **依据：** 该 irect 口径按尺寸完全复现 E0.4 对全部 6,529 页实测的 150 dpi `get_pixmap` 宽高（top-8 尺寸 5,589/5,589 页全等，算术侧 88 种尺寸）；旧的 round 写法只在 5 页改变 token 数、最大差 53。产出为 135/135 文档、6,529/6,529 页、1,082/1,082 题，0 几何错误、0 解析失败。三份配置在 `.gitattributes` 里设为 `-text`，因为仓库 `core.autocrlf=true` 会把 LF 改写成 CRLF 而破坏哈希可复核性；设规则后入库 blob 的 git blob SHA-1 仍分别等于 HF tree 登记值（`7f3b7468…`／`732bd68b…`／`91684ea3…`），克隆后可直接重验而不必重新联网取回。
+- **影响：** E0.5 第一步已完成并给出预算分母的两个口径——150 dpi 下每文档全量中位 76,048 token（79/135 超 64K）与每题证据页并集中位 2,774、最大 58,872 token（0 题超 64K）。二者相差约 27 倍，说明 $(m,\lambda,\delta)$ 与 dpi、送证页还是送全文必须一起在预分析协议里冻结（D-040），不能分开定。PageLabels 与 0 值页号的处置规则仍按 D-045 事先写死。
+- **边界：** 本条只固定"用什么参数、怎么换算"，不声明 processor 真实输出等于算术量：`Qwen2_5_VLProcessor` 实际 `image_grid_thw`/展开 input_ids 长度、28 份告警文档的像素与文本保真、`add_vision_id` 默认值、问题文本与生成保留 token、显存与时延与 64K 准入，全部未验证，分别属 E0.5 第二步与 E0.16（GPU，按 D-043 挂起）。因此不得把本表数字引用为"模型实际 token 数"或"实测显存需求"。
+- **产物：** `实验数据/MMLongBench-Doc/e0_5_visual_tokens_arithmetic.py` → `e0_5_visual_tokens/`（`per_document_tokens.csv`、`per_question_tokens.csv`、`page_token_histogram.csv`、`summary.json`、`provenance.json`、`errors.json`）、`实验数据/MMLongBench-Doc/model_config/`、[E0 执行清单 §7](开题准备/Proposal_跨页连接预算分配_2026-11/07_dissertation_E0/E0_正确性检查执行清单_2026-11-16.md)。
+- **来源：** 2026-11-17 E0.5 第一步实测与 E0.4 栅格尺寸交叉核对；用户"开工 E0.5 第一步纯算术"的指示。

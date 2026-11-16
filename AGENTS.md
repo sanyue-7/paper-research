@@ -12,7 +12,7 @@
 
 **PDF 范围：** `Paper/` 文献库的40篇 PDF（74.9 MB）仍只在本地并由 `.gitignore` 排除；不要据此假定云端任务可访问它们。例外：用户于 2026-11-02 明确要求把当前 Proposal 所涉及的18篇正文 PDF、4份课程证据 PDF、V2 与 V2.1 工作稿 PDF 推送到私有 GitHub；V2 与首批证据材料在 `sanyue-7/paper-research` 的 `main` commit `5078c4ca1524585701fb5c5e2953fb0b8a889958`，V2.1 与对应方法审计在 [`ed3bd1b`](https://github.com/sanyue-7/paper-research/commit/ed3bd1b89fb315fa8b7296631813b378673dabe3)。2026-11-16 用户授权把 V2.2–V2.4 全部本地成果（含各版本交付 PDF 与审计记录）归档推送，远端 `main` 至 `9f9f5e1`。此例外不代表将整个 `Paper/` PDF 库纳入版本库。正文笔记/来源登记为可追溯阅读入口；引文细节仍须回到对应 PDF 和权威索引核对。
 
-**实验数据：** MMLongBench-Doc 的 135 份 PDF（636 MB）位于 `实验数据/MMLongBench-Doc/pdfs/`，同样只在本地并被 `.gitignore` 排除；入库的是下载/审计脚本、逐文件 blob SHA-1 校验 manifest 与出处登记（D-044）。因此云端任务不假定能直接读到 PDF 字节，需要时按 `download_pdfs.py` 的校验流程重新取回。
+**实验数据：** MMLongBench-Doc 的 135 份 PDF（636 MB）位于 `实验数据/MMLongBench-Doc/pdfs/`，同样只在本地并被 `.gitignore` 排除；入库的是下载/审计/token 计量脚本、逐文件 blob SHA-1 校验 manifest、出处登记（D-044）、Qwen2.5-VL 固定 revision 的三份处理器配置快照（`model_config/`，按 blob SHA-1 核验，不含权重，见 D-046）与页面/token 审计产物。云端任务不假定能直接读到 PDF 字节，需要时按 `download_pdfs.py` 的校验流程重新取回。
 
 ---
 
@@ -22,7 +22,7 @@
 |:---|:---|
 | **开题方向** | 导师已确认“长上下文能力拓展”大方向；当前以长文本 selective / sparse attention 为技术主线 |
 | **报告截止** | 2026-11-06 23:59；V2.4 已按期提交（用户 2026-11-16 确认，正式成绩/反馈待收） |
-| **当前阶段** | Proposal 阶段收尾：V2.4 已提交并归档；按报告第5章进入 Dissertation 阶段，依赖链为选题批准 → E0 正确性 → E1 开发冻结 → E2 留出 → E3/E4。**E0 的数据/页面侧已完成**（135 份 PDF 按 blob SHA-1 校验取回、6,529 页渲染与页号口径实测，见 D-044/D-045 与 E0 清单 §6）；剩余 E0 项依赖 4090 入口或 processor 环境。算力确认与 GPU 项按 D-043 挂起，创新增量与 PDF adapter/硬件可行性仍未冻结或验证 |
+| **当前阶段** | Proposal 阶段收尾：V2.4 已提交并归档；按报告第5章进入 Dissertation 阶段，依赖链为选题批准 → E0 正确性 → E1 开发冻结 → E2 留出 → E3/E4。**E0 的数据/页面侧与视觉 token 算术侧已完成**（135 份 PDF 按 blob SHA-1 校验取回、6,529 页渲染与页号口径实测、每页/每文档/每题视觉 token 按官方参数算出并经实测栅格尺寸交叉核验，见 D-044/D-045/D-046 与 E0 清单 §6–§7）；剩余 E0 项依赖 4090 入口或 processor 环境。算力确认与 GPU 项按 D-043 挂起，创新增量与 PDF adapter/硬件可行性仍未冻结或验证 |
 | **算力** | 按 1×RTX 4090（24GB）作规划下限；用户当前明确没有可用于本轮核验的 4090，实际环境、峰值显存与运行结果均未验证 |
 
 ---

@@ -1,0 +1,54 @@
+{
+  "generated_utc": "2026-11-16T17:12:29Z",
+  "method": "页面几何(fitz page.rect) → 渲染等价像素 (rect*Matrix(dpi/72)).irect → 官方 smart_resize(factor=28, min/max_pixels) → (h/28)*(w/28) 个合并视觉 token + 每页 2 个 vision_start/vision_end",
+  "not_performed": [
+    "未栅格化像素",
+    "未运行 image processor",
+    "未加载模型权重",
+    "未使用 GPU"
+  ],
+  "inputs_verified": {
+    "preprocessor_config.json": {
+      "size": 350,
+      "sha256": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0"
+    },
+    "chat_template.json": {
+      "size": 1050,
+      "sha256": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96"
+    },
+    "tokenizer_config.json": {
+      "size": 5702,
+      "sha256": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56"
+    },
+    "data__samples.json": {
+      "size": 421060,
+      "sha256": "4ffadad60b18cd7ede864155f3e8a366fe4deec2189b3d0a25691b7df4b839e8"
+    },
+    "pdfs_manifest": {
+      "size": 57052,
+      "sha256": "5173b5c157eacfab7a383b519c3a67a91ed9e111746ff52fc6613efc2959b685"
+    },
+    "e0_4_per_document_pages.csv": {
+      "size": 26380,
+      "sha256": "294842e2a0fa9dc6572dfdc6769d2af0e632aff13c9134e3ead3fb0e79338298"
+    }
+  },
+  "config_channel": "hf-mirror 取回，按固定 revision 的 git blob SHA-1 校验；未下载模型权重",
+  "environment": {
+    "python": "3.9.13",
+    "pymupdf": "PyMuPDF 1.26.5: Python bindings for the MuPDF 1.26.10 library (rebased implementation).",
+    "transformers": "4.50.1",
+    "torch": "2.8.0+cpu",
+    "cuda_available": false
+  },
+  "outputs": [
+    "errors.json",
+    "page_token_histogram.csv",
+    "per_document_tokens.csv",
+    "per_question_tokens.csv",
+    "provenance.json",
+    "summary.json"
+  ],
+  "script": "e0_5_visual_tokens_arithmetic.py",
+  "rerun": "python 实验数据/MMLongBench-Doc/e0_5_visual_tokens_arithmetic.py"
+}
