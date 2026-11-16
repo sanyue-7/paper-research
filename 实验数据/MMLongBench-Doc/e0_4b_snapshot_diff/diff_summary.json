@@ -1,0 +1,322 @@
+{
+  "generated_utc": "2026-11-16T16:03:42Z",
+  "pinned_commit": "d73f0dc0be7e0a2ff6a403d5fe65fcd96461f384",
+  "current_source": "hf-mirror datasets/yubo2333/MMLongBench-Doc train 分片（本地留档，不入库）",
+  "upstream_note": "HF 提交历史含 'refine page index (#5)'（2025-11-06），message 记录修正 Limes 的 evidence_pages 与一道 STEM 题",
+  "rows_pinned": 1082,
+  "rows_current": 1091,
+  "only_in_current": [
+    [
+      "12-15-15-ISIS-and-terrorism-release-final.pdf",
+      "How many bar charts are in the report?Please write the answer in float format."
+    ],
+    [
+      "2021-Apple-Catalog.pdf",
+      "Are there 11 different iPad solutions shown in the document?"
+    ],
+    [
+      "2023.acl-long.386.pdf",
+      "How many complete in-context examples are shown in the figure at the bottom of page 6985? Please write down the answer with float format."
+    ],
+    [
+      "2306.05425v1.pdf",
+      "How many line plots are shown in the slides?"
+    ],
+    [
+      "2310.07609v1.pdf",
+      "How many prompts instruction examples are listed in the main body of the paper? Please writhe down the answer in float format."
+    ],
+    [
+      "2310.09158v1.pdf",
+      "According to the paper, there are five different relation types between two events."
+    ],
+    [
+      "2310.09158v1.pdf",
+      "The authors propose four different solutions for logical reasoning of LLMs."
+    ],
+    [
+      "2312.04350v3.pdf",
+      "There are four different rungs for the ladder of causation"
+    ],
+    [
+      "2312.04350v3.pdf",
+      "the author divide causal inference into 5 key steps."
+    ],
+    [
+      "2401.18059v1.pdf",
+      "In Figure 1's demonstration, what are the color of the nodes that appear in all three clusters?"
+    ],
+    [
+      "3276a5b991c49cf5f9a4af0f7d6fce67.pdf",
+      "How many signatures are appeared on the page 15 and page 16? Write the answer in the float format."
+    ],
+    [
+      "3276a5b991c49cf5f9a4af0f7d6fce67.pdf",
+      "What is the sum of numbers that are written manually on the page 15 and page 16? Write the answer in the float format."
+    ],
+    [
+      "ACTIVISIONBLIZZARD_2019_10K.pdf",
+      "what value stock does Activsion Blizzard repurchase in FY2019?Answer in USD billion"
+    ],
+    [
+      "Campaign_038_Introducing_AC_Whitepaper_v5e.pdf",
+      "How many cameras outside the China area does the figure at Page 19 has? Write the answer in float format."
+    ],
+    [
+      "PS_2018.01.09_STEM_FINAL.pdf",
+      "What is the percentage of workers employed in private, for-profit sectors in the field where the oldest woman advising on increasing diversity in STEM is employed? Please write the answer into float format."
+    ],
+    [
+      "PWC_opportunity_of_lifetime.pdf",
+      "Who is Amy?"
+    ],
+    [
+      "PWC_opportunity_of_lifetime.pdf",
+      "Who is Ibrahim?"
+    ],
+    [
+      "Sinopolis-Chengdu.pdf",
+      "What is the coldest month in Sichuan?"
+    ],
+    [
+      "bdf54dxa.pdf",
+      "How many figures in page 13 contains the left arrows? Write down the number in float format with 2 decimals."
+    ],
+    [
+      "bdf54dxa.pdf",
+      "How many figures in page 13 contains the up arrows? Write down the number in float format with 2 decimals."
+    ],
+    [
+      "bdf54dxa.pdf",
+      "In the adjusting the upper basket step, how many up arrows are contained in the figures? Write down the answers in float format with 1 decimal."
+    ],
+    [
+      "disciplined-agile-business-analysis-160218012713_95.pdf",
+      "How many different Japanese characters are shown in slide?"
+    ],
+    [
+      "earthlinkweb-150213112111-conversion-gate02_95.pdf",
+      "How many girls in total are there in the slides? Please list the page number in the list format, e.g., [\"1\",\"2\"]"
+    ],
+    [
+      "owners-manual-2170416.pdf",
+      "How many steps are required to replace the grille? Write the answer in float format."
+    ],
+    [
+      "tacl_a_00660.pdf",
+      "For the papers that adopted the Model Debate strategy in Table 2, how many of them are not mentioned in Section 3.4? Write the answer in float format."
+    ],
+    [
+      "welcome-to-nus.pdf",
+      "How many people are there in the Figure from page 19 to page 21? Please write the answer in float format."
+    ]
+  ],
+  "only_in_pinned": [
+    [
+      "12-15-15-ISIS-and-terrorism-release-final.pdf",
+      "How many bar charts are in the report?Please write the answer in integer format."
+    ],
+    [
+      "2023.acl-long.386.pdf",
+      "How many complete in-context examples are shown in the figure at the bottom of page 6985? Please write down the answer with integer format."
+    ],
+    [
+      "2310.07609v1.pdf",
+      "How many prompts instruction examples are listed in the main body of the paper? Please writhe down the answer in integer format."
+    ],
+    [
+      "2401.18059v1.pdf",
+      "In Figure 1's demonstration, what are the color of the nodes that appear in all three clusters? Enumerate all of them them in a list (return an empty list if no such colors)."
+    ],
+    [
+      "3276a5b991c49cf5f9a4af0f7d6fce67.pdf",
+      "How many signatures are appeared on the page 15 and page 16? Write the answer in the integer format."
+    ],
+    [
+      "3276a5b991c49cf5f9a4af0f7d6fce67.pdf",
+      "What is the sum of numbers that are written manually on the page 15 and page 16? Write the answer in the integer format."
+    ],
+    [
+      "ACTIVISIONBLIZZARD_2019_10K.pdf",
+      "what value stock does Activsion Blizzard repurchase in FY2019? Answer in USD billion"
+    ],
+    [
+      "Campaign_038_Introducing_AC_Whitepaper_v5e.pdf",
+      "How many cameras outside the China area does the figure at Page 19 has? Write the answer in integer format."
+    ],
+    [
+      "PS_2018.01.09_STEM_FINAL.pdf",
+      "What is the percentage of workers employed in private, for-profit sectors in the field where the oldest woman advising on increasing diversity in STEM is employed? Please write the answer into integer format."
+    ],
+    [
+      "PWC_opportunity_of_lifetime.pdf",
+      "What is the position of Amy?"
+    ],
+    [
+      "PWC_opportunity_of_lifetime.pdf",
+      "What is the position of Ibrahim?"
+    ],
+    [
+      "bdf54dxa.pdf",
+      "How many figures in page 13 contains the left arrows? Write down the number in integer format."
+    ],
+    [
+      "bdf54dxa.pdf",
+      "How many figures in page 13 contains the up arrows? Write down the number in integer format."
+    ],
+    [
+      "bdf54dxa.pdf",
+      "In the adjusting the upper basket step, how many up arrows are contained in the figures? Write down the answers in integer format."
+    ],
+    [
+      "owners-manual-2170416.pdf",
+      "How many steps are required to replace the grille? Write the answer in integer format."
+    ],
+    [
+      "tacl_a_00660.pdf",
+      "For the papers that adopted the Model Debate strategy in Table 2, how many of them are not mentioned in Section 3.4? Write the answer in integer format."
+    ],
+    [
+      "welcome-to-nus.pdf",
+      "How many people are there in the Figure from page 19 to page 21? Please write the answer in integer format."
+    ]
+  ],
+  "matched_questions": 1064,
+  "evidence_pages_changed": [
+    {
+      "doc_id": "2310.07609v1.pdf",
+      "question": "How many numbers with purple color are mentioned in the example figure",
+      "pinned_pages": "[1]",
+      "current_pages": "[]"
+    },
+    {
+      "doc_id": "digitalmeasurementframework22feb2011v6novideo-110221233835-phpapp01_95.pdf",
+      "question": "How many shapes and colors of the shapes in the Slide 5? Please write ",
+      "pinned_pages": "[5]",
+      "current_pages": "[]"
+    },
+    {
+      "doc_id": "2305.13186v3.pdf",
+      "question": "How many green and grey triangles in the first figure of the paper? Pl",
+      "pinned_pages": "[2]",
+      "current_pages": "[]"
+    },
+    {
+      "doc_id": "disciplined-agile-business-analysis-160218012713_95.pdf",
+      "question": "How many blue arrows are part of the DISCIPLINED AGILE logo?",
+      "pinned_pages": "[1]",
+      "current_pages": "[]"
+    },
+    {
+      "doc_id": "e79deb02a0c0e87511080836c5d4347b.pdf",
+      "question": "How many strengths and weaknesses are metioned in Appendix E?",
+      "pinned_pages": "[17]",
+      "current_pages": "[]"
+    },
+    {
+      "doc_id": "bariumswallowpresentation-090810084400-phpapp01_95.pdf",
+      "question": "How many words for parts that start with 'X' are in the figure on slid",
+      "pinned_pages": "[11]",
+      "current_pages": "[]"
+    },
+    {
+      "doc_id": "digitalmeasurementframework22feb2011v6novideo-110221233835-phpapp01_95.pdf",
+      "question": "How many shapes and colors of the shapes in the Slide 9? Please write ",
+      "pinned_pages": "[9]",
+      "current_pages": "[5]"
+    },
+    {
+      "doc_id": "obs-productdesc-en.pdf",
+      "question": "How many \"subjects\" with black color does the figure in Page 2 contain",
+      "pinned_pages": "[6]",
+      "current_pages": "[]"
+    }
+  ],
+  "answer_changed": [
+    {
+      "doc_id": "2310.07609v1.pdf",
+      "question": "How many numbers with purple color are mentioned in the example figure",
+      "pinned_answer": "0",
+      "current_answer": "Not answerable",
+      "pinned_format": "Int",
+      "current_format": "None"
+    },
+    {
+      "doc_id": "digitalmeasurementframework22feb2011v6novideo-110221233835-phpapp01_95.pdf",
+      "question": "How many shapes and colors of the shapes in the Slide 5? Please write ",
+      "pinned_answer": "[0, 0]",
+      "current_answer": "Not answerable",
+      "pinned_format": "List",
+      "current_format": "None"
+    },
+    {
+      "doc_id": "2305.13186v3.pdf",
+      "question": "How many green and grey triangles in the first figure of the paper? Pl",
+      "pinned_answer": "['0', '0']",
+      "current_answer": "Not answerable",
+      "pinned_format": "List",
+      "current_format": "None"
+    },
+    {
+      "doc_id": "disciplined-agile-business-analysis-160218012713_95.pdf",
+      "question": "How many blue arrows are part of the DISCIPLINED AGILE logo?",
+      "pinned_answer": "0",
+      "current_answer": "Not answerable",
+      "pinned_format": "Int",
+      "current_format": "None"
+    },
+    {
+      "doc_id": "e79deb02a0c0e87511080836c5d4347b.pdf",
+      "question": "How many strengths and weaknesses are metioned in Appendix E?",
+      "pinned_answer": "['0', '0']",
+      "current_answer": "Not answerable",
+      "pinned_format": "List",
+      "current_format": "None"
+    },
+    {
+      "doc_id": "bariumswallowpresentation-090810084400-phpapp01_95.pdf",
+      "question": "How many words for parts that start with 'X' are in the figure on slid",
+      "pinned_answer": "0",
+      "current_answer": "Not answerable",
+      "pinned_format": "Int",
+      "current_format": "None"
+    },
+    {
+      "doc_id": "chapter8-geneticscompatibilitymode-141214140247-conversion-gate02_95.pdf",
+      "question": "How many cats appear in the slide?",
+      "pinned_answer": "0",
+      "current_answer": "Not answerable",
+      "pinned_format": "Int",
+      "current_format": "None"
+    },
+    {
+      "doc_id": "RAR.pdf",
+      "question": "How many GPT-4o examples are listed in the paper?",
+      "pinned_answer": "0",
+      "current_answer": "Not answerable",
+      "pinned_format": "Int",
+      "current_format": "None"
+    },
+    {
+      "doc_id": "caltraincapacitymountainview1-150701205750-lva1-app6891_95.pdf",
+      "question": "How many figures of airplanes are appeared in the documents?",
+      "pinned_answer": "0",
+      "current_answer": "Not answerable",
+      "pinned_format": "Int",
+      "current_format": "None"
+    },
+    {
+      "doc_id": "obs-productdesc-en.pdf",
+      "question": "How many \"subjects\" with black color does the figure in Page 2 contain",
+      "pinned_answer": "0",
+      "current_answer": "Not answerable",
+      "pinned_format": "Int",
+      "current_format": "None"
+    }
+  ],
+  "multi_page_question_count": {
+    "pinned_dedup": 358,
+    "current_dedup": 358
+  },
+  "pinned_questions_with_page_zero": 3
+}

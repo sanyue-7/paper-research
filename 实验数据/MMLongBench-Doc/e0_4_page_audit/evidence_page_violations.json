@@ -1,0 +1,86 @@
+[
+  {
+    "doc_id": "2303.08559v2.pdf",
+    "page": 0,
+    "page_count": 30,
+    "physical_page_by_label": null,
+    "resolvable_by_page_label": false
+  },
+  {
+    "doc_id": "PS_2018.01.09_STEM_FINAL.pdf",
+    "page": 115,
+    "page_count": 105,
+    "physical_page_by_label": null,
+    "resolvable_by_page_label": false
+  },
+  {
+    "doc_id": "PS_2018.01.09_STEM_FINAL.pdf",
+    "page": 116,
+    "page_count": 105,
+    "physical_page_by_label": null,
+    "resolvable_by_page_label": false
+  },
+  {
+    "doc_id": "edb88a99670417f64a6b719646aed326.pdf",
+    "page": 0,
+    "page_count": 20,
+    "physical_page_by_label": null,
+    "resolvable_by_page_label": false
+  },
+  {
+    "doc_id": "f1f5242528411b262be447e61e2eb10f.pdf",
+    "page": 1418,
+    "page_count": 20,
+    "physical_page_by_label": null,
+    "resolvable_by_page_label": false
+  },
+  {
+    "doc_id": "f86d073b0d735ac873a65d906ba82758.pdf",
+    "page": 0,
+    "page_count": 20,
+    "physical_page_by_label": null,
+    "resolvable_by_page_label": false
+  },
+  {
+    "doc_id": "san-francisco-11-contents.pdf",
+    "page": 288,
+    "page_count": 40,
+    "physical_page_by_label": 7,
+    "resolvable_by_page_label": true
+  },
+  {
+    "doc_id": "san-francisco-11-contents.pdf",
+    "page": 289,
+    "page_count": 40,
+    "physical_page_by_label": 8,
+    "resolvable_by_page_label": true
+  },
+  {
+    "doc_id": "san-francisco-11-contents.pdf",
+    "page": 290,
+    "page_count": 40,
+    "physical_page_by_label": 9,
+    "resolvable_by_page_label": true
+  },
+  {
+    "doc_id": "san-francisco-11-contents.pdf",
+    "page": 310,
+    "page_count": 40,
+    "physical_page_by_label": 29,
+    "resolvable_by_page_label": true
+  },
+  {
+    "doc_id": "san-francisco-11-contents.pdf",
+    "page": 317,
+    "page_count": 40,
+    "physical_page_by_label": 36,
+    "resolvable_by_page_label": true
+  },
+  {
+    "doc_id": "san-francisco-11-contents.pdf",
+    "page": 318,
+    "page_count": 40,
+    "physical_page_by_label": 37,
+    "resolvable_by_page_label": true
+  }
+]

@@ -4,6 +4,13 @@
 !开题准备/Proposal_跨页连接预算分配_2026-11/03_course_evidence/course_materials/*.pdf
 !开题准备/Proposal_跨页连接预算分配_2026-11/05_delivery/*.pdf
 
+# ---- 实验数据（MMLongBench-Doc PDF 与渲染缓存）：只入库 manifest、脚本与校验记录 ----
+/实验数据/MMLongBench-Doc/pdfs/
+/实验数据/MMLongBench-Doc/render_cache/
+/实验数据/MMLongBench-Doc/_fetch_part/
+# 上游当前版本分片：仅本地留档，可由 hf-mirror 重新下载
+/实验数据/MMLongBench-Doc/hf_current_train.parquet
+
 # ---- PDF 提取的原文中间产物：可随时重新生成 ----
 **/_raw/
 *_full.txt

@@ -1,0 +1,249 @@
+{
+  "generated_utc": "2026-11-16T16:06:22Z",
+  "mode": "render",
+  "dpi": 150,
+  "commit": "d73f0dc0be7e0a2ff6a403d5fe65fcd96461f384",
+  "pdfs_expected": 135,
+  "pdfs_opened": 135,
+  "pdfs_failed_or_missing": [],
+  "total_pages": 6529,
+  "pages_min": 9,
+  "pages_p50": 28,
+  "pages_p90": 105,
+  "pages_max": 468,
+  "doc_id_gap": {
+    "samples_docs": 135,
+    "pdf_docs": 135,
+    "in_samples_without_pdf": [],
+    "pdf_without_samples": []
+  },
+  "docs_gt_64k_heuristic_note": "页数不等于 token；64K 准入须由 E0.5/E0.16 实测",
+  "questions_total": 1082,
+  "evidence_page_range": [
+    0,
+    1418
+  ],
+  "evidence_page_nonpositive": 1,
+  "docs_max_evidence_equals_pagecount": 25,
+  "docs_max_evidence_exceeds_pagecount": 3,
+  "evidence_page_out_of_range_entries": 12,
+  "docs_with_out_of_range_evidence": 6,
+  "evidence_page_violations_sample": [
+    {
+      "doc_id": "2303.08559v2.pdf",
+      "page": 0,
+      "page_count": 30,
+      "physical_page_by_label": null,
+      "resolvable_by_page_label": false
+    },
+    {
+      "doc_id": "PS_2018.01.09_STEM_FINAL.pdf",
+      "page": 115,
+      "page_count": 105,
+      "physical_page_by_label": null,
+      "resolvable_by_page_label": false
+    },
+    {
+      "doc_id": "PS_2018.01.09_STEM_FINAL.pdf",
+      "page": 116,
+      "page_count": 105,
+      "physical_page_by_label": null,
+      "resolvable_by_page_label": false
+    },
+    {
+      "doc_id": "edb88a99670417f64a6b719646aed326.pdf",
+      "page": 0,
+      "page_count": 20,
+      "physical_page_by_label": null,
+      "resolvable_by_page_label": false
+    },
+    {
+      "doc_id": "f1f5242528411b262be447e61e2eb10f.pdf",
+      "page": 1418,
+      "page_count": 20,
+      "physical_page_by_label": null,
+      "resolvable_by_page_label": false
+    },
+    {
+      "doc_id": "f86d073b0d735ac873a65d906ba82758.pdf",
+      "page": 0,
+      "page_count": 20,
+      "physical_page_by_label": null,
+      "resolvable_by_page_label": false
+    },
+    {
+      "doc_id": "san-francisco-11-contents.pdf",
+      "page": 288,
+      "page_count": 40,
+      "physical_page_by_label": 7,
+      "resolvable_by_page_label": true
+    },
+    {
+      "doc_id": "san-francisco-11-contents.pdf",
+      "page": 289,
+      "page_count": 40,
+      "physical_page_by_label": 8,
+      "resolvable_by_page_label": true
+    },
+    {
+      "doc_id": "san-francisco-11-contents.pdf",
+      "page": 290,
+      "page_count": 40,
+      "physical_page_by_label": 9,
+      "resolvable_by_page_label": true
+    },
+    {
+      "doc_id": "san-francisco-11-contents.pdf",
+      "page": 310,
+      "page_count": 40,
+      "physical_page_by_label": 29,
+      "resolvable_by_page_label": true
+    },
+    {
+      "doc_id": "san-francisco-11-contents.pdf",
+      "page": 317,
+      "page_count": 40,
+      "physical_page_by_label": 36,
+      "resolvable_by_page_label": true
+    },
+    {
+      "doc_id": "san-francisco-11-contents.pdf",
+      "page": 318,
+      "page_count": 40,
+      "physical_page_by_label": 37,
+      "resolvable_by_page_label": true
+    }
+  ],
+  "docs_with_text_layer": 107,
+  "docs_with_page_labels": 19,
+  "question_page_addressability": {
+    "checked": 854,
+    "ok_under_identity_mapping": 845,
+    "needs_page_label_mapping": 4,
+    "unresolvable": 5,
+    "evidence_pages_equal_zero_only": 3,
+    "unresolvable_list": [
+      {
+        "doc_id": "edb88a99670417f64a6b719646aed326.pdf",
+        "question": "Where is the complainant from? Your answer should be formatted as \"[Ci",
+        "evidence_pages": "[0]",
+        "page_count": 20,
+        "out_of_range": [
+          0
+        ]
+      },
+      {
+        "doc_id": "2303.08559v2.pdf",
+        "question": "How many datasets are used for experiments of this paper in all? Give ",
+        "evidence_pages": "[0]",
+        "page_count": 30,
+        "out_of_range": [
+          0
+        ]
+      },
+      {
+        "doc_id": "PS_2018.01.09_STEM_FINAL.pdf",
+        "question": "Among people in STEM jobs,  what is the type of STEP major with the la",
+        "evidence_pages": "[115, 116]",
+        "page_count": 105,
+        "out_of_range": [
+          115,
+          116
+        ]
+      },
+      {
+        "doc_id": "f1f5242528411b262be447e61e2eb10f.pdf",
+        "question": "How many figures are available in the entire document?",
+        "evidence_pages": "[3, 4, 6, 7, 8, 9, 11, 12, 1418, 20]",
+        "page_count": 20,
+        "out_of_range": [
+          1418
+        ]
+      },
+      {
+        "doc_id": "f86d073b0d735ac873a65d906ba82758.pdf",
+        "question": "WHAT IS ITC LIMITED LOGO COLOR?",
+        "evidence_pages": "[0]",
+        "page_count": 20,
+        "out_of_range": [
+          0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "pages_rendered_ok": 6529,
+    "pages_render_failed": 0,
+    "render_failures_sample": [],
+    "docs_with_mupdf_warnings": 28,
+    "mupdf_warning_scope": "get_text + get_pixmap 全过程，非致命；逐文档首条见 render_warnings.json",
+    "pixel_size_histogram_top": [
+      [
+        [
+          1275,
+          1650
+        ],
+        3070
+      ],
+      [
+        [
+          1600,
+          1200
+        ],
+        1038
+      ],
+      [
+        [
+          1241,
+          1754
+        ],
+        482
+      ],
+      [
+        [
+          1240,
+          1754
+        ],
+        349
+      ],
+      [
+        [
+          1600,
+          900
+        ],
+        289
+      ],
+      [
+        [
+          1500,
+          1125
+        ],
+        132
+      ],
+      [
+        [
+          1600,
+          1238
+        ],
+        119
+      ],
+      [
+        [
+          875,
+          1241
+        ],
+        110
+      ]
+    ],
+    "page_render_seconds": {
+      "p50": 0.013,
+      "p90": 0.039,
+      "max": 2.371,
+      "total": 148.3
+    },
+    "candidate_dpi_recorded": [
+      128,
+      150
+    ]
+  }
+}

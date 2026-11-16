@@ -15,6 +15,7 @@ The project operationalizes “long-context alignment” through sparse-prefill 
 5. `03_course_evidence/` — four course source PDFs and the requirement/hash register.
 6. `05_delivery/` — V2–V2.4 report PDFs and version-specific status notes. V2.4 was submitted by the 2026-11-06 deadline; formal grade and written supervisor feedback are still pending.
 7. `07_dissertation_E0/` — post-proposal E0 correctness-check execution list and offline analysis scripts/outputs (page-support statistics). GPU-dependent items are pending 4090 login access per D-043.
+8. `实验数据/MMLongBench-Doc/` (repo root) — E0.4 data workspace: the 135 pinned-commit PDFs (local only, gitignored), the hash-verifying downloader, `manifest.json`, the page/render audit (`e0_4_page_audit.py` → `e0_4_page_audit/`) and the pinned-versus-current dataset version diff (`e0_4b_snapshot_version_diff.py`). Findings and re-run commands are recorded in `07_dissertation_E0/E0_正确性检查执行清单_2026-11-16.md` §6; provenance rules are in D-044 and the provisional anomaly-handling rule in D-045.
 
 ## Current state
 
