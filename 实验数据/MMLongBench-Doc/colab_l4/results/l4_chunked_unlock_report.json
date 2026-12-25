@@ -1,0 +1,88 @@
+{
+  "equivalence_check_9965tok": {
+    "max_abs_logit_diff": 0.21875,
+    "top1_token_match": true
+  },
+  "chunked_scaling": [
+    {
+      "doc_id": "2303.05039v2.pdf",
+      "n_pages": 9,
+      "dpi": 96,
+      "vit_batch": 4,
+      "llm_chunk": 4096,
+      "status": "ok",
+      "seq_len": 9965,
+      "prefill_sec": 6.99,
+      "tok_per_sec": 1426.5,
+      "peak_vram_gib": 16.51,
+      "post_prefill_vram_gib": 16.08,
+      "decode_16tok_sec": 0.96,
+      "preview": "The main topic of the paper is the exploration of how incorporating inferred use"
+    },
+    {
+      "doc_id": "2303.05039v2.pdf",
+      "n_pages": 9,
+      "dpi": 150,
+      "vit_batch": 4,
+      "llm_chunk": 4096,
+      "status": "ok",
+      "seq_len": 24473,
+      "prefill_sec": 21.57,
+      "tok_per_sec": 1134.7,
+      "peak_vram_gib": 18.35,
+      "post_prefill_vram_gib": 17.51,
+      "decode_16tok_sec": 1.12,
+      "preview": "The main topic of the document is the exploration of how incorporating inferred "
+    },
+    {
+      "doc_id": "reportq32015-151009093138-lva1-app6891_95.pdf",
+      "n_pages": 34,
+      "dpi": 96,
+      "vit_batch": 4,
+      "llm_chunk": 4096,
+      "status": "ok",
+      "seq_len": 26515,
+      "prefill_sec": 23.24,
+      "tok_per_sec": 1140.8,
+      "peak_vram_gib": 19.0,
+      "post_prefill_vram_gib": 18.38,
+      "decode_16tok_sec": 1.14,
+      "preview": "The report discusses the state of mobile apps in Vietnam, including the market s"
+    },
+    {
+      "doc_id": "12-15-15-ISIS-and-terrorism-release-final.pdf",
+      "n_pages": 28,
+      "dpi": 96,
+      "vit_batch": 4,
+      "llm_chunk": 4096,
+      "status": "ok",
+      "seq_len": 30941,
+      "prefill_sec": 28.22,
+      "tok_per_sec": 1096.4,
+      "peak_vram_gib": 19.55,
+      "post_prefill_vram_gib": 18.78,
+      "decode_16tok_sec": 1.19,
+      "preview": "The Pew Research Center report discusses the public's views on government handli"
+    },
+    {
+      "doc_id": "san-francisco-11-contents.pdf",
+      "n_pages": 40,
+      "dpi": 150,
+      "vit_batch": 4,
+      "llm_chunk": 4096,
+      "status": "oom_or_err",
+      "error": "OutOfMemoryError: CUDA out of memory. Tried to allocate 320.00 MiB. GPU 0 has a total capacity of 22.03 GiB of which 23.12 MiB is free. Including non-PyTorch ",
+      "peak_vram_gib": 20.62
+    },
+    {
+      "doc_id": "reportq32015-151009093138-lva1-app6891_95.pdf",
+      "n_pages": 34,
+      "dpi": 150,
+      "vit_batch": 2,
+      "llm_chunk": 4096,
+      "status": "oom_or_err",
+      "error": "OutOfMemoryError: CUDA out of memory. Tried to allocate 320.00 MiB. GPU 0 has a total capacity of 22.03 GiB of which 227.12 MiB is free. Including non-PyTorch",
+      "peak_vram_gib": 20.71
+    }
+  ]
+}

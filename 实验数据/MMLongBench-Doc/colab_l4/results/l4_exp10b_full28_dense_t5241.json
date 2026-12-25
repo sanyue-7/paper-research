@@ -1,0 +1,929 @@
+{
+  "meta": {
+    "gpu": "NVIDIA L4",
+    "gpu_gib": 22.03,
+    "keep_ratio": 1.0,
+    "arms": {
+      "dense": {
+        "mode": "dense",
+        "cfg": null
+      }
+    },
+    "n_records_done": 28,
+    "elapsed_sec": 577.3
+  },
+  "records": [
+    {
+      "record_idx": 730,
+      "doc_id": "germanwingsdigitalcrisisanalysis-150403064828-conversion-gate01_95.pdf",
+      "doc_type": "Research report / Introduction",
+      "n_pages": 23,
+      "dpi": 120,
+      "seq_len": 27645,
+      "kind": "multi",
+      "evidence_pages": [
+        7,
+        8
+      ],
+      "answer_format": "List",
+      "question": "What colors are the Lufthansa logo within the first 90 minutes and afterward until 120 minutes?",
+      "gold": "['yellow', 'black and white']",
+      "arms": {
+        "dense": {
+          "pred": "The Lufthansa logo within the first 90 minutes is not specified, but afterward until 120 minutes, it is black and white.",
+          "seq_len": 27645,
+          "keep_ratio": 1.0,
+          "prefill_sec": 14.91,
+          "decode_sec": 5.07,
+          "peak_gib": 17.56,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 0.0
+        }
+      }
+    },
+    {
+      "record_idx": 731,
+      "doc_id": "germanwingsdigitalcrisisanalysis-150403064828-conversion-gate01_95.pdf",
+      "doc_type": "Research report / Introduction",
+      "n_pages": 23,
+      "dpi": 120,
+      "seq_len": 27628,
+      "kind": "multi",
+      "evidence_pages": [
+        7,
+        11,
+        14
+      ],
+      "answer_format": "Int",
+      "question": "How many figures are related to Airbus?",
+      "gold": "5",
+      "arms": {
+        "dense": {
+          "pred": "2",
+          "seq_len": 27628,
+          "keep_ratio": 1.0,
+          "prefill_sec": 14.89,
+          "decode_sec": 0.16,
+          "peak_gib": 17.56,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 0.0
+        }
+      }
+    },
+    {
+      "record_idx": 726,
+      "doc_id": "germanwingsdigitalcrisisanalysis-150403064828-conversion-gate01_95.pdf",
+      "doc_type": "Research report / Introduction",
+      "n_pages": 23,
+      "dpi": 120,
+      "seq_len": 27636,
+      "kind": "single",
+      "evidence_pages": [
+        16
+      ],
+      "answer_format": "Int",
+      "question": "How many more Tweets are attributed to Germanwings than Lufthansa?",
+      "gold": "12",
+      "arms": {
+        "dense": {
+          "pred": "12",
+          "seq_len": 27636,
+          "keep_ratio": 1.0,
+          "prefill_sec": 14.74,
+          "decode_sec": 0.32,
+          "peak_gib": 17.56,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 1.0
+        }
+      }
+    },
+    {
+      "record_idx": 728,
+      "doc_id": "germanwingsdigitalcrisisanalysis-150403064828-conversion-gate01_95.pdf",
+      "doc_type": "Research report / Introduction",
+      "n_pages": 23,
+      "dpi": 120,
+      "seq_len": 27640,
+      "kind": "single",
+      "evidence_pages": [
+        16
+      ],
+      "answer_format": "Int",
+      "question": "How many Tweets are attributed to Germanwings, Lufthansa, and Airbus in total?",
+      "gold": "41",
+      "arms": {
+        "dense": {
+          "pred": "41",
+          "seq_len": 27640,
+          "keep_ratio": 1.0,
+          "prefill_sec": 14.62,
+          "decode_sec": 0.32,
+          "peak_gib": 17.56,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 1.0
+        }
+      }
+    },
+    {
+      "record_idx": 494,
+      "doc_id": "q1-2023-bilibili-inc-investor-presentation.pdf",
+      "doc_type": "Financial report",
+      "n_pages": 27,
+      "dpi": 96,
+      "seq_len": 32448,
+      "kind": "multi",
+      "evidence_pages": [
+        10,
+        11
+      ],
+      "answer_format": "Float",
+      "question": "Compared with 22Q1, in 23Q1, how much higher is the increase rate of number of daily average active content creators than average daily video views?",
+      "gold": "5%",
+      "arms": {
+        "dense": {
+          "pred": "1%",
+          "seq_len": 32448,
+          "keep_ratio": 1.0,
+          "prefill_sec": 18.77,
+          "decode_sec": 0.35,
+          "peak_gib": 17.89,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 0.0
+        }
+      }
+    },
+    {
+      "record_idx": 495,
+      "doc_id": "q1-2023-bilibili-inc-investor-presentation.pdf",
+      "doc_type": "Financial report",
+      "n_pages": 27,
+      "dpi": 96,
+      "seq_len": 32429,
+      "kind": "multi",
+      "evidence_pages": [
+        16,
+        18
+      ],
+      "answer_format": "Int",
+      "question": "How many times does mobile phone appear on pages 16 and 18?",
+      "gold": "6",
+      "arms": {
+        "dense": {
+          "pred": "2",
+          "seq_len": 32429,
+          "keep_ratio": 1.0,
+          "prefill_sec": 18.96,
+          "decode_sec": 0.18,
+          "peak_gib": 17.97,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 0.0
+        }
+      }
+    },
+    {
+      "record_idx": 488,
+      "doc_id": "q1-2023-bilibili-inc-investor-presentation.pdf",
+      "doc_type": "Financial report",
+      "n_pages": 27,
+      "dpi": 96,
+      "seq_len": 32439,
+      "kind": "single",
+      "evidence_pages": [
+        5
+      ],
+      "answer_format": "Float",
+      "question": "By what percentage has gross profit increased in Q1 of 2023 compared to Q1 of 2022?",
+      "gold": "37%",
+      "arms": {
+        "dense": {
+          "pred": "37%",
+          "seq_len": 32439,
+          "keep_ratio": 1.0,
+          "prefill_sec": 18.77,
+          "decode_sec": 0.53,
+          "peak_gib": 17.97,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 1.0
+        }
+      }
+    },
+    {
+      "record_idx": 490,
+      "doc_id": "q1-2023-bilibili-inc-investor-presentation.pdf",
+      "doc_type": "Financial report",
+      "n_pages": 27,
+      "dpi": 96,
+      "seq_len": 32422,
+      "kind": "single",
+      "evidence_pages": [
+        7
+      ],
+      "answer_format": "Float",
+      "question": "What percentage of users are under 35?",
+      "gold": "86%",
+      "arms": {
+        "dense": {
+          "pred": "86%",
+          "seq_len": 32422,
+          "keep_ratio": 1.0,
+          "prefill_sec": 18.62,
+          "decode_sec": 0.53,
+          "peak_gib": 17.97,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 1.0
+        }
+      }
+    },
+    {
+      "record_idx": 485,
+      "doc_id": "camry_ebrochure.pdf",
+      "doc_type": "Brochure",
+      "n_pages": 26,
+      "dpi": 96,
+      "seq_len": 28786,
+      "kind": "multi",
+      "evidence_pages": [
+        10,
+        11
+      ],
+      "answer_format": "List",
+      "question": "What models of cars are introduced on pages 10 and 11?",
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "arms": {
+        "dense": {
+          "pred": "LE, XLE, XLE V6, SE, SE Nightshade, XSE, XSE V6, TRD",
+          "seq_len": 28786,
+          "keep_ratio": 1.0,
+          "prefill_sec": 15.7,
+          "decode_sec": 4.21,
+          "peak_gib": 17.65,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 0.8333
+        }
+      }
+    },
+    {
+      "record_idx": 487,
+      "doc_id": "camry_ebrochure.pdf",
+      "doc_type": "Brochure",
+      "n_pages": 26,
+      "dpi": 96,
+      "seq_len": 28780,
+      "kind": "multi",
+      "evidence_pages": [
+        3,
+        4
+      ],
+      "answer_format": "Int",
+      "question": "How many people appear on pages three and four?",
+      "gold": "6",
+      "arms": {
+        "dense": {
+          "pred": "4",
+          "seq_len": 28780,
+          "keep_ratio": 1.0,
+          "prefill_sec": 15.83,
+          "decode_sec": 0.17,
+          "peak_gib": 17.65,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 0.0
+        }
+      }
+    },
+    {
+      "record_idx": 480,
+      "doc_id": "camry_ebrochure.pdf",
+      "doc_type": "Brochure",
+      "n_pages": 26,
+      "dpi": 96,
+      "seq_len": 28779,
+      "kind": "single",
+      "evidence_pages": [
+        1
+      ],
+      "answer_format": "Str",
+      "question": "What color is the car on the cover?",
+      "gold": "red",
+      "arms": {
+        "dense": {
+          "pred": "Red",
+          "seq_len": 28779,
+          "keep_ratio": 1.0,
+          "prefill_sec": 15.76,
+          "decode_sec": 0.17,
+          "peak_gib": 17.65,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 1.0
+        }
+      }
+    },
+    {
+      "record_idx": 482,
+      "doc_id": "camry_ebrochure.pdf",
+      "doc_type": "Brochure",
+      "n_pages": 26,
+      "dpi": 96,
+      "seq_len": 28778,
+      "kind": "single",
+      "evidence_pages": [
+        3
+      ],
+      "answer_format": "Int",
+      "question": "How many cars appear on page three?",
+      "gold": "4",
+      "arms": {
+        "dense": {
+          "pred": "2",
+          "seq_len": 28778,
+          "keep_ratio": 1.0,
+          "prefill_sec": 15.66,
+          "decode_sec": 0.17,
+          "peak_gib": 17.65,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 0.0
+        }
+      }
+    },
+    {
+      "record_idx": 515,
+      "doc_id": "8dfc21ec151fb9d3578fc32d5c4e5df9.pdf",
+      "doc_type": "Guidebook",
+      "n_pages": 18,
+      "dpi": 120,
+      "seq_len": 30569,
+      "kind": "multi",
+      "evidence_pages": [
+        1,
+        2
+      ],
+      "answer_format": "Int",
+      "question": "How many recorded videos in the Recorded Demonstration section?",
+      "gold": "5",
+      "arms": {
+        "dense": {
+          "pred": "5",
+          "seq_len": 30569,
+          "keep_ratio": 1.0,
+          "prefill_sec": 17.1,
+          "decode_sec": 0.17,
+          "peak_gib": 17.86,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 1.0
+        }
+      }
+    },
+    {
+      "record_idx": 516,
+      "doc_id": "8dfc21ec151fb9d3578fc32d5c4e5df9.pdf",
+      "doc_type": "Guidebook",
+      "n_pages": 18,
+      "dpi": 120,
+      "seq_len": 30590,
+      "kind": "multi",
+      "evidence_pages": [
+        9,
+        10
+      ],
+      "answer_format": "Str",
+      "question": "In the context of the College Board Search Platform, is market CA03 considered part of the San Francisco Bay Area? Answer 'yes' or 'no'.",
+      "gold": "No",
+      "arms": {
+        "dense": {
+          "pred": "no",
+          "seq_len": 30590,
+          "keep_ratio": 1.0,
+          "prefill_sec": 17.17,
+          "decode_sec": 0.17,
+          "peak_gib": 17.87,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 1.0
+        }
+      }
+    },
+    {
+      "record_idx": 507,
+      "doc_id": "8dfc21ec151fb9d3578fc32d5c4e5df9.pdf",
+      "doc_type": "Guidebook",
+      "n_pages": 18,
+      "dpi": 120,
+      "seq_len": 30571,
+      "kind": "single",
+      "evidence_pages": [
+        8
+      ],
+      "answer_format": "Str",
+      "question": "What's the geographic market name for EPS Code AR01?\n\n",
+      "gold": "Little Rock",
+      "arms": {
+        "dense": {
+          "pred": "Little Rock",
+          "seq_len": 30571,
+          "keep_ratio": 1.0,
+          "prefill_sec": 17.16,
+          "decode_sec": 0.34,
+          "peak_gib": 17.86,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 1.0
+        }
+      }
+    },
+    {
+      "record_idx": 509,
+      "doc_id": "8dfc21ec151fb9d3578fc32d5c4e5df9.pdf",
+      "doc_type": "Guidebook",
+      "n_pages": 18,
+      "dpi": 120,
+      "seq_len": 30568,
+      "kind": "single",
+      "evidence_pages": [
+        8
+      ],
+      "answer_format": "Int",
+      "question": "How many geographic markers in Greater Houston, Texas?",
+      "gold": "4",
+      "arms": {
+        "dense": {
+          "pred": "15 through 18",
+          "seq_len": 30568,
+          "keep_ratio": 1.0,
+          "prefill_sec": 17.07,
+          "decode_sec": 1.01,
+          "peak_gib": 17.77,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 0.0
+        }
+      }
+    },
+    {
+      "record_idx": 823,
+      "doc_id": "c31e6580d0175ab3f9d99d1ff0bfa000.pdf",
+      "doc_type": "Tutorial/Workshop",
+      "n_pages": 20,
+      "dpi": 120,
+      "seq_len": 27637,
+      "kind": "multi",
+      "evidence_pages": [
+        6,
+        7
+      ],
+      "answer_format": "List",
+      "question": "Which application software interfaces are displayed in the slides? ",
+      "gold": "['Microsoft Office OneNote', 'SOAPWare']",
+      "arms": {
+        "dense": {
+          "pred": "Microsoft Office OneNote, Windows Journal, Microsoft Educational Pack for Tablet PC, Microsoft Experience Pack for Tablet PC, Sticky Notes, Snipping Tool",
+          "seq_len": 27637,
+          "keep_ratio": 1.0,
+          "prefill_sec": 14.7,
+          "decode_sec": 4.42,
+          "peak_gib": 17.56,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 0.5
+        }
+      }
+    },
+    {
+      "record_idx": 824,
+      "doc_id": "c31e6580d0175ab3f9d99d1ff0bfa000.pdf",
+      "doc_type": "Tutorial/Workshop",
+      "n_pages": 20,
+      "dpi": 120,
+      "seq_len": 27645,
+      "kind": "multi",
+      "evidence_pages": [
+        7,
+        11
+      ],
+      "answer_format": "Str",
+      "question": "Among the most important applications listed, which one is shown a picture of the interface as an example",
+      "gold": "Electronic Medical Records",
+      "arms": {
+        "dense": {
+          "pred": "Electronic Medical Record",
+          "seq_len": 27645,
+          "keep_ratio": 1.0,
+          "prefill_sec": 14.74,
+          "decode_sec": 0.48,
+          "peak_gib": 17.56,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 1.0
+        }
+      }
+    },
+    {
+      "record_idx": 825,
+      "doc_id": "c31e6580d0175ab3f9d99d1ff0bfa000.pdf",
+      "doc_type": "Tutorial/Workshop",
+      "n_pages": 20,
+      "dpi": 120,
+      "seq_len": 27643,
+      "kind": "single",
+      "evidence_pages": [
+        20
+      ],
+      "answer_format": "Int",
+      "question": "How many slides include more than one figure? Here don't consider the charts.  ",
+      "gold": "1",
+      "arms": {
+        "dense": {
+          "pred": "2",
+          "seq_len": 27643,
+          "keep_ratio": 1.0,
+          "prefill_sec": 14.75,
+          "decode_sec": 0.16,
+          "peak_gib": 17.56,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 0.0
+        }
+      }
+    },
+    {
+      "record_idx": 929,
+      "doc_id": "c31e6580d0175ab3f9d99d1ff0bfa000.pdf",
+      "doc_type": "Tutorial/Workshop",
+      "n_pages": 20,
+      "dpi": 120,
+      "seq_len": 27634,
+      "kind": "single",
+      "evidence_pages": [
+        1
+      ],
+      "answer_format": "Str",
+      "question": "What is the title of the slide?",
+      "gold": "Medical Informatics and HIT Systems",
+      "arms": {
+        "dense": {
+          "pred": "\"Wiring\" Healthcare",
+          "seq_len": 27634,
+          "keep_ratio": 1.0,
+          "prefill_sec": 14.7,
+          "decode_sec": 0.63,
+          "peak_gib": 17.56,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 0.0
+        }
+      }
+    },
+    {
+      "record_idx": 381,
+      "doc_id": "f8d3a162ab9507e021d83dd109118b60.pdf",
+      "doc_type": "Administration/Industry file",
+      "n_pages": 17,
+      "dpi": 120,
+      "seq_len": 28874,
+      "kind": "multi",
+      "evidence_pages": [
+        15,
+        16
+      ],
+      "answer_format": "Int",
+      "question": "How many quizzes are there in the entire course?",
+      "gold": "6",
+      "arms": {
+        "dense": {
+          "pred": "7",
+          "seq_len": 28874,
+          "keep_ratio": 1.0,
+          "prefill_sec": 15.75,
+          "decode_sec": 0.17,
+          "peak_gib": 17.71,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 0.0
+        }
+      }
+    },
+    {
+      "record_idx": 382,
+      "doc_id": "f8d3a162ab9507e021d83dd109118b60.pdf",
+      "doc_type": "Administration/Industry file",
+      "n_pages": 17,
+      "dpi": 120,
+      "seq_len": 28882,
+      "kind": "multi",
+      "evidence_pages": [
+        4,
+        5,
+        6
+      ],
+      "answer_format": "Int",
+      "question": "How many quizzes are there in units 4, 5, and 6 combined?",
+      "gold": "2",
+      "arms": {
+        "dense": {
+          "pred": "3",
+          "seq_len": 28882,
+          "keep_ratio": 1.0,
+          "prefill_sec": 15.79,
+          "decode_sec": 0.17,
+          "peak_gib": 17.71,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 0.0
+        }
+      }
+    },
+    {
+      "record_idx": 826,
+      "doc_id": "f8d3a162ab9507e021d83dd109118b60.pdf",
+      "doc_type": "Administration/Industry file",
+      "n_pages": 17,
+      "dpi": 120,
+      "seq_len": 28881,
+      "kind": "single",
+      "evidence_pages": [
+        1
+      ],
+      "answer_format": "Int",
+      "question": "How many lines are highlighted in yellow on the first page? Give me an integer.",
+      "gold": "2",
+      "arms": {
+        "dense": {
+          "pred": "3",
+          "seq_len": 28881,
+          "keep_ratio": 1.0,
+          "prefill_sec": 15.78,
+          "decode_sec": 0.17,
+          "peak_gib": 17.71,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 0.0
+        }
+      }
+    },
+    {
+      "record_idx": 828,
+      "doc_id": "f8d3a162ab9507e021d83dd109118b60.pdf",
+      "doc_type": "Administration/Industry file",
+      "n_pages": 17,
+      "dpi": 120,
+      "seq_len": 28880,
+      "kind": "single",
+      "evidence_pages": [
+        16
+      ],
+      "answer_format": "List",
+      "question": "How to prepare for Tomorrow's Workplace Skills for QUARTER 3? ",
+      "gold": "['Use the Google search engine', 'Pick a small business in your community', 'Pick a specific product that you use frequently']",
+      "arms": {
+        "dense": {
+          "pred": "Interview some friends and classmates to find out what motivates them. Discuss your differences in perspective.",
+          "seq_len": 28880,
+          "keep_ratio": 1.0,
+          "prefill_sec": 15.77,
+          "decode_sec": 3.08,
+          "peak_gib": 17.71,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 0.0
+        }
+      }
+    },
+    {
+      "record_idx": 457,
+      "doc_id": "STEPBACK.pdf",
+      "doc_type": "Academic paper",
+      "n_pages": 36,
+      "dpi": 72,
+      "seq_len": 22336,
+      "kind": "multi",
+      "evidence_pages": [
+        5,
+        6
+      ],
+      "answer_format": "Float",
+      "question": "How much lower is the accuracy of GPT-4 on SituatedQA compared to MMLU Chemistry?",
+      "gold": "16.7%",
+      "arms": {
+        "dense": {
+          "pred": "6.67%",
+          "seq_len": 22336,
+          "keep_ratio": 1.0,
+          "prefill_sec": 10.8,
+          "decode_sec": 0.7,
+          "peak_gib": 17.17,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 0.0
+        }
+      }
+    },
+    {
+      "record_idx": 459,
+      "doc_id": "STEPBACK.pdf",
+      "doc_type": "Academic paper",
+      "n_pages": 36,
+      "dpi": 72,
+      "seq_len": 22324,
+      "kind": "multi",
+      "evidence_pages": [
+        6,
+        12
+      ],
+      "answer_format": "Int",
+      "question": "How many pie charts are there in the paper?",
+      "gold": "5",
+      "arms": {
+        "dense": {
+          "pred": "2",
+          "seq_len": 22324,
+          "keep_ratio": 1.0,
+          "prefill_sec": 10.89,
+          "decode_sec": 0.14,
+          "peak_gib": 17.23,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 0.0
+        }
+      }
+    },
+    {
+      "record_idx": 453,
+      "doc_id": "STEPBACK.pdf",
+      "doc_type": "Academic paper",
+      "n_pages": 36,
+      "dpi": 72,
+      "seq_len": 22324,
+      "kind": "single",
+      "evidence_pages": [
+        1
+      ],
+      "answer_format": "Int",
+      "question": "How many green bars appear in Figure 1?",
+      "gold": "6",
+      "arms": {
+        "dense": {
+          "pred": "3",
+          "seq_len": 22324,
+          "keep_ratio": 1.0,
+          "prefill_sec": 10.87,
+          "decode_sec": 0.14,
+          "peak_gib": 17.23,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 0.0
+        }
+      }
+    },
+    {
+      "record_idx": 454,
+      "doc_id": "STEPBACK.pdf",
+      "doc_type": "Academic paper",
+      "n_pages": 36,
+      "dpi": 72,
+      "seq_len": 22333,
+      "kind": "single",
+      "evidence_pages": [
+        5
+      ],
+      "answer_format": "Float",
+      "question": "What score did PaLM-2L + Step-Back achieve in MMLU Physics?",
+      "gold": "73.2% ",
+      "arms": {
+        "dense": {
+          "pred": "73.2%",
+          "seq_len": 22333,
+          "keep_ratio": 1.0,
+          "prefill_sec": 10.82,
+          "decode_sec": 0.7,
+          "peak_gib": 17.23,
+          "sparsity": 0.0,
+          "ev_min_pg_cov": null,
+          "ev_mean_pg_cov": null,
+          "non_ev_mean_pg_cov": null,
+          "ev_to_nonev_ratio": null,
+          "per_page_cov": null,
+          "auto_score": 1.0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,780 @@
+{
+  "qwen_repo": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "qwen_rev": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "mmlongbench_commit": "d73f0dc0be7e0a2ff6a403d5fe65fcd96461f384",
+  "image_processor_cfg": {
+    "class": "Qwen2VLImageProcessor",
+    "patch_size": 14,
+    "merge_size": 2,
+    "min_pixels": 3136,
+    "max_pixels": 12845056,
+    "size": {
+      "longest_edge": 12845056,
+      "shortest_edge": 3136
+    }
+  },
+  "special_token_ids": {
+    "vision_start": 151652,
+    "vision_end": 151653,
+    "image_pad": 151655
+  },
+  "add_vision_id_default_is_false": true,
+  "docs": [
+    {
+      "doc_id": "reportq32015-151009093138-lva1-app6891_95.pdf",
+      "total_pages": 34,
+      "checked_pages": 34,
+      "page_labels_sample": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dpi_results": {
+        "72": {
+          "total_seq_len": 13874,
+          "pre_vision_tokens": 14,
+          "vision_total_tokens": 13838,
+          "post_vision_tokens": 22,
+          "pix_mismatches": 0,
+          "tok_mismatches": 0,
+          "elapsed_sec": 1.49,
+          "first_span": {
+            "page_1idx": 1,
+            "start_tok": 14,
+            "end_tok_incl": 420,
+            "actual_img_pad": 405,
+            "arith_img_pad": 405,
+            "grid_img_pad": 405
+          },
+          "last_span": {
+            "page_1idx": 34,
+            "start_tok": 13445,
+            "end_tok_incl": 13851,
+            "actual_img_pad": 405,
+            "arith_img_pad": 405,
+            "grid_img_pad": 405
+          }
+        },
+        "96": {
+          "total_seq_len": 26522,
+          "pre_vision_tokens": 14,
+          "vision_total_tokens": 26486,
+          "post_vision_tokens": 22,
+          "pix_mismatches": 0,
+          "tok_mismatches": 0,
+          "elapsed_sec": 1.4,
+          "first_span": {
+            "page_1idx": 1,
+            "start_tok": 14,
+            "end_tok_incl": 792,
+            "actual_img_pad": 777,
+            "arith_img_pad": 777,
+            "grid_img_pad": 777
+          },
+          "last_span": {
+            "page_1idx": 34,
+            "start_tok": 25721,
+            "end_tok_incl": 26499,
+            "actual_img_pad": 777,
+            "arith_img_pad": 777,
+            "grid_img_pad": 777
+          }
+        },
+        "150": {
+          "total_seq_len": 62120,
+          "pre_vision_tokens": 14,
+          "vision_total_tokens": 62084,
+          "post_vision_tokens": 22,
+          "pix_mismatches": 0,
+          "tok_mismatches": 0,
+          "elapsed_sec": 4.51,
+          "first_span": {
+            "page_1idx": 1,
+            "start_tok": 14,
+            "end_tok_incl": 1839,
+            "actual_img_pad": 1824,
+            "arith_img_pad": 1824,
+            "grid_img_pad": 1824
+          },
+          "last_span": {
+            "page_1idx": 34,
+            "start_tok": 60272,
+            "end_tok_incl": 62097,
+            "actual_img_pad": 1824,
+            "arith_img_pad": 1824,
+            "grid_img_pad": 1824
+          }
+        }
+      }
+    },
+    {
+      "doc_id": "san-francisco-11-contents.pdf",
+      "total_pages": 40,
+      "checked_pages": 40,
+      "page_labels_sample": [
+        "1",
+        "2",
+        "3",
+        "16",
+        "17",
+        "287",
+        "288",
+        "289",
+        "290",
+        "291"
+      ],
+      "dpi_results": {
+        "72": {
+          "total_seq_len": 10512,
+          "pre_vision_tokens": 14,
+          "vision_total_tokens": 10480,
+          "post_vision_tokens": 18,
+          "pix_mismatches": 0,
+          "tok_mismatches": 0,
+          "elapsed_sec": 3.06,
+          "first_span": {
+            "page_1idx": 1,
+            "start_tok": 14,
+            "end_tok_incl": 275,
+            "actual_img_pad": 260,
+            "arith_img_pad": 260,
+            "grid_img_pad": 260
+          },
+          "last_span": {
+            "page_1idx": 40,
+            "start_tok": 10232,
+            "end_tok_incl": 10493,
+            "actual_img_pad": 260,
+            "arith_img_pad": 260,
+            "grid_img_pad": 260
+          }
+        },
+        "96": {
+          "total_seq_len": 18472,
+          "pre_vision_tokens": 14,
+          "vision_total_tokens": 18440,
+          "post_vision_tokens": 18,
+          "pix_mismatches": 0,
+          "tok_mismatches": 0,
+          "elapsed_sec": 1.89,
+          "first_span": {
+            "page_1idx": 1,
+            "start_tok": 14,
+            "end_tok_incl": 474,
+            "actual_img_pad": 459,
+            "arith_img_pad": 459,
+            "grid_img_pad": 459
+          },
+          "last_span": {
+            "page_1idx": 40,
+            "start_tok": 17993,
+            "end_tok_incl": 18453,
+            "actual_img_pad": 459,
+            "arith_img_pad": 459,
+            "grid_img_pad": 459
+          }
+        },
+        "150": {
+          "total_seq_len": 45472,
+          "pre_vision_tokens": 14,
+          "vision_total_tokens": 45440,
+          "post_vision_tokens": 18,
+          "pix_mismatches": 0,
+          "tok_mismatches": 0,
+          "elapsed_sec": 3.61,
+          "first_span": {
+            "page_1idx": 1,
+            "start_tok": 14,
+            "end_tok_incl": 1149,
+            "actual_img_pad": 1134,
+            "arith_img_pad": 1134,
+            "grid_img_pad": 1134
+          },
+          "last_span": {
+            "page_1idx": 40,
+            "start_tok": 44318,
+            "end_tok_incl": 45453,
+            "actual_img_pad": 1134,
+            "arith_img_pad": 1134,
+            "grid_img_pad": 1134
+          }
+        }
+      }
+    },
+    {
+      "doc_id": "11-21-16-Updated-Post-Election-Release.pdf",
+      "total_pages": 45,
+      "checked_pages": 16,
+      "page_labels_sample": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dpi_results": {
+        "72": {
+          "total_seq_len": 9930,
+          "pre_vision_tokens": 14,
+          "vision_total_tokens": 9888,
+          "post_vision_tokens": 28,
+          "pix_mismatches": 0,
+          "tok_mismatches": 0,
+          "elapsed_sec": 0.6,
+          "first_span": {
+            "page_1idx": 1,
+            "start_tok": 14,
+            "end_tok_incl": 631,
+            "actual_img_pad": 616,
+            "arith_img_pad": 616,
+            "grid_img_pad": 616
+          },
+          "last_span": {
+            "page_1idx": 45,
+            "start_tok": 9284,
+            "end_tok_incl": 9901,
+            "actual_img_pad": 616,
+            "arith_img_pad": 616,
+            "grid_img_pad": 616
+          }
+        },
+        "96": {
+          "total_seq_len": 17706,
+          "pre_vision_tokens": 14,
+          "vision_total_tokens": 17664,
+          "post_vision_tokens": 28,
+          "pix_mismatches": 0,
+          "tok_mismatches": 0,
+          "elapsed_sec": 0.8,
+          "first_span": {
+            "page_1idx": 1,
+            "start_tok": 14,
+            "end_tok_incl": 1117,
+            "actual_img_pad": 1102,
+            "arith_img_pad": 1102,
+            "grid_img_pad": 1102
+          },
+          "last_span": {
+            "page_1idx": 45,
+            "start_tok": 16574,
+            "end_tok_incl": 17677,
+            "actual_img_pad": 1102,
+            "arith_img_pad": 1102,
+            "grid_img_pad": 1102
+          }
+        },
+        "150": {
+          "total_seq_len": 43498,
+          "pre_vision_tokens": 14,
+          "vision_total_tokens": 43456,
+          "post_vision_tokens": 28,
+          "pix_mismatches": 0,
+          "tok_mismatches": 0,
+          "elapsed_sec": 2.33,
+          "first_span": {
+            "page_1idx": 1,
+            "start_tok": 14,
+            "end_tok_incl": 2729,
+            "actual_img_pad": 2714,
+            "arith_img_pad": 2714,
+            "grid_img_pad": 2714
+          },
+          "last_span": {
+            "page_1idx": 45,
+            "start_tok": 40754,
+            "end_tok_incl": 43469,
+            "actual_img_pad": 2714,
+            "arith_img_pad": 2714,
+            "grid_img_pad": 2714
+          }
+        }
+      }
+    },
+    {
+      "doc_id": "12-15-15-ISIS-and-terrorism-release-final.pdf",
+      "total_pages": 28,
+      "checked_pages": 28,
+      "page_labels_sample": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dpi_results": {
+        "72": {
+          "total_seq_len": 17376,
+          "pre_vision_tokens": 14,
+          "vision_total_tokens": 17304,
+          "post_vision_tokens": 58,
+          "pix_mismatches": 0,
+          "tok_mismatches": 0,
+          "elapsed_sec": 1.23,
+          "first_span": {
+            "page_1idx": 1,
+            "start_tok": 14,
+            "end_tok_incl": 631,
+            "actual_img_pad": 616,
+            "arith_img_pad": 616,
+            "grid_img_pad": 616
+          },
+          "last_span": {
+            "page_1idx": 28,
+            "start_tok": 16700,
+            "end_tok_incl": 17317,
+            "actual_img_pad": 616,
+            "arith_img_pad": 616,
+            "grid_img_pad": 616
+          }
+        },
+        "96": {
+          "total_seq_len": 30984,
+          "pre_vision_tokens": 14,
+          "vision_total_tokens": 30912,
+          "post_vision_tokens": 58,
+          "pix_mismatches": 0,
+          "tok_mismatches": 0,
+          "elapsed_sec": 2.34,
+          "first_span": {
+            "page_1idx": 1,
+            "start_tok": 14,
+            "end_tok_incl": 1117,
+            "actual_img_pad": 1102,
+            "arith_img_pad": 1102,
+            "grid_img_pad": 1102
+          },
+          "last_span": {
+            "page_1idx": 28,
+            "start_tok": 29822,
+            "end_tok_incl": 30925,
+            "actual_img_pad": 1102,
+            "arith_img_pad": 1102,
+            "grid_img_pad": 1102
+          }
+        },
+        "150": {
+          "total_seq_len": 76120,
+          "pre_vision_tokens": 14,
+          "vision_total_tokens": 76048,
+          "post_vision_tokens": 58,
+          "pix_mismatches": 0,
+          "tok_mismatches": 0,
+          "elapsed_sec": 4.31,
+          "first_span": {
+            "page_1idx": 1,
+            "start_tok": 14,
+            "end_tok_incl": 2729,
+            "actual_img_pad": 2714,
+            "arith_img_pad": 2714,
+            "grid_img_pad": 2714
+          },
+          "last_span": {
+            "page_1idx": 28,
+            "start_tok": 73346,
+            "end_tok_incl": 76061,
+            "actual_img_pad": 2714,
+            "arith_img_pad": 2714,
+            "grid_img_pad": 2714
+          }
+        }
+      }
+    },
+    {
+      "doc_id": "2024.ug.eprospectus.pdf",
+      "total_pages": 27,
+      "checked_pages": 27,
+      "page_labels_sample": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dpi_results": {
+        "72": {
+          "total_seq_len": 33600,
+          "pre_vision_tokens": 14,
+          "vision_total_tokens": 33564,
+          "post_vision_tokens": 22,
+          "pix_mismatches": 0,
+          "tok_mismatches": 0,
+          "elapsed_sec": 2.51,
+          "first_span": {
+            "page_1idx": 1,
+            "start_tok": 14,
+            "end_tok_incl": 645,
+            "actual_img_pad": 630,
+            "arith_img_pad": 630,
+            "grid_img_pad": 630
+          },
+          "last_span": {
+            "page_1idx": 27,
+            "start_tok": 32946,
+            "end_tok_incl": 33577,
+            "actual_img_pad": 630,
+            "arith_img_pad": 630,
+            "grid_img_pad": 630
+          }
+        },
+        "96": {
+          "total_seq_len": 59330,
+          "pre_vision_tokens": 14,
+          "vision_total_tokens": 59294,
+          "post_vision_tokens": 22,
+          "pix_mismatches": 0,
+          "tok_mismatches": 0,
+          "elapsed_sec": 4.56,
+          "first_span": {
+            "page_1idx": 1,
+            "start_tok": 14,
+            "end_tok_incl": 1135,
+            "actual_img_pad": 1120,
+            "arith_img_pad": 1120,
+            "grid_img_pad": 1120
+          },
+          "last_span": {
+            "page_1idx": 27,
+            "start_tok": 58186,
+            "end_tok_incl": 59307,
+            "actual_img_pad": 1120,
+            "arith_img_pad": 1120,
+            "grid_img_pad": 1120
+          }
+        },
+        "150": {
+          "total_seq_len": 145809,
+          "pre_vision_tokens": 14,
+          "vision_total_tokens": 145773,
+          "post_vision_tokens": 22,
+          "pix_mismatches": 0,
+          "tok_mismatches": 0,
+          "elapsed_sec": 11.53,
+          "first_span": {
+            "page_1idx": 1,
+            "start_tok": 14,
+            "end_tok_incl": 2787,
+            "actual_img_pad": 2772,
+            "arith_img_pad": 2772,
+            "grid_img_pad": 2772
+          },
+          "last_span": {
+            "page_1idx": 27,
+            "start_tok": 143013,
+            "end_tok_incl": 145786,
+            "actual_img_pad": 2772,
+            "arith_img_pad": 2772,
+            "grid_img_pad": 2772
+          }
+        }
+      }
+    },
+    {
+      "doc_id": "2210.02442v1.pdf",
+      "total_pages": 24,
+      "checked_pages": 24,
+      "page_labels_sample": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dpi_results": {
+        "72": {
+          "total_seq_len": 14862,
+          "pre_vision_tokens": 14,
+          "vision_total_tokens": 14832,
+          "post_vision_tokens": 16,
+          "pix_mismatches": 0,
+          "tok_mismatches": 0,
+          "elapsed_sec": 2.05,
+          "first_span": {
+            "page_1idx": 1,
+            "start_tok": 14,
+            "end_tok_incl": 631,
+            "actual_img_pad": 616,
+            "arith_img_pad": 616,
+            "grid_img_pad": 616
+          },
+          "last_span": {
+            "page_1idx": 24,
+            "start_tok": 14228,
+            "end_tok_incl": 14845,
+            "actual_img_pad": 616,
+            "arith_img_pad": 616,
+            "grid_img_pad": 616
+          }
+        },
+        "96": {
+          "total_seq_len": 26526,
+          "pre_vision_tokens": 14,
+          "vision_total_tokens": 26496,
+          "post_vision_tokens": 16,
+          "pix_mismatches": 0,
+          "tok_mismatches": 0,
+          "elapsed_sec": 1.94,
+          "first_span": {
+            "page_1idx": 1,
+            "start_tok": 14,
+            "end_tok_incl": 1117,
+            "actual_img_pad": 1102,
+            "arith_img_pad": 1102,
+            "grid_img_pad": 1102
+          },
+          "last_span": {
+            "page_1idx": 24,
+            "start_tok": 25406,
+            "end_tok_incl": 26509,
+            "actual_img_pad": 1102,
+            "arith_img_pad": 1102,
+            "grid_img_pad": 1102
+          }
+        },
+        "150": {
+          "total_seq_len": 65214,
+          "pre_vision_tokens": 14,
+          "vision_total_tokens": 65184,
+          "post_vision_tokens": 16,
+          "pix_mismatches": 0,
+          "tok_mismatches": 0,
+          "elapsed_sec": 4.17,
+          "first_span": {
+            "page_1idx": 1,
+            "start_tok": 14,
+            "end_tok_incl": 2729,
+            "actual_img_pad": 2714,
+            "arith_img_pad": 2714,
+            "grid_img_pad": 2714
+          },
+          "last_span": {
+            "page_1idx": 24,
+            "start_tok": 62482,
+            "end_tok_incl": 65197,
+            "actual_img_pad": 2714,
+            "arith_img_pad": 2714,
+            "grid_img_pad": 2714
+          }
+        }
+      }
+    },
+    {
+      "doc_id": "2303.05039v2.pdf",
+      "total_pages": 9,
+      "checked_pages": 9,
+      "page_labels_sample": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dpi_results": {
+        "72": {
+          "total_seq_len": 5603,
+          "pre_vision_tokens": 14,
+          "vision_total_tokens": 5562,
+          "post_vision_tokens": 27,
+          "pix_mismatches": 0,
+          "tok_mismatches": 0,
+          "elapsed_sec": 0.55,
+          "first_span": {
+            "page_1idx": 1,
+            "start_tok": 14,
+            "end_tok_incl": 631,
+            "actual_img_pad": 616,
+            "arith_img_pad": 616,
+            "grid_img_pad": 616
+          },
+          "last_span": {
+            "page_1idx": 9,
+            "start_tok": 4958,
+            "end_tok_incl": 5575,
+            "actual_img_pad": 616,
+            "arith_img_pad": 616,
+            "grid_img_pad": 616
+          }
+        },
+        "96": {
+          "total_seq_len": 9977,
+          "pre_vision_tokens": 14,
+          "vision_total_tokens": 9936,
+          "post_vision_tokens": 27,
+          "pix_mismatches": 0,
+          "tok_mismatches": 0,
+          "elapsed_sec": 0.64,
+          "first_span": {
+            "page_1idx": 1,
+            "start_tok": 14,
+            "end_tok_incl": 1117,
+            "actual_img_pad": 1102,
+            "arith_img_pad": 1102,
+            "grid_img_pad": 1102
+          },
+          "last_span": {
+            "page_1idx": 9,
+            "start_tok": 8846,
+            "end_tok_incl": 9949,
+            "actual_img_pad": 1102,
+            "arith_img_pad": 1102,
+            "grid_img_pad": 1102
+          }
+        },
+        "150": {
+          "total_seq_len": 24485,
+          "pre_vision_tokens": 14,
+          "vision_total_tokens": 24444,
+          "post_vision_tokens": 27,
+          "pix_mismatches": 0,
+          "tok_mismatches": 0,
+          "elapsed_sec": 1.59,
+          "first_span": {
+            "page_1idx": 1,
+            "start_tok": 14,
+            "end_tok_incl": 2729,
+            "actual_img_pad": 2714,
+            "arith_img_pad": 2714,
+            "grid_img_pad": 2714
+          },
+          "last_span": {
+            "page_1idx": 9,
+            "start_tok": 21742,
+            "end_tok_incl": 24457,
+            "actual_img_pad": 2714,
+            "arith_img_pad": 2714,
+            "grid_img_pad": 2714
+          }
+        }
+      }
+    },
+    {
+      "doc_id": "2303.08559v2.pdf",
+      "total_pages": 30,
+      "checked_pages": 30,
+      "page_labels_sample": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dpi_results": {
+        "72": {
+          "total_seq_len": 19007,
+          "pre_vision_tokens": 14,
+          "vision_total_tokens": 18960,
+          "post_vision_tokens": 33,
+          "pix_mismatches": 0,
+          "tok_mismatches": 0,
+          "elapsed_sec": 1.33,
+          "first_span": {
+            "page_1idx": 1,
+            "start_tok": 14,
+            "end_tok_incl": 645,
+            "actual_img_pad": 630,
+            "arith_img_pad": 630,
+            "grid_img_pad": 630
+          },
+          "last_span": {
+            "page_1idx": 30,
+            "start_tok": 18342,
+            "end_tok_incl": 18973,
+            "actual_img_pad": 630,
+            "arith_img_pad": 630,
+            "grid_img_pad": 630
+          }
+        },
+        "96": {
+          "total_seq_len": 33707,
+          "pre_vision_tokens": 14,
+          "vision_total_tokens": 33660,
+          "post_vision_tokens": 33,
+          "pix_mismatches": 0,
+          "tok_mismatches": 0,
+          "elapsed_sec": 2.75,
+          "first_span": {
+            "page_1idx": 1,
+            "start_tok": 14,
+            "end_tok_incl": 1135,
+            "actual_img_pad": 1120,
+            "arith_img_pad": 1120,
+            "grid_img_pad": 1120
+          },
+          "last_span": {
+            "page_1idx": 30,
+            "start_tok": 32552,
+            "end_tok_incl": 33673,
+            "actual_img_pad": 1120,
+            "arith_img_pad": 1120,
+            "grid_img_pad": 1120
+          }
+        },
+        "150": {
+          "total_seq_len": 83267,
+          "pre_vision_tokens": 14,
+          "vision_total_tokens": 83220,
+          "post_vision_tokens": 33,
+          "pix_mismatches": 0,
+          "tok_mismatches": 0,
+          "elapsed_sec": 5.48,
+          "first_span": {
+            "page_1idx": 1,
+            "start_tok": 14,
+            "end_tok_incl": 2787,
+            "actual_img_pad": 2772,
+            "arith_img_pad": 2772,
+            "grid_img_pad": 2772
+          },
+          "last_span": {
+            "page_1idx": 30,
+            "start_tok": 80460,
+            "end_tok_incl": 83233,
+            "actual_img_pad": 2772,
+            "arith_img_pad": 2772,
+            "grid_img_pad": 2772
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "total_pages_checked": 624,
+    "total_pix_mismatch": 0,
+    "total_tok_mismatch": 0
+  }
+}

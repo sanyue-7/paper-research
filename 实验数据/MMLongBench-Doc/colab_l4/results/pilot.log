@@ -1,0 +1,99 @@
+/usr/local/lib/python3.13/dist-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+======================================================================
+L4 22.03 GiB Pilot: VRAM Scaling + Dense vs VecAttention (Official Triton minS)
+======================================================================
+
+[0/3] Testing official VecAttention Triton kernel on L4 (1, 28, 4096, 128)...
+   PASSED! Synthetic sparsity@0.85 = 81.6%
+
+[1/3] Loading Qwen/Qwen2.5-VL-7B-Instruct @ cc594898137f460bfe9f0759e9844b3ce807cfb5 (BF16, SDPA)...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  20%|██        | 1/5 [00:29<01:59, 29.76s/it]Fetching 5 files:  40%|████      | 2/5 [00:46<01:06, 22.22s/it]Fetching 5 files: 100%|██████████| 5/5 [00:46<00:00,  9.34s/it]
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:   0%|          | 1/729 [00:00<02:01,  6.00it/s]Loading weights:   0%|          | 2/729 [00:00<02:45,  4.40it/s]Loading weights:   1%|          | 6/729 [00:00<00:51, 13.91it/s]Loading weights:   2%|▏         | 18/729 [00:00<00:17, 41.38it/s]Loading weights:   4%|▍         | 30/729 [00:00<00:11, 59.81it/s]Loading weights:   6%|▌         | 41/729 [00:00<00:09, 69.98it/s]Loading weights:   7%|▋         | 54/729 [00:01<00:08, 82.17it/s]Loading weights:   9%|▉         | 66/729 [00:01<00:07, 88.06it/s]Loading weights:  11%|█         | 77/729 [00:01<00:07, 89.76it/s]Loading weights:  12%|█▏        | 90/729 [00:01<00:06, 96.08it/s]Loading weights:  14%|█▍        | 102/729 [00:01<00:06, 97.39it/s]Loading weights:  16%|█▌        | 114/729 [00:01<00:06, 98.72it/s]Loading weights:  17%|█▋        | 126/729 [00:01<00:06, 99.79it/s]Loading weights:  19%|█▉        | 138/729 [00:01<00:05, 100.38it/s]Loading weights:  21%|██        | 150/729 [00:01<00:05, 100.90it/s]Loading weights:  22%|██▏       | 162/729 [00:02<00:05, 101.24it/s]Loading weights:  24%|██▍       | 174/729 [00:02<00:05, 100.97it/s]Loading weights:  26%|██▌       | 186/729 [00:02<00:05, 101.00it/s]Loading weights:  27%|██▋       | 198/729 [00:02<00:05, 101.17it/s]Loading weights:  29%|██▉       | 210/729 [00:02<00:05, 101.32it/s]Loading weights:  30%|███       | 222/729 [00:02<00:05, 100.90it/s]Loading weights:  32%|███▏      | 234/729 [00:02<00:04, 100.85it/s]Loading weights:  34%|███▎      | 246/729 [00:02<00:04, 101.35it/s]Loading weights:  35%|███▌      | 258/729 [00:03<00:04, 101.60it/s]Loading weights:  37%|███▋      | 269/729 [00:03<00:04, 99.47it/s] Loading weights:  39%|███▊      | 282/729 [00:03<00:04, 102.89it/s]Loading weights:  40%|████      | 294/729 [00:03<00:04, 102.95it/s]Loading weights:  42%|████▏     | 306/729 [00:03<00:04, 102.90it/s]Loading weights:  44%|████▎     | 318/729 [00:03<00:04, 102.55it/s]Loading weights:  45%|████▌     | 330/729 [00:03<00:03, 102.76it/s]Loading weights:  59%|█████▉    | 432/729 [00:03<00:00, 348.70it/s]Loading weights:  74%|███████▍  | 540/729 [00:03<00:00, 548.95it/s]Loading weights:  90%|████████▉ | 653/729 [00:04<00:00, 712.82it/s]Loading weights: 100%|██████████| 729/729 [00:04<00:00, 177.36it/s]
+   Loaded in 57.7s | Model weights VRAM = 15.45 GiB / 22.03 GiB
+   Patching 28 LM attention layers (transformers 5.x signature)
+
+[2/3] Part 1: L4 22.03 GiB Peak VRAM & Prefill Latency Scaling Curve (Dense BF16)...
+  [OK ] 2303.05039v2.pdf              9p @ 72dpi | seq=  5591 | prefill= 5.44s (  1029 tok/s) | peak=16.72 GiB | post=15.85 GiB
+  [OK ] 2303.05039v2.pdf              9p @ 96dpi | seq=  9965 | prefill= 6.43s (  1550 tok/s) | peak=17.71 GiB | post=16.16 GiB
+  [OK ] reportq32015-151009093138-lv 34p @ 72dpi | seq= 13867 | prefill= 9.18s (  1511 tok/s) | peak=18.60 GiB | post=16.44 GiB
+  [OK ] 2210.02442v1.pdf             24p @ 72dpi | seq= 14861 | prefill=10.01s (  1484 tok/s) | peak=18.82 GiB | post=16.51 GiB
+[W1201 07:01:37.756519331 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 668991488 bytes (free: 546439168, total: 23659151360).
+[W1201 07:01:45.883515309 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 929038336 bytes (free: 210894848, total: 23659151360).
+[W1201 07:01:46.337916448 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 929038336 bytes (free: 212992000, total: 23659151360).
+[W1201 07:01:46.338071879 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 929038336 bytes (free: 212992000, total: 23659151360).
+  [OOM] 2303.05039v2.pdf              9p @150dpi | seq= 24473 | OutOfMemoryError (peak=20.91 GiB)
+[W1201 07:01:56.597307508 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 723517440 bytes (free: 53608448, total: 23659151360).
+[W1201 07:01:56.725727343 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 541065216 bytes (free: 500301824, total: 23659151360).
+[W1201 07:01:56.725860191 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 541065216 bytes (free: 500301824, total: 23659151360).
+  [OOM] reportq32015-151009093138-lv 34p @ 96dpi | seq= 26515 | OutOfMemoryError (peak=20.68 GiB)
+[W1201 07:01:58.245049257 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 633339904 bytes (free: 494010368, total: 23659151360).
+[W1201 07:01:58.310131223 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 633339904 bytes (free: 496107520, total: 23659151360).
+  [OOM] 12-15-15-ISIS-and-terrorism- 28p @ 96dpi | seq= 30941 | OutOfMemoryError (peak=20.67 GiB)
+[W1201 07:02:01.749439442 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 929038336 bytes (free: 307363840, total: 23659151360).
+[W1201 07:02:01.815600675 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 929038336 bytes (free: 309460992, total: 23659151360).
+  [OOM] san-francisco-11-contents.pd 40p @150dpi | seq= 45469 | OutOfMemoryError (peak=20.09 GiB)
+[W1201 07:02:04.114591078 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1270874112 bytes (free: 1108475904, total: 23659151360).
+[W1201 07:02:04.125144992 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1270874112 bytes (free: 1112670208, total: 23659151360).
+  [OOM] reportq32015-151009093138-lv 34p @150dpi | seq= 62113 | OutOfMemoryError (peak=19.55 GiB)
+
+   --> L4 22.03 GiB observed max OK dense prefill length = 14861 tokens.
+
+[3/3] Part 2: Paired Dense vs VecAttention (th=0.80, 0.90) on 12 MMLongBench-Doc Questions...
+   Selected 12 questions (multi=6, single=6):
+  rec= 59 (multi ) reportq32015-15100 @72dpi seq=13924 ep=[7, 15]
+     GOLD : "['lower', '38']"
+     DENSE: 'The document does not provide a global average rate for iOS 9 adoption' (18.61GiB, 12.53s)
+     VA.80: "As of Q3 2015, Vietnam's adoption rate of iOS 9 is lower than a global" (sp=96.5%, ev_cov=1.9%, min_pg=1.7%)
+     VA.90: "The text does not provide any information about Vietnam's adoption rat" (sp=96.9%, ev_cov=1.5%, min_pg=1.4%)
+  rec=293 (multi ) 2303.05039v2.pdf   @96dpi seq=10026 ep=[4, 5]
+     GOLD : 'Orange'
+     DENSE: 'The color of the personality vector in the soft-labeled personality em' (17.73GiB, 9.33s)
+     VA.80: 'The document does not provide specific details about the color of the ' (sp=96.0%, ev_cov=2.0%, min_pg=1.8%)
+     VA.90: 'The document does not provide specific details about the color of the ' (sp=96.4%, ev_cov=1.6%, min_pg=1.4%)
+  rec=294 (multi ) 2303.05039v2.pdf   @96dpi seq=10034 ep=[5, 6]
+     GOLD : "['71.02', '75.38']"
+     DENSE: '["63.07", "62.62", "75.38", "71.02", "75.06", "72.90", "80.06", "78.18' (17.73GiB, 10.57s)
+     VA.80: '["30", "70", "50", "30", "20"]' (sp=96.0%, ev_cov=1.9%, min_pg=1.7%)
+     VA.90: '["30", "70", "50", "30", "20"]' (sp=96.4%, ev_cov=1.5%, min_pg=1.4%)
+  rec=295 (multi ) 2303.05039v2.pdf   @96dpi seq=10013 ep=[6, 8]
+     GOLD : '0.833'
+     DENSE: 'The highest hit rate number in the dataset for the personality trait l' (17.72GiB, 9.19s)
+     VA.80: 'The highest hit rate number in the dataset for the personality trait l' (sp=96.0%, ev_cov=1.9%, min_pg=1.8%)
+     VA.90: 'The highest hit rate number in the dataset for the personality trait l' (sp=96.4%, ev_cov=1.5%, min_pg=1.5%)
+  rec=296 (multi ) 2303.05039v2.pdf   @96dpi seq=10021 ep=[5, 8]
+     GOLD : 'H@10'
+     DENSE: 'NDCG' (17.72GiB, 6.78s)
+     VA.80: 'Hit Rate (HR)' (sp=96.0%, ev_cov=1.8%, min_pg=1.7%)
+     VA.90: 'Hit Rate (HR)' (sp=96.4%, ev_cov=1.4%, min_pg=1.4%)
+  rec= 55 (multi ) reportq32015-15100 @72dpi seq=13913 ep=[29, 30]
+     GOLD : 'UC Browser Tiếng Việt'
+     DENSE: 'Not answerable.' (18.61GiB, 9.52s)
+     VA.80: 'The APPOTA platform that has the top 10 Vietnam Android app but not th' (sp=96.5%, ev_cov=2.2%, min_pg=1.8%)
+     VA.90: 'The image does not provide information about which specific app is in ' (sp=96.9%, ev_cov=1.8%, min_pg=1.4%)
+  rec=289 (single) 2303.05039v2.pdf   @96dpi seq=10008 ep=[4]
+     GOLD : '8980'
+     DENSE: '3' (17.72GiB, 6.64s)
+     VA.80: '3' (sp=96.0%, ev_cov=2.1%, min_pg=2.1%)
+     VA.90: '3' (sp=96.4%, ev_cov=1.7%, min_pg=1.7%)
+  rec=291 (single) 2303.05039v2.pdf   @96dpi seq=10027 ep=[4]
+     GOLD : '466.43'
+     DENSE: '990.48' (17.73GiB, 6.96s)
+     VA.80: '250' (sp=96.0%, ev_cov=2.1%, min_pg=2.1%)
+     VA.90: '51.06' (sp=96.4%, ev_cov=1.8%, min_pg=1.8%)
+  rec= 52 (single) reportq32015-15100 @72dpi seq=13905 ep=[7]
+     GOLD : '51%'
+     DENSE: '51%' (18.6GiB, 9.47s)
+     VA.80: 'The image does not provide any information about the global iOS breakd' (sp=96.5%, ev_cov=2.1%, min_pg=2.1%)
+     VA.90: 'The image does not provide any information about the global iOS breakd' (sp=96.9%, ev_cov=1.7%, min_pg=1.7%)
+  rec= 53 (single) reportq32015-15100 @72dpi seq=13907 ep=[9]
+     GOLD : '17.5'
+     DENSE: "The difference in percentage of global developers' mindshare between J" (18.6GiB, 10.64s)
+     VA.80: "The difference between Java and WP's global developers mindshare is 13" (sp=96.5%, ev_cov=2.3%, min_pg=2.3%)
+     VA.90: "The difference between Java and WP's global developers mindshare is 13" (sp=96.9%, ev_cov=1.8%, min_pg=1.8%)
+  rec= 54 (single) reportq32015-15100 @72dpi seq=13920 ep=[10]
+     GOLD : "['Google Play store', '1.3']"
+     DENSE: 'Google Play store has more mobile apps globally than Apple App Store i' (18.61GiB, 12.17s)
+     VA.80: 'In 2014, Google Play store has more mobile apps globally than Apple Ap' (sp=96.5%, ev_cov=2.1%, min_pg=2.1%)
+     VA.90: 'In 2014, Google Play store has more mobile apps globally than Apple Ap' (sp=96.9%, ev_cov=1.6%, min_pg=1.6%)

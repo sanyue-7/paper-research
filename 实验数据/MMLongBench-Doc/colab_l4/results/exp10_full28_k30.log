@@ -1,0 +1,110 @@
+/usr/local/lib/python3.13/dist-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+====================================================================================
+Experiment 10: Full 28-Question 7-Domain Budget Curve (keep=0.30)
+====================================================================================
+GPU: NVIDIA L4 (22.03 GiB) | Arms: ['g_pool', 'pquest_v3', 'uniform'] | out=/content/pdf_sparse_exp/l4_exp10_full28_k30.json
+  Resuming from existing 4 records in l4_exp10_full28_k30.json
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  20%|██        | 1/5 [00:28<01:55, 28.79s/it]Fetching 5 files:  40%|████      | 2/5 [00:46<01:07, 22.46s/it]Fetching 5 files: 100%|██████████| 5/5 [00:46<00:00,  9.36s/it]
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:   0%|          | 1/729 [00:00<06:00,  2.02it/s]Loading weights:   2%|▏         | 16/729 [00:00<00:21, 33.75it/s]Loading weights:   4%|▍         | 28/729 [00:00<00:14, 48.07it/s]Loading weights:   6%|▌         | 41/729 [00:00<00:10, 64.14it/s]Loading weights:   7%|▋         | 53/729 [00:01<00:09, 74.00it/s]Loading weights:   9%|▉         | 65/729 [00:01<00:08, 81.70it/s]Loading weights:  11%|█         | 77/729 [00:01<00:07, 87.21it/s]Loading weights:  12%|█▏        | 88/729 [00:01<00:07, 81.97it/s]Loading weights:  14%|█▍        | 101/729 [00:01<00:07, 89.71it/s]Loading weights:  16%|█▌        | 114/729 [00:01<00:06, 95.27it/s]Loading weights:  17%|█▋        | 126/729 [00:01<00:06, 97.09it/s]Loading weights:  19%|█▉        | 138/729 [00:01<00:05, 98.66it/s]Loading weights:  21%|██        | 150/729 [00:01<00:05, 99.55it/s]Loading weights:  22%|██▏       | 162/729 [00:02<00:05, 100.17it/s]Loading weights:  24%|██▍       | 174/729 [00:02<00:05, 100.17it/s]Loading weights:  26%|██▌       | 186/729 [00:02<00:05, 100.58it/s]Loading weights:  27%|██▋       | 198/729 [00:02<00:05, 100.78it/s]Loading weights:  29%|██▉       | 210/729 [00:02<00:05, 100.70it/s]Loading weights:  30%|███       | 222/729 [00:02<00:05, 100.18it/s]Loading weights:  32%|███▏      | 234/729 [00:02<00:04, 100.33it/s]Loading weights:  34%|███▎      | 246/729 [00:02<00:04, 100.76it/s]Loading weights:  35%|███▌      | 257/729 [00:03<00:04, 98.17it/s] Loading weights:  37%|███▋      | 270/729 [00:03<00:04, 101.52it/s]Loading weights:  39%|███▊      | 282/729 [00:03<00:04, 101.38it/s]Loading weights:  40%|████      | 294/729 [00:03<00:04, 101.47it/s]Loading weights:  42%|████▏     | 306/729 [00:03<00:04, 101.41it/s]Loading weights:  44%|████▎     | 318/729 [00:03<00:04, 101.65it/s]Loading weights:  45%|████▌     | 330/729 [00:03<00:03, 101.60it/s]Loading weights:  59%|█████▉    | 433/729 [00:03<00:00, 347.33it/s]Loading weights:  75%|███████▌  | 547/729 [00:03<00:00, 563.53it/s]Loading weights:  90%|█████████ | 659/729 [00:04<00:00, 716.63it/s]Loading weights: 100%|██████████| 729/729 [00:04<00:00, 175.68it/s]
+
+================ [1/7] germanwingsdigitalcrisisanalysis-150403064828-conversion-gate01_95.pdf (ALREADY DONE, SKIP) ================
+
+================ [2/7] q1-2023-bilibili-inc-investor-presentation.pdf ================
+  Rendered 27p @96dpi | ViT cached (32292, 3584) in 20.4s
+/usr/local/lib/python3.13/dist-packages/transformers/utils/output_capturing.py:361: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen2_5_VLTextModel.forward`. Use `cache` instead.
+  outputs = func(self, *args, **kwargs)
+  rec=494 (multi ) [g_pool          ] sc=0.00 | min=19.16% | SNR=0.78x | sp=69.58% | t=37.3+0.7s | pred='Not answerable.'
+  rec=494 (multi ) [pquest_v3       ] sc=0.00 | min=28.23% | SNR=1.71x | sp=69.58% | t=51.6+0.3s | pred='1%'
+  rec=494 (multi ) [uniform         ] sc=0.00 | min=30.05% | SNR=1.00x | sp=69.58% | t=46.7+0.7s | pred='Not answerable.'
+  rec=495 (multi ) [g_pool          ] sc=0.00 | min=24.00% | SNR=0.92x | sp=69.58% | t=38.0+0.2s | pred='1'
+  rec=495 (multi ) [pquest_v3       ] sc=0.00 | min=39.80% | SNR=1.59x | sp=69.58% | t=51.4+0.2s | pred='2'
+  rec=495 (multi ) [uniform         ] sc=0.00 | min=30.05% | SNR=1.00x | sp=69.58% | t=46.8+3.8s | pred='The number of times "mobile phone" appears on'
+  rec=488 (single) [g_pool          ] sc=1.00 | min=34.15% | SNR=1.14x | sp=69.58% | t=38.0+0.5s | pred='37%'
+  rec=488 (single) [pquest_v3       ] sc=1.00 | min=64.85% | SNR=2.26x | sp=69.58% | t=51.4+0.5s | pred='37%'
+  rec=488 (single) [uniform         ] sc=1.00 | min=30.05% | SNR=1.00x | sp=69.58% | t=47.0+5.0s | pred='The gross profit increased by 37% in Q1 of 20'
+  rec=490 (single) [g_pool          ] sc=1.00 | min=31.90% | SNR=1.06x | sp=69.58% | t=38.0+0.5s | pred='86%'
+  rec=490 (single) [pquest_v3       ] sc=1.00 | min=48.00% | SNR=1.64x | sp=69.58% | t=51.6+0.5s | pred='86%'
+  rec=490 (single) [uniform         ] sc=0.00 | min=30.05% | SNR=1.00x | sp=69.58% | t=46.8+0.7s | pred='Not answerable.'
+
+================ [3/7] camry_ebrochure.pdf ================
+  Rendered 26p @96dpi | ViT cached (28652, 3584) in 11.7s
+  rec=485 (multi ) [g_pool          ] sc=0.17 | min=13.61% | SNR=0.50x | sp=69.53% | t=30.5+0.2s | pred='SE'
+  rec=485 (multi ) [pquest_v3       ] sc=0.83 | min=38.86% | SNR=1.60x | sp=69.53% | t=42.0+4.2s | pred='LE, XLE, XLE V6, SE, SE Nightshade, XSE, XSE '
+  rec=485 (multi ) [uniform         ] sc=0.00 | min=30.07% | SNR=1.00x | sp=69.53% | t=38.0+0.7s | pred='Not answerable.'
+  rec=487 (multi ) [g_pool          ] sc=0.00 | min=29.54% | SNR=1.05x | sp=69.53% | t=30.3+0.2s | pred='2'
+  rec=487 (multi ) [pquest_v3       ] sc=0.00 | min=32.60% | SNR=1.32x | sp=69.53% | t=41.9+0.2s | pred='4'
+  rec=487 (multi ) [uniform         ] sc=0.00 | min=30.07% | SNR=1.00x | sp=69.53% | t=38.1+0.7s | pred='Not answerable.'
+  rec=480 (single) [g_pool          ] sc=1.00 | min=49.52% | SNR=1.69x | sp=69.53% | t=30.3+0.2s | pred='red'
+  rec=480 (single) [pquest_v3       ] sc=1.00 | min=52.34% | SNR=1.80x | sp=69.53% | t=42.0+0.2s | pred='red'
+  rec=480 (single) [uniform         ] sc=1.00 | min=33.15% | SNR=1.10x | sp=69.53% | t=38.0+1.3s | pred='The car on the cover is red.'
+  rec=482 (single) [g_pool          ] sc=0.00 | min=31.71% | SNR=1.06x | sp=69.53% | t=30.3+0.2s | pred='2'
+  rec=482 (single) [pquest_v3       ] sc=0.00 | min=45.72% | SNR=1.56x | sp=69.53% | t=42.0+0.2s | pred='2'
+  rec=482 (single) [uniform         ] sc=0.00 | min=30.07% | SNR=1.00x | sp=69.53% | t=38.1+0.2s | pred='1'
+
+================ [4/7] 8dfc21ec151fb9d3578fc32d5c4e5df9.pdf ================
+  Rendered 18p @120dpi | ViT cached (30456, 3584) in 11.1s
+  rec=515 (multi ) [g_pool          ] sc=1.00 | min=28.40% | SNR=1.53x | sp=69.56% | t=34.0+0.2s | pred='5'
+  rec=515 (multi ) [pquest_v3       ] sc=1.00 | min=42.93% | SNR=2.16x | sp=69.56% | t=42.5+0.2s | pred='5'
+  rec=515 (multi ) [uniform         ] sc=1.00 | min=30.05% | SNR=1.03x | sp=69.56% | t=39.5+2.2s | pred='There are 5 recorded videos in the Recorded D'
+  rec=516 (multi ) [g_pool          ] sc=0.00 | min=19.13% | SNR=0.70x | sp=69.56% | t=34.0+0.7s | pred='Not answerable.'
+  rec=516 (multi ) [pquest_v3       ] sc=1.00 | min=17.13% | SNR=0.95x | sp=69.56% | t=42.4+0.2s | pred='no'
+  rec=516 (multi ) [uniform         ] sc=1.00 | min=30.05% | SNR=1.00x | sp=69.56% | t=39.5+0.3s | pred='No.'
+  rec=507 (single) [g_pool          ] sc=0.00 | min=17.97% | SNR=0.58x | sp=69.56% | t=33.9+0.8s | pred='Arkansas (AR)'
+  rec=507 (single) [pquest_v3       ] sc=1.00 | min=42.82% | SNR=1.46x | sp=69.56% | t=42.4+0.3s | pred='Little Rock'
+  rec=507 (single) [uniform         ] sc=1.00 | min=30.05% | SNR=1.00x | sp=69.56% | t=39.4+2.4s | pred='The geographic market name for EPS Code AR01 '
+  rec=509 (single) [g_pool          ] sc=0.00 | min=17.19% | SNR=0.56x | sp=69.56% | t=33.7+0.7s | pred='Not answerable.'
+  rec=509 (single) [pquest_v3       ] sc=0.00 | min=40.98% | SNR=1.40x | sp=69.56% | t=42.3+0.3s | pred='18'
+  rec=509 (single) [uniform         ] sc=0.00 | min=30.05% | SNR=1.00x | sp=69.56% | t=39.2+0.7s | pred='Not answerable.'
+
+================ [5/7] c31e6580d0175ab3f9d99d1ff0bfa000.pdf ================
+  Rendered 20p @120dpi | ViT cached (27520, 3584) in 10.3s
+  rec=823 (multi ) [g_pool          ] sc=0.50 | min=14.93% | SNR=0.69x | sp=69.51% | t=28.4+4.4s | pred='Microsoft Office OneNote, Windows Journal, Mi'
+  rec=823 (multi ) [pquest_v3       ] sc=0.50 | min=38.09% | SNR=1.53x | sp=69.51% | t=37.0+4.4s | pred='Microsoft Office OneNote, Windows Journal, Mi'
+  rec=823 (multi ) [uniform         ] sc=0.00 | min=30.04% | SNR=1.00x | sp=69.51% | t=34.0+0.6s | pred='Not answerable.'
+  rec=824 (multi ) [g_pool          ] sc=1.00 | min=18.01% | SNR=0.77x | sp=69.51% | t=28.3+0.5s | pred='Electronic Medical Record'
+  rec=824 (multi ) [pquest_v3       ] sc=1.00 | min=30.94% | SNR=1.73x | sp=69.51% | t=37.0+0.5s | pred='Electronic Medical Record'
+  rec=824 (multi ) [uniform         ] sc=1.00 | min=30.04% | SNR=1.00x | sp=69.51% | t=33.9+0.5s | pred='Electronic Medical Record'
+  rec=825 (single) [g_pool          ] sc=0.00 | min=50.86% | SNR=1.75x | sp=69.51% | t=28.3+0.2s | pred='2'
+  rec=825 (single) [pquest_v3       ] sc=0.00 | min=66.24% | SNR=2.36x | sp=69.51% | t=37.0+0.2s | pred='2'
+  rec=825 (single) [uniform         ] sc=0.00 | min=29.97% | SNR=0.99x | sp=69.51% | t=33.9+0.2s | pred='2'
+  rec=929 (single) [g_pool          ] sc=0.00 | min=53.44% | SNR=1.85x | sp=69.51% | t=28.3+0.6s | pred='"Wiring" Healthcare'
+  rec=929 (single) [pquest_v3       ] sc=0.00 | min=45.94% | SNR=1.57x | sp=69.51% | t=37.2+0.6s | pred='"Wiring" Healthcare'
+  rec=929 (single) [uniform         ] sc=0.00 | min=32.51% | SNR=1.08x | sp=69.51% | t=33.9+0.6s | pred='"Wiring" Healthcare'
+
+================ [6/7] f8d3a162ab9507e021d83dd109118b60.pdf ================
+  Rendered 17p @120dpi | ViT cached (28764, 3584) in 10.3s
+  rec=381 (multi ) [g_pool          ] sc=0.00 | min=33.32% | SNR=1.25x | sp=69.53% | t=30.6+0.2s | pred='7'
+  rec=381 (multi ) [pquest_v3       ] sc=0.00 | min=35.92% | SNR=1.75x | sp=69.53% | t=38.3+0.2s | pred='7'
+  rec=381 (multi ) [uniform         ] sc=0.00 | min=30.05% | SNR=1.00x | sp=69.53% | t=35.5+10.2s | pred='The document does not provide a specific numb'
+  rec=382 (multi ) [g_pool          ] sc=0.00 | min=19.62% | SNR=0.86x | sp=69.53% | t=30.6+0.2s | pred='3'
+  rec=382 (multi ) [pquest_v3       ] sc=0.00 | min=21.78% | SNR=1.34x | sp=69.53% | t=38.1+0.2s | pred='3'
+  rec=382 (multi ) [uniform         ] sc=1.00 | min=30.05% | SNR=0.99x | sp=69.53% | t=35.5+10.2s | pred='To determine the number of quizzes in units 4'
+  rec=826 (single) [g_pool          ] sc=0.00 | min=45.44% | SNR=1.57x | sp=69.53% | t=30.6+0.2s | pred='3'
+  rec=826 (single) [pquest_v3       ] sc=0.00 | min=52.72% | SNR=1.84x | sp=69.53% | t=38.2+0.2s | pred='3'
+  rec=826 (single) [uniform         ] sc=1.00 | min=32.11% | SNR=1.07x | sp=69.53% | t=35.6+0.2s | pred='2'
+  rec=828 (single) [g_pool          ] sc=0.00 | min=43.00% | SNR=1.47x | sp=69.53% | t=30.5+3.1s | pred='Interview some friends and classmates to find'
+  rec=828 (single) [pquest_v3       ] sc=0.00 | min=60.18% | SNR=2.14x | sp=69.53% | t=38.2+3.1s | pred='Interview some friends and classmates to find'
+  rec=828 (single) [uniform         ] sc=0.00 | min=30.05% | SNR=1.00x | sp=69.53% | t=35.5+5.0s | pred='The document does not provide specific instru'
+
+================ [7/7] STEPBACK.pdf ================
+  Rendered 36p @72dpi | ViT cached (22176, 3584) in 10.1s
+  rec=457 (multi ) [g_pool          ] sc=0.00 | min=42.94% | SNR=1.59x | sp=69.40% | t=19.8+0.6s | pred='6.7%'
+  rec=457 (multi ) [pquest_v3       ] sc=1.00 | min=49.17% | SNR=1.89x | sp=69.40% | t=33.2+0.7s | pred='16.7%'
+  rec=457 (multi ) [uniform         ] sc=0.00 | min=30.10% | SNR=1.00x | sp=69.40% | t=28.2+0.6s | pred='1.7%'
+  rec=459 (multi ) [g_pool          ] sc=0.00 | min=30.43% | SNR=1.26x | sp=69.40% | t=19.9+0.1s | pred='2'
+  rec=459 (multi ) [pquest_v3       ] sc=0.00 | min=36.68% | SNR=1.43x | sp=69.40% | t=33.3+0.1s | pred='2'
+  rec=459 (multi ) [uniform         ] sc=0.00 | min=30.10% | SNR=1.00x | sp=69.40% | t=28.4+0.1s | pred='2'
+  rec=453 (single) [g_pool          ] sc=0.00 | min=60.29% | SNR=2.06x | sp=69.40% | t=19.8+0.1s | pred='3'
+  rec=453 (single) [pquest_v3       ] sc=0.00 | min=72.46% | SNR=2.52x | sp=69.40% | t=33.0+0.1s | pred='3'
+  rec=453 (single) [uniform         ] sc=0.00 | min=35.60% | SNR=1.19x | sp=69.40% | t=28.3+0.1s | pred='3'
+  rec=454 (single) [g_pool          ] sc=1.00 | min=49.83% | SNR=1.69x | sp=69.40% | t=19.9+0.7s | pred='73.2%'
+  rec=454 (single) [pquest_v3       ] sc=1.00 | min=60.83% | SNR=2.09x | sp=69.40% | t=33.0+0.7s | pred='73.2%'
+  rec=454 (single) [uniform         ] sc=1.00 | min=30.10% | SNR=1.00x | sp=69.40% | t=28.3+0.7s | pred='73.2%'
+
+====================================================================================
+ALL 28 DONE (keep=0.30) in 47.3 min!
+  g_pool           | ALL= 32.7% ( 9.17/28) | MULTI= 22.6% | SINGLE= 42.9% | evM=22.90% | SNR_M=0.93x | sp=69.52% | pre=29.8s
+  pquest_v3        | ALL= 45.8% (12.83/28) | MULTI= 41.7% | SINGLE= 50.0% | evM=32.87% | SNR_M=1.53x | sp=69.52% | pre=40.4s
+  uniform          | ALL= 41.1% (11.50/28) | MULTI= 32.1% | SINGLE= 50.0% | evM=30.06% | SNR_M=1.00x | sp=69.52% | pre=36.7s

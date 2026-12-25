@@ -1,0 +1,27 @@
+/usr/local/lib/python3.13/dist-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+========================================================================
+L4 22.03 GiB Chunked Prefill Unlock Test (Page-Batched ViT + 4K Chunked LM)
+========================================================================
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:   0%|          | 1/729 [00:00<05:18,  2.29it/s]Loading weights:   1%|          | 6/729 [00:00<00:51, 13.98it/s]Loading weights:   2%|▏         | 18/729 [00:00<00:17, 39.80it/s]Loading weights:   4%|▍         | 30/729 [00:00<00:12, 58.16it/s]Loading weights:   6%|▌         | 42/729 [00:00<00:09, 71.30it/s]Loading weights:   7%|▋         | 54/729 [00:01<00:08, 80.49it/s]Loading weights:   9%|▉         | 66/729 [00:01<00:07, 86.93it/s]Loading weights:  11%|█         | 78/729 [00:01<00:07, 91.61it/s]Loading weights:  12%|█▏        | 90/729 [00:01<00:06, 94.68it/s]Loading weights:  14%|█▍        | 102/729 [00:01<00:06, 96.67it/s]Loading weights:  16%|█▌        | 114/729 [00:01<00:06, 98.20it/s]Loading weights:  17%|█▋        | 126/729 [00:01<00:06, 99.74it/s]Loading weights:  19%|█▉        | 138/729 [00:01<00:05, 100.49it/s]Loading weights:  21%|██        | 150/729 [00:01<00:05, 100.78it/s]Loading weights:  22%|██▏       | 162/729 [00:02<00:05, 101.18it/s]Loading weights:  24%|██▍       | 174/729 [00:02<00:05, 100.87it/s]Loading weights:  26%|██▌       | 186/729 [00:02<00:05, 101.21it/s]Loading weights:  27%|██▋       | 198/729 [00:02<00:05, 101.36it/s]Loading weights:  29%|██▉       | 210/729 [00:02<00:05, 101.21it/s]Loading weights:  30%|███       | 222/729 [00:02<00:05, 100.72it/s]Loading weights:  32%|███▏      | 234/729 [00:02<00:04, 101.10it/s]Loading weights:  34%|███▎      | 246/729 [00:02<00:04, 101.56it/s]Loading weights:  35%|███▌      | 257/729 [00:03<00:04, 99.12it/s] Loading weights:  37%|███▋      | 270/729 [00:03<00:04, 102.59it/s]Loading weights:  39%|███▊      | 282/729 [00:03<00:04, 102.02it/s]Loading weights:  40%|████      | 294/729 [00:03<00:04, 101.83it/s]Loading weights:  42%|████▏     | 306/729 [00:03<00:04, 102.00it/s]Loading weights:  44%|████▎     | 318/729 [00:03<00:04, 102.04it/s]Loading weights:  45%|████▌     | 330/729 [00:03<00:03, 102.15it/s]Loading weights:  59%|█████▉    | 433/729 [00:03<00:00, 348.81it/s]Loading weights:  75%|███████▍  | 546/729 [00:03<00:00, 561.96it/s]Loading weights:  90%|█████████ | 658/729 [00:04<00:00, 718.70it/s]Loading weights: 100%|██████████| 729/729 [00:04<00:00, 177.76it/s]
+Loaded model: 15.45 GiB
+
+[Check 1] Numerical equivalence check vs single-shot at 9,965 tokens...
+   seq=9965 | max_abs_logit_diff=0.21875 | top1_token_match=True | peak=16.51 GiB
+
+[Check 2] Re-testing all Part 1 OOM cases (24.5K -> 62.1K) with Chunked Prefill...
+  [OK ] 2303.05039v2.pdf              9p @ 96dpi | seq=  9965 | prefill= 6.99s (  1426 tok/s) | peak=16.51 GiB | post=16.08 GiB | dec16=0.96s | 'The main topic of the paper is the explo'
+  [OK ] 2303.05039v2.pdf              9p @150dpi | seq= 24473 | prefill=21.57s (  1135 tok/s) | peak=18.35 GiB | post=17.51 GiB | dec16=1.12s | 'The main topic of the document is the ex'
+  [OK ] reportq32015-151009093138-lv 34p @ 96dpi | seq= 26515 | prefill=23.24s (  1141 tok/s) | peak=19.00 GiB | post=18.38 GiB | dec16=1.14s | 'The report discusses the state of mobile'
+  [OK ] 12-15-15-ISIS-and-terrorism- 28p @ 96dpi | seq= 30941 | prefill=28.22s (  1096 tok/s) | peak=19.55 GiB | post=18.78 GiB | dec16=1.19s | 'The Pew Research Center report discusses'
+[W1201 07:18:09.520891269 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 293601280 bytes (free: 120717312, total: 23659151360).
+[W1201 07:18:12.340260178 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 335544320 bytes (free: 24248320, total: 23659151360).
+[W1201 07:18:12.340422482 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 335544320 bytes (free: 24248320, total: 23659151360).
+  [ERR] san-francisco-11-contents.pd 40p @150dpi | OutOfMemoryError: CUDA out of memory. Tried to allocate 320.00 MiB. GPU 0 has a total capacity of 22.03 GiB of which 2
+[W1201 07:18:53.018011162 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 301989888 bytes (free: 225574912, total: 23659151360).
+[W1201 07:18:57.694336620 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 335544320 bytes (free: 99745792, total: 23659151360).
+[W1201 07:19:00.391417643 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 335544320 bytes (free: 238157824, total: 23659151360).
+[W1201 07:19:00.391554848 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 335544320 bytes (free: 238157824, total: 23659151360).
+  [ERR] reportq32015-151009093138-lv 34p @150dpi | OutOfMemoryError: CUDA out of memory. Tried to allocate 320.00 MiB. GPU 0 has a total capacity of 22.03 GiB of which 2
+
+ALL DONE! Saved to /content/pdf_sparse_exp/l4_chunked_unlock_report.json

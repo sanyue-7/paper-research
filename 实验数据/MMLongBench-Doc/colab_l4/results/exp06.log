@@ -1,0 +1,57 @@
+/usr/local/lib/python3.13/dist-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+========================================================================
+L4 Matched-Budget 4-Arm Prototype: Dense vs G-pool vs Uniform vs P-question
+Readable 150 DPI / 96 DPI via Page-Batched ViT + 4K Chunked Prefill
+========================================================================
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:   0%|          | 1/729 [00:00<05:22,  2.26it/s]Loading weights:   1%|          | 6/729 [00:00<00:52, 13.80it/s]Loading weights:   2%|▏         | 18/729 [00:00<00:18, 39.33it/s]Loading weights:   4%|▍         | 30/729 [00:00<00:12, 57.59it/s]Loading weights:   6%|▌         | 42/729 [00:00<00:09, 70.89it/s]Loading weights:   7%|▋         | 54/729 [00:01<00:08, 80.16it/s]Loading weights:   9%|▉         | 66/729 [00:01<00:07, 86.69it/s]Loading weights:  11%|█         | 78/729 [00:01<00:07, 91.55it/s]Loading weights:  12%|█▏        | 90/729 [00:01<00:06, 94.68it/s]Loading weights:  14%|█▍        | 102/729 [00:01<00:06, 96.64it/s]Loading weights:  16%|█▌        | 114/729 [00:01<00:06, 98.26it/s]Loading weights:  17%|█▋        | 126/729 [00:01<00:06, 99.47it/s]Loading weights:  19%|█▉        | 138/729 [00:01<00:05, 100.17it/s]Loading weights:  21%|██        | 150/729 [00:01<00:05, 100.84it/s]Loading weights:  22%|██▏       | 162/729 [00:02<00:05, 101.16it/s]Loading weights:  24%|██▍       | 174/729 [00:02<00:05, 100.59it/s]Loading weights:  26%|██▌       | 186/729 [00:02<00:05, 100.85it/s]Loading weights:  27%|██▋       | 198/729 [00:02<00:05, 100.86it/s]Loading weights:  29%|██▉       | 210/729 [00:02<00:05, 101.31it/s]Loading weights:  30%|███       | 222/729 [00:02<00:05, 100.78it/s]Loading weights:  32%|███▏      | 234/729 [00:02<00:04, 100.97it/s]Loading weights:  34%|███▎      | 246/729 [00:02<00:04, 101.49it/s]Loading weights:  35%|███▌      | 258/729 [00:03<00:04, 101.74it/s]Loading weights:  37%|███▋      | 270/729 [00:03<00:04, 101.82it/s]Loading weights:  39%|███▊      | 282/729 [00:03<00:04, 101.98it/s]Loading weights:  40%|████      | 294/729 [00:03<00:04, 102.14it/s]Loading weights:  42%|████▏     | 306/729 [00:03<00:04, 102.31it/s]Loading weights:  44%|████▎     | 318/729 [00:03<00:04, 102.09it/s]Loading weights:  45%|████▌     | 329/729 [00:03<00:04, 99.14it/s] Loading weights:  59%|█████▉    | 429/729 [00:03<00:00, 338.82it/s]Loading weights:  74%|███████▍  | 539/729 [00:03<00:00, 545.54it/s]Loading weights:  89%|████████▉ | 649/729 [00:04<00:00, 698.65it/s]Loading weights: 100%|██████████| 729/729 [00:04<00:00, 176.97it/s]
+
+--- rec=59 (multi) reportq32015-151009093138-lva1-app6891_95.pdf @96dpi ep=[7, 15] | GOLD="['lower', '38']" ---
+  [dense  ] sp=  0.0% | min_pg= -1.0% | mean_pg= -1.0% | peak=17.70GiB |  24.1s | pred='Not answerable.'
+  [g_pool ] sp= 79.4% | min_pg= 14.4% | mean_pg= 20.4% | peak=17.95GiB |  38.0s | pred='Not answerable.'
+  [uniform] sp= 79.4% | min_pg= 20.0% | mean_pg= 20.0% | peak=17.95GiB |  65.0s | pred="The difference in percentage between Vietnam's adoption rate of i"
+  [p_quest] sp= 79.4% | min_pg= 14.2% | mean_pg= 19.5% | peak=17.95GiB |  83.0s | pred='Not answerable.'
+
+--- rec=55 (multi) reportq32015-151009093138-lva1-app6891_95.pdf @96dpi ep=[29, 30] | GOLD='UC Browser Tiếng Việt' ---
+  [dense  ] sp=  0.0% | min_pg= -1.0% | mean_pg= -1.0% | peak=17.70GiB |  23.6s | pred='Not answerable.'
+  [g_pool ] sp= 79.4% | min_pg= 29.0% | mean_pg= 31.1% | peak=17.95GiB |  37.7s | pred='Not answerable.'
+  [uniform] sp= 79.4% | min_pg= 20.0% | mean_pg= 20.0% | peak=17.95GiB |  63.3s | pred='addCriterion'
+  [p_quest] sp= 79.4% | min_pg= 30.8% | mean_pg= 32.7% | peak=17.95GiB |  83.3s | pred='Not answerable.'
+
+--- rec=57 (multi) reportq32015-151009093138-lva1-app6891_95.pdf @96dpi ep=[26, 27] | GOLD='[1500, 8000]' ---
+  [dense  ] sp=  0.0% | min_pg= -1.0% | mean_pg= -1.0% | peak=17.71GiB |  24.0s | pred='[0.3, 1]'
+  [g_pool ] sp= 79.4% | min_pg= 24.0% | mean_pg= 29.7% | peak=17.95GiB |  38.0s | pred='[0.3, 1]'
+  [uniform] sp= 79.4% | min_pg= 20.0% | mean_pg= 20.0% | peak=17.95GiB |  64.1s | pred='[0.01, 0.03]'
+  [p_quest] sp= 79.4% | min_pg= 24.4% | mean_pg= 29.8% | peak=17.95GiB |  83.3s | pred='[0.3, 1]'
+
+--- rec=293 (multi) 2303.05039v2.pdf @150dpi ep=[4, 5] | GOLD='Orange' ---
+  [dense  ] sp=  0.0% | min_pg= -1.0% | mean_pg= -1.0% | peak=17.82GiB |  24.6s | pred='The color of the personality vector in the soft-labeled personali'
+  [g_pool ] sp= 79.4% | min_pg= 16.2% | mean_pg= 20.8% | peak=17.94GiB |  33.5s | pred='Not answerable.'
+  [uniform] sp= 79.4% | min_pg= 20.0% | mean_pg= 20.0% | peak=17.94GiB |  42.4s | pred='The personality vector in the soft-labeled personality embedding '
+  [p_quest] sp= 79.4% | min_pg= 16.3% | mean_pg= 20.8% | peak=17.94GiB |  44.4s | pred='Not answerable.'
+
+--- rec=294 (multi) 2303.05039v2.pdf @150dpi ep=[5, 6] | GOLD="['71.02', '75.38']" ---
+  [dense  ] sp=  0.0% | min_pg= -1.0% | mean_pg= -1.0% | peak=17.82GiB |  24.9s | pred='["62.28", "63.07", "67.81", "71.02", "72.90", "75.06", "75.38"]'
+  [g_pool ] sp= 79.4% | min_pg= 15.4% | mean_pg= 17.4% | peak=17.94GiB |  33.5s | pred='Not answerable.'
+  [uniform] sp= 79.4% | min_pg= 20.0% | mean_pg= 20.0% | peak=17.94GiB |  43.4s | pred='The overall model structure, as described in the document, includ'
+  [p_quest] sp= 79.4% | min_pg= 15.5% | mean_pg= 17.5% | peak=17.94GiB |  44.4s | pred='Not answerable.'
+
+--- rec=295 (multi) 2303.05039v2.pdf @150dpi ep=[6, 8] | GOLD='0.833' ---
+  [dense  ] sp=  0.0% | min_pg= -1.0% | mean_pg= -1.0% | peak=17.82GiB |  23.6s | pred='The highest hit rate number in the dataset for the personality lo'
+  [g_pool ] sp= 79.4% | min_pg= 14.8% | mean_pg= 22.3% | peak=17.94GiB |  35.6s | pred='The highest hit rate number in the dataset for the personality lo'
+  [uniform] sp= 79.4% | min_pg= 20.0% | mean_pg= 20.0% | peak=17.94GiB |  43.4s | pred='The highest hit rate (HR) number in the dataset for the personali'
+  [p_quest] sp= 79.4% | min_pg= 15.9% | mean_pg= 22.8% | peak=17.94GiB |  44.2s | pred='Not answerable.'
+
+--- rec=289 (single) 2303.05039v2.pdf @150dpi ep=[4] | GOLD='8980' ---
+  [dense  ] sp=  0.0% | min_pg= -1.0% | mean_pg= -1.0% | peak=17.82GiB |  21.4s | pred='3'
+  [g_pool ] sp= 79.4% | min_pg= 21.6% | mean_pg= 21.6% | peak=17.94GiB |  33.3s | pred='3'
+  [uniform] sp= 79.4% | min_pg= 20.0% | mean_pg= 20.0% | peak=17.94GiB |  43.4s | pred='The paper discusses the use of Amazon-related datasets, specifica'
+  [p_quest] sp= 79.4% | min_pg= 20.1% | mean_pg= 20.1% | peak=17.94GiB |  44.3s | pred='3'
+
+--- rec=291 (single) 2303.05039v2.pdf @150dpi ep=[4] | GOLD='466.43' ---
+  [dense  ] sp=  0.0% | min_pg= -1.0% | mean_pg= -1.0% | peak=17.82GiB |  21.7s | pred='990.48'
+  [g_pool ] sp= 79.4% | min_pg= 25.1% | mean_pg= 25.1% | peak=17.94GiB |  33.6s | pred='51.01'
+  [uniform] sp= 79.4% | min_pg= 20.0% | mean_pg= 20.0% | peak=17.94GiB |  41.7s | pred='The average number of words per user used for the experiments in '
+  [p_quest] sp= 79.4% | min_pg= 24.0% | mean_pg= 24.0% | peak=17.94GiB |  44.5s | pred='51.01'
+
+ALL DONE! Saved 4-arm matched-budget report to /content/pdf_sparse_exp/l4_matched_budget_4arm_report.json

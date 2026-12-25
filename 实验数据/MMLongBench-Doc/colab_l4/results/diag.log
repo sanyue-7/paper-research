@@ -1,0 +1,144 @@
+/usr/local/lib/python3.13/dist-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+================================================================================
+Diagnostic Probe Exp 7a: Per-Layer / Per-Page Score Geometry
+================================================================================
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:   0%|          | 1/729 [00:00<05:20,  2.27it/s]Loading weights:   1%|          | 5/729 [00:00<01:03, 11.38it/s]Loading weights:   2%|▏         | 18/729 [00:00<00:17, 40.07it/s]Loading weights:   4%|▍         | 30/729 [00:00<00:12, 57.79it/s]Loading weights:   6%|▌         | 42/729 [00:00<00:09, 70.50it/s]Loading weights:   7%|▋         | 54/729 [00:01<00:08, 79.59it/s]Loading weights:   9%|▉         | 65/729 [00:01<00:07, 83.54it/s]Loading weights:  11%|█         | 78/729 [00:01<00:07, 91.34it/s]Loading weights:  12%|█▏        | 90/729 [00:01<00:06, 94.41it/s]Loading weights:  14%|█▍        | 102/729 [00:01<00:06, 96.63it/s]Loading weights:  16%|█▌        | 114/729 [00:01<00:06, 97.95it/s]Loading weights:  17%|█▋        | 126/729 [00:01<00:06, 99.50it/s]Loading weights:  19%|█▉        | 137/729 [00:01<00:06, 97.71it/s]Loading weights:  21%|██        | 150/729 [00:01<00:05, 101.51it/s]Loading weights:  22%|██▏       | 162/729 [00:02<00:05, 101.80it/s]Loading weights:  24%|██▍       | 174/729 [00:02<00:05, 101.33it/s]Loading weights:  26%|██▌       | 186/729 [00:02<00:05, 101.28it/s]Loading weights:  27%|██▋       | 198/729 [00:02<00:05, 101.24it/s]Loading weights:  29%|██▉       | 210/729 [00:02<00:05, 101.43it/s]Loading weights:  30%|███       | 222/729 [00:02<00:04, 101.56it/s]Loading weights:  32%|███▏      | 234/729 [00:02<00:04, 101.44it/s]Loading weights:  34%|███▎      | 246/729 [00:02<00:04, 101.99it/s]Loading weights:  35%|███▌      | 258/729 [00:03<00:04, 102.12it/s]Loading weights:  37%|███▋      | 270/729 [00:03<00:04, 102.22it/s]Loading weights:  39%|███▊      | 282/729 [00:03<00:04, 102.17it/s]Loading weights:  40%|████      | 294/729 [00:03<00:04, 102.35it/s]Loading weights:  42%|████▏     | 306/729 [00:03<00:04, 102.36it/s]Loading weights:  44%|████▎     | 318/729 [00:03<00:04, 102.33it/s]Loading weights:  45%|████▌     | 330/729 [00:03<00:03, 102.11it/s]Loading weights:  59%|█████▉    | 433/729 [00:03<00:00, 348.70it/s]Loading weights:  75%|███████▌  | 547/729 [00:03<00:00, 564.42it/s]Loading weights:  90%|█████████ | 657/729 [00:04<00:00, 715.03it/s]Loading weights: 100%|██████████| 729/729 [00:04<00:00, 177.15it/s]
+
+=== Doc: 8dfc21ec151fb9d3578fc32d5c4e5df9.pdf ===
+
+  rec=507 ep=[8] suffix=65 old_qb_len=43
+    raw_q_old64             | ev_min= 4.58% ev_mean= 4.58% | P1=19.66% Plast=30.02%
+    raw_q_quest             | ev_min= 8.36% ev_mean= 8.36% | P1=19.47% Plast=22.48%
+    raw_q_alltxt            | ev_min= 4.22% ev_mean= 4.22% | P1=18.10% Plast=31.51%
+    raw_q_tail32            | ev_min= 5.41% ev_mean= 5.41% | P1=21.58% Plast=27.89%
+    raw_q_last1             | ev_min=12.10% ev_mean=12.10% | P1=15.46% Plast=19.27%
+    z_within_quest          | ev_min=10.20% ev_mean=10.20% | P1= 9.01% Plast= 9.77%
+    diff_quest_boiler_cov   | ev_min=17.51% ev_mean=17.51% | P1=13.91% Plast= 1.40%
+    diff_alltxt_vis_cov     | ev_min= 5.74% ev_mean= 5.74% | P1= 9.76% Plast= 1.43%
+    sim_top5_ex16_quest     | ev_min= 7.13% ev_mean= 7.13% | P1= 2.58% Plast= 6.93%
+    sim_top5_ex64_quest     | ev_min= 6.71% ev_mean= 6.71% | P1= 2.65% Plast= 6.68%
+    sim_top5_zex16_quest    | ev_min= 9.71% ev_mean= 9.71% | P1= 4.05% Plast=10.59%
+    sim_top5_zex64_quest    | ev_min= 8.90% ev_mean= 8.90% | P1= 3.58% Plast= 8.39%
+    sim_top5_extrim_quest   | ev_min= 6.77% ev_mean= 6.77% | P1= 2.73% Plast= 6.54%
+    sim_top5_ex64_xhead     | ev_min= 4.13% ev_mean= 4.13% | P1= 2.01% Plast= 4.43%
+    sim_top5_zex64_xhead    | ev_min= 5.51% ev_mean= 5.51% | P1= 2.01% Plast= 5.83%
+    sim_top5_diff_boiler    | ev_min=17.52% ev_mean=17.52% | P1=13.09% Plast= 2.93%
+    sim_top5_diff_xhead     | ev_min=22.65% ev_mean=22.65% | P1=16.35% Plast= 2.01%
+    sim_top5_ex64_alltxt    | ev_min=12.01% ev_mean=12.01% | P1= 3.83% Plast= 4.96%
+    sim_top5_ex64_tail32    | ev_min= 9.11% ev_mean= 9.11% | P1= 3.05% Plast= 5.89%
+    sim_top5_ex64_last1     | ev_min= 9.61% ev_mean= 9.61% | P1= 3.09% Plast= 9.07%
+
+  rec=516 ep=[9, 10] suffix=84 old_qb_len=62
+    raw_q_old64             | ev_min= 5.48% ev_mean= 6.22% | P1=19.68% Plast=29.81%
+    raw_q_quest             | ev_min= 5.69% ev_mean= 7.26% | P1=19.90% Plast=25.42%
+    raw_q_alltxt            | ev_min= 5.79% ev_mean= 6.11% | P1=18.49% Plast=31.21%
+    raw_q_tail32            | ev_min= 5.98% ev_mean= 7.63% | P1=19.03% Plast=24.44%
+    raw_q_last1             | ev_min= 6.79% ev_mean= 9.15% | P1=16.49% Plast=21.75%
+    z_within_quest          | ev_min= 9.39% ev_mean=10.05% | P1= 8.50% Plast= 9.91%
+    diff_quest_boiler_cov   | ev_min= 6.95% ev_mean=12.62% | P1=12.21% Plast= 2.21%
+    diff_alltxt_vis_cov     | ev_min= 3.18% ev_mean= 7.09% | P1=10.30% Plast= 1.63%
+    sim_top5_ex16_quest     | ev_min= 7.53% ev_mean=10.72% | P1= 3.02% Plast= 6.87%
+    sim_top5_ex64_quest     | ev_min= 8.42% ev_mean=11.56% | P1= 3.06% Plast= 6.46%
+    sim_top5_zex16_quest    | ev_min= 6.69% ev_mean= 9.25% | P1= 2.58% Plast=13.03%
+    sim_top5_zex64_quest    | ev_min= 6.74% ev_mean= 9.78% | P1= 2.51% Plast=10.79%
+    sim_top5_extrim_quest   | ev_min= 8.35% ev_mean=11.52% | P1= 3.10% Plast= 6.42%
+    sim_top5_ex64_xhead     | ev_min= 6.39% ev_mean=12.40% | P1= 2.01% Plast= 4.30%
+    sim_top5_zex64_xhead    | ev_min= 5.38% ev_mean= 8.53% | P1= 2.01% Plast= 9.88%
+    sim_top5_diff_boiler    | ev_min= 5.97% ev_mean=13.08% | P1=12.55% Plast= 2.82%
+    sim_top5_diff_xhead     | ev_min= 3.12% ev_mean=17.25% | P1=14.37% Plast= 2.01%
+    sim_top5_ex64_alltxt    | ev_min=11.03% ev_mean=11.74% | P1= 3.71% Plast= 5.16%
+    sim_top5_ex64_tail32    | ev_min= 8.11% ev_mean=10.94% | P1= 3.26% Plast= 7.15%
+    sim_top5_ex64_last1     | ev_min= 6.99% ev_mean= 8.90% | P1= 4.16% Plast= 5.98%
+
+  rec=515 ep=[1, 2] suffix=63 old_qb_len=41
+    raw_q_old64             | ev_min= 6.85% ev_mean=14.87% | P1=22.89% Plast=30.86%
+    raw_q_quest             | ev_min= 9.84% ev_mean=20.29% | P1=30.73% Plast=25.23%
+    raw_q_alltxt            | ev_min= 6.65% ev_mean=13.23% | P1=19.81% Plast=31.90%
+    raw_q_tail32            | ev_min= 7.53% ev_mean=16.70% | P1=25.88% Plast=29.15%
+    raw_q_last1             | ev_min=10.86% ev_mean=19.96% | P1=29.06% Plast=23.71%
+    z_within_quest          | ev_min= 7.76% ev_mean= 8.01% | P1= 7.76% Plast= 9.77%
+    diff_quest_boiler_cov   | ev_min=16.20% ev_mean=25.90% | P1=35.59% Plast= 4.79%
+    diff_alltxt_vis_cov     | ev_min=12.66% ev_mean=16.53% | P1=12.66% Plast= 1.94%
+    sim_top5_ex16_quest     | ev_min= 2.44% ev_mean= 5.48% | P1= 2.44% Plast= 4.26%
+    sim_top5_ex64_quest     | ev_min= 2.57% ev_mean= 5.81% | P1= 2.57% Plast= 4.24%
+    sim_top5_zex16_quest    | ev_min= 2.51% ev_mean= 3.81% | P1= 2.51% Plast=10.38%
+    sim_top5_zex64_quest    | ev_min= 2.83% ev_mean= 4.15% | P1= 2.83% Plast= 8.79%
+    sim_top5_extrim_quest   | ev_min= 2.58% ev_mean= 5.74% | P1= 2.58% Plast= 4.20%
+    sim_top5_ex64_xhead     | ev_min= 2.01% ev_mean= 6.13% | P1= 2.01% Plast= 2.01%
+    sim_top5_zex64_xhead    | ev_min= 2.01% ev_mean= 4.29% | P1= 2.01% Plast= 6.97%
+    sim_top5_diff_boiler    | ev_min=18.62% ev_mean=23.55% | P1=28.49% Plast= 5.29%
+    sim_top5_diff_xhead     | ev_min=21.23% ev_mean=27.52% | P1=33.80% Plast= 3.51%
+    sim_top5_ex64_alltxt    | ev_min= 3.76% ev_mean= 6.21% | P1= 3.76% Plast= 4.07%
+    sim_top5_ex64_tail32    | ev_min= 3.02% ev_mean= 6.13% | P1= 3.02% Plast= 4.21%
+    sim_top5_ex64_last1     | ev_min= 3.38% ev_mean= 7.15% | P1= 3.38% Plast= 4.70%
+
+=== Doc: camry_ebrochure.pdf ===
+
+  rec=485 ep=[10, 11] suffix=68 old_qb_len=50
+    raw_q_old64             | ev_min= 3.79% ev_mean= 4.08% | P1=15.60% Plast=39.13%
+    raw_q_quest             | ev_min= 4.64% ev_mean= 5.04% | P1=18.70% Plast=28.53%
+    raw_q_alltxt            | ev_min= 3.51% ev_mean= 3.94% | P1=15.81% Plast=41.22%
+    raw_q_tail32            | ev_min= 4.19% ev_mean= 4.28% | P1=16.91% Plast=34.37%
+    raw_q_last1             | ev_min= 5.46% ev_mean= 6.42% | P1=15.63% Plast=23.21%
+    z_within_quest          | ev_min=11.10% ev_mean=11.20% | P1= 6.87% Plast=10.29%
+    diff_quest_boiler_cov   | ev_min= 6.39% ev_mean=11.84% | P1=12.63% Plast= 0.97%
+    diff_alltxt_vis_cov     | ev_min= 4.46% ev_mean= 5.38% | P1= 8.68% Plast= 2.03%
+    sim_top5_ex16_quest     | ev_min=13.62% ev_mean=15.17% | P1= 5.63% Plast= 6.02%
+    sim_top5_ex64_quest     | ev_min=11.82% ev_mean=13.42% | P1= 6.03% Plast= 5.97%
+    sim_top5_zex16_quest    | ev_min=23.71% ev_mean=23.94% | P1= 3.97% Plast= 8.53%
+    sim_top5_zex64_quest    | ev_min=24.59% ev_mean=24.82% | P1= 4.23% Plast= 8.51%
+    sim_top5_extrim_quest   | ev_min=12.75% ev_mean=14.19% | P1= 6.06% Plast= 5.93%
+    sim_top5_ex64_xhead     | ev_min=12.12% ev_mean=14.01% | P1= 7.08% Plast= 4.35%
+    sim_top5_zex64_xhead    | ev_min=29.08% ev_mean=29.25% | P1= 4.35% Plast=10.59%
+    sim_top5_diff_boiler    | ev_min=11.86% ev_mean=13.85% | P1=10.58% Plast= 2.35%
+    sim_top5_diff_xhead     | ev_min= 9.06% ev_mean=17.10% | P1= 6.28% Plast= 1.99%
+    sim_top5_ex64_alltxt    | ev_min= 6.16% ev_mean= 8.22% | P1= 6.03% Plast= 4.68%
+    sim_top5_ex64_tail32    | ev_min=10.46% ev_mean=10.81% | P1= 5.88% Plast= 5.23%
+    sim_top5_ex64_last1     | ev_min=12.32% ev_mean=14.51% | P1= 5.93% Plast= 7.46%
+
+  rec=480 ep=[1] suffix=61 old_qb_len=43
+    raw_q_old64             | ev_min=16.88% ev_mean=16.88% | P1=16.88% Plast=40.96%
+    raw_q_quest             | ev_min=24.78% ev_mean=24.78% | P1=24.78% Plast=28.80%
+    raw_q_alltxt            | ev_min=16.74% ev_mean=16.74% | P1=16.74% Plast=42.66%
+    raw_q_tail32            | ev_min=18.04% ev_mean=18.04% | P1=18.04% Plast=39.21%
+    raw_q_last1             | ev_min=25.36% ev_mean=25.36% | P1=25.36% Plast=21.60%
+    z_within_quest          | ev_min= 7.53% ev_mean= 7.53% | P1= 7.53% Plast=10.65%
+    diff_quest_boiler_cov   | ev_min=16.68% ev_mean=16.68% | P1=16.68% Plast= 0.95%
+    diff_alltxt_vis_cov     | ev_min= 9.86% ev_mean= 9.86% | P1= 9.86% Plast= 2.03%
+    sim_top5_ex16_quest     | ev_min= 5.59% ev_mean= 5.59% | P1= 5.59% Plast= 7.08%
+    sim_top5_ex64_quest     | ev_min= 5.71% ev_mean= 5.71% | P1= 5.71% Plast= 7.77%
+    sim_top5_zex16_quest    | ev_min= 4.61% ev_mean= 4.61% | P1= 4.61% Plast= 9.34%
+    sim_top5_zex64_quest    | ev_min= 3.87% ev_mean= 3.87% | P1= 3.87% Plast=10.15%
+    sim_top5_extrim_quest   | ev_min= 5.82% ev_mean= 5.82% | P1= 5.82% Plast= 7.73%
+    sim_top5_ex64_xhead     | ev_min= 5.53% ev_mean= 5.53% | P1= 5.53% Plast= 4.35%
+    sim_top5_zex64_xhead    | ev_min= 3.17% ev_mean= 3.17% | P1= 3.17% Plast=10.13%
+    sim_top5_diff_boiler    | ev_min=15.31% ev_mean=15.31% | P1=15.31% Plast= 2.51%
+    sim_top5_diff_xhead     | ev_min=18.50% ev_mean=18.50% | P1=18.50% Plast= 1.99%
+    sim_top5_ex64_alltxt    | ev_min= 5.80% ev_mean= 5.80% | P1= 5.80% Plast= 4.59%
+    sim_top5_ex64_tail32    | ev_min= 5.83% ev_mean= 5.83% | P1= 5.83% Plast= 5.22%
+    sim_top5_ex64_last1     | ev_min= 5.66% ev_mean= 5.66% | P1= 5.66% Plast= 9.42%
+
+=== Doc: c31e6580d0175ab3f9d99d1ff0bfa000.pdf ===
+
+  rec=823 ep=[6, 7] suffix=63 old_qb_len=53
+    raw_q_old64             | ev_min= 5.95% ev_mean= 5.97% | P1=16.58% Plast=25.74%
+    raw_q_quest             | ev_min= 6.25% ev_mean= 9.01% | P1=13.42% Plast=25.13%
+    raw_q_alltxt            | ev_min= 5.70% ev_mean= 5.73% | P1=15.94% Plast=26.52%
+    raw_q_tail32            | ev_min= 5.95% ev_mean= 6.53% | P1=15.29% Plast=25.39%
+    raw_q_last1             | ev_min= 7.05% ev_mean=12.23% | P1=16.04% Plast=18.93%
+    z_within_quest          | ev_min= 9.41% ev_mean=10.69% | P1= 8.92% Plast=11.30%
+    diff_quest_boiler_cov   | ev_min=10.04% ev_mean=16.74% | P1= 4.19% Plast= 6.96%
+    diff_alltxt_vis_cov     | ev_min= 6.94% ev_mean= 8.53% | P1=20.58% Plast= 0.76%
+    sim_top5_ex16_quest     | ev_min= 6.05% ev_mean=12.84% | P1= 4.07% Plast=10.03%
+    sim_top5_ex64_quest     | ev_min= 6.46% ev_mean=13.63% | P1= 3.73% Plast=10.65%
+    sim_top5_zex16_quest    | ev_min= 5.99% ev_mean= 8.49% | P1= 8.19% Plast=15.22%
+    sim_top5_zex64_quest    | ev_min= 6.36% ev_mean=10.82% | P1= 6.18% Plast=17.14%
+    sim_top5_extrim_quest   | ev_min= 7.00% ev_mean=13.66% | P1= 4.11% Plast=10.16%
+    sim_top5_ex64_xhead     | ev_min= 3.98% ev_mean=14.19% | P1= 2.03% Plast= 8.89%
+    sim_top5_zex64_xhead    | ev_min= 4.18% ev_mean=10.76% | P1= 2.03% Plast=23.58%
+    sim_top5_diff_boiler    | ev_min=15.52% ev_mean=17.76% | P1= 4.14% Plast= 6.37%
+    sim_top5_diff_xhead     | ev_min=15.34% ev_mean=19.46% | P1= 2.03% Plast= 3.01%
+    sim_top5_ex64_alltxt    | ev_min= 7.57% ev_mean=12.72% | P1= 3.57% Plast=17.99%
+    sim_top5_ex64_tail32    | ev_min= 8.11% ev_mean=13.75% | P1= 3.40% Plast=16.49%
+    sim_top5_ex64_last1     | ev_min= 9.45% ev_mean=14.58% | P1= 4.19% Plast= 9.75%

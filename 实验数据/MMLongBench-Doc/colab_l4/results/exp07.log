@@ -1,0 +1,57 @@
+/usr/local/lib/python3.13/dist-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+============================================================================
+Experiment 4: Preallocated StaticKV 64K Unlock + P-question v2 (Floor-Guarded)
+============================================================================
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:   0%|          | 1/729 [00:00<02:02,  5.96it/s]Loading weights:   0%|          | 2/729 [00:00<02:47,  4.33it/s]Loading weights:   1%|          | 6/729 [00:00<00:52, 13.76it/s]Loading weights:   2%|▏         | 18/729 [00:00<00:17, 41.09it/s]Loading weights:   4%|▍         | 30/729 [00:00<00:11, 59.73it/s]Loading weights:   6%|▌         | 42/729 [00:00<00:09, 72.87it/s]Loading weights:   7%|▋         | 54/729 [00:01<00:08, 81.86it/s]Loading weights:   9%|▉         | 66/729 [00:01<00:07, 88.08it/s]Loading weights:  11%|█         | 78/729 [00:01<00:07, 92.50it/s]Loading weights:  12%|█▏        | 90/729 [00:01<00:06, 95.48it/s]Loading weights:  14%|█▍        | 102/729 [00:01<00:06, 97.19it/s]Loading weights:  16%|█▌        | 114/729 [00:01<00:06, 98.27it/s]Loading weights:  17%|█▋        | 126/729 [00:01<00:06, 99.79it/s]Loading weights:  19%|█▉        | 138/729 [00:01<00:05, 100.55it/s]Loading weights:  21%|██        | 150/729 [00:01<00:05, 101.10it/s]Loading weights:  22%|██▏       | 162/729 [00:02<00:05, 101.44it/s]Loading weights:  24%|██▍       | 174/729 [00:02<00:05, 100.95it/s]Loading weights:  26%|██▌       | 186/729 [00:02<00:05, 101.10it/s]Loading weights:  27%|██▋       | 197/729 [00:02<00:05, 98.56it/s] Loading weights:  29%|██▉       | 210/729 [00:02<00:05, 102.07it/s]Loading weights:  30%|███       | 222/729 [00:02<00:05, 101.31it/s]Loading weights:  32%|███▏      | 234/729 [00:02<00:04, 101.23it/s]Loading weights:  34%|███▎      | 246/729 [00:02<00:04, 101.51it/s]Loading weights:  35%|███▌      | 258/729 [00:03<00:04, 101.79it/s]Loading weights:  37%|███▋      | 270/729 [00:03<00:04, 101.72it/s]Loading weights:  39%|███▊      | 282/729 [00:03<00:04, 101.78it/s]Loading weights:  40%|████      | 294/729 [00:03<00:04, 102.21it/s]Loading weights:  42%|████▏     | 306/729 [00:03<00:04, 102.50it/s]Loading weights:  44%|████▎     | 318/729 [00:03<00:04, 102.45it/s]Loading weights:  45%|████▌     | 330/729 [00:03<00:03, 102.48it/s]Loading weights:  59%|█████▉    | 433/729 [00:03<00:00, 350.01it/s]Loading weights:  75%|███████▍  | 546/729 [00:03<00:00, 564.50it/s]Loading weights:  90%|████████▉ | 655/729 [00:04<00:00, 712.94it/s]Loading weights: 100%|██████████| 729/729 [00:04<00:00, 177.60it/s]
+
+[Part A] Preallocated StaticKV + CPU-staged embeds: Testing 45.5K & 62.1K on L4...
+[W1201 07:54:58.332763480 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 249561088 bytes (free: 198311936, total: 23659151360).
+[W1201 07:55:10.680939296 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 327155712 bytes (free: 236060672, total: 23659151360).
+  [UNLOCKED!] san-francisco-11-contents.pd 40p @150dpi | seq= 45469 | prefill= 48.0s | peak=18.81 GiB | post=17.88 GiB | pred='The main topic is a guidebook for San Francisco, providing inform'
+[W1201 07:55:54.664737851 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 220200960 bytes (free: 168951808, total: 23659151360).
+[W1201 07:56:03.882782123 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 293601280 bytes (free: 278003712, total: 23659151360).
+[W1201 07:56:12.667539301 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 352321536 bytes (free: 263323648, total: 23659151360).
+[W1201 07:56:19.072623895 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 396361728 bytes (free: 139591680, total: 23659151360).
+[W1201 07:56:27.196955321 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 440401920 bytes (free: 233963520, total: 23659151360).
+  [UNLOCKED!] reportq32015-151009093138-lv 34p @150dpi | seq= 62139 | prefill= 74.5s | peak=20.02 GiB | post=18.78 GiB | pred='The image does not provide a global average rate for iOS 9 adopti'
+
+[Part B] Tight-Budget (90% sparsity, keep=10%) Floor-Guarded alpha Sweep @ 150 DPI...
+
+--- rec=293 (multi) 2303.05039v2 @150dpi ep=[4, 5] | GOLD='Orange' ---
+  [dense      ] sp=  0.0% | min_pg= -1.0% | mean_pg= -1.0% | peak=17.38GiB | pred='The color of the personality vector in the soft-labeled pers'
+  [g_pool_90  ] sp= 89.3% | min_pg=  6.8% | mean_pg= 10.2% | peak=17.56GiB | pred='Not answerable.'
+  [p_v2_a50_90] sp= 89.3% | min_pg=  8.0% | mean_pg= 10.6% | peak=17.56GiB | pred='Not answerable.'
+  [uniform_90 ] sp= 89.3% | min_pg= 10.0% | mean_pg= 10.0% | peak=17.56GiB | pred='The document does not provide the specific color of the pers'
+
+--- rec=294 (multi) 2303.05039v2 @150dpi ep=[5, 6] | GOLD="['71.02', '75.38']" ---
+  [dense      ] sp=  0.0% | min_pg= -1.0% | mean_pg= -1.0% | peak=17.38GiB | pred='["62.28", "63.07", "67.81", "71.02", "72.90", "75.06", "75.3'
+  [g_pool_90  ] sp= 89.3% | min_pg=  6.8% | mean_pg=  8.0% | peak=17.56GiB | pred='["62.28", "63.07", "71.02", "72.90", "75.06"]'
+  [p_v2_a50_90] sp= 89.3% | min_pg=  7.6% | mean_pg=  8.5% | peak=17.56GiB | pred='["62.28", "63.07", "71.02", "72.90", "75.06"]'
+  [uniform_90 ] sp= 89.3% | min_pg= 10.0% | mean_pg= 10.0% | peak=17.56GiB | pred='Not answerable.'
+
+--- rec=295 (multi) 2303.05039v2 @150dpi ep=[6, 8] | GOLD='0.833' ---
+  [dense      ] sp=  0.0% | min_pg= -1.0% | mean_pg= -1.0% | peak=17.38GiB | pred='The highest hit rate number in the dataset for the personali'
+  [g_pool_90  ] sp= 89.3% | min_pg=  6.9% | mean_pg= 11.4% | peak=17.56GiB | pred='The highest hit rate number in the dataset for the personali'
+  [p_v2_a50_90] sp= 89.3% | min_pg=  7.9% | mean_pg= 11.4% | peak=17.56GiB | pred='The highest hit rate number in the dataset for the personali'
+  [uniform_90 ] sp= 89.3% | min_pg= 10.0% | mean_pg= 10.0% | peak=17.56GiB | pred='The highest hit rate number in the dataset for the personali'
+
+--- rec=296 (multi) 2303.05039v2 @150dpi ep=[5, 8] | GOLD='H@10' ---
+  [dense      ] sp=  0.0% | min_pg= -1.0% | mean_pg= -1.0% | peak=17.38GiB | pred='Not answerable.'
+  [g_pool_90  ] sp= 89.3% | min_pg=  6.5% | mean_pg= 10.3% | peak=17.56GiB | pred='Not answerable.'
+  [p_v2_a50_90] sp= 89.3% | min_pg=  7.3% | mean_pg= 10.4% | peak=17.56GiB | pred='Not answerable.'
+  [uniform_90 ] sp= 89.3% | min_pg= 10.0% | mean_pg= 10.0% | peak=17.56GiB | pred='Not answerable.'
+
+--- rec=289 (single) 2303.05039v2 @150dpi ep=[4] | GOLD='8980' ---
+  [dense      ] sp=  0.0% | min_pg= -1.0% | mean_pg= -1.0% | peak=17.38GiB | pred='3'
+  [g_pool_90  ] sp= 89.3% | min_pg=  9.7% | mean_pg=  9.7% | peak=17.56GiB | pred='3'
+  [p_v2_a50_90] sp= 89.3% | min_pg=  9.6% | mean_pg=  9.6% | peak=17.56GiB | pred='3'
+  [uniform_90 ] sp= 89.3% | min_pg= 10.0% | mean_pg= 10.0% | peak=17.56GiB | pred='3'
+
+--- rec=291 (single) 2303.05039v2 @150dpi ep=[4] | GOLD='466.43' ---
+  [dense      ] sp=  0.0% | min_pg= -1.0% | mean_pg= -1.0% | peak=17.38GiB | pred='990.48'
+  [g_pool_90  ] sp= 89.3% | min_pg= 12.6% | mean_pg= 12.6% | peak=17.56GiB | pred='51.01'
+  [p_v2_a50_90] sp= 89.3% | min_pg= 12.3% | mean_pg= 12.3% | peak=17.56GiB | pred='51.01'
+  [uniform_90 ] sp= 89.3% | min_pg= 10.0% | mean_pg= 10.0% | peak=17.56GiB | pred='51.01'
+
+ALL DONE! Saved Experiment 4 report to /content/pdf_sparse_exp/l4_exp04_static64k_pquestv2.json

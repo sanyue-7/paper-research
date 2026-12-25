@@ -1,0 +1,2 @@
+# Keep Colab L4 experiment run logs tracked despite root LaTeX `*.log` ignore rule.
+!results/*.log

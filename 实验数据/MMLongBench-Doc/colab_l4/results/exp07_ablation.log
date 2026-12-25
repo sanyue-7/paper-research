@@ -1,0 +1,85 @@
+/usr/local/lib/python3.13/dist-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+================================================================================
+Experiment 7b: P-question v3 Diagnostic Ablation (11 Qs x 3 v3 Arms)
+================================================================================
+GPU: NVIDIA L4 (22.03 GiB)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  20%|██        | 1/5 [00:28<01:53, 28.27s/it]Fetching 5 files:  40%|████      | 2/5 [00:47<01:08, 22.70s/it]Fetching 5 files: 100%|██████████| 5/5 [00:47<00:00,  9.42s/it]
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:   0%|          | 1/729 [00:00<05:19,  2.28it/s]Loading weights:   1%|          | 6/729 [00:00<00:52, 13.90it/s]Loading weights:   2%|▏         | 18/729 [00:00<00:17, 39.50it/s]Loading weights:   4%|▍         | 30/729 [00:00<00:12, 57.80it/s]Loading weights:   6%|▌         | 42/729 [00:00<00:09, 71.06it/s]Loading weights:   7%|▋         | 53/729 [00:01<00:08, 77.76it/s]Loading weights:   9%|▉         | 66/729 [00:01<00:07, 87.70it/s]Loading weights:  11%|█         | 78/729 [00:01<00:07, 92.08it/s]Loading weights:  12%|█▏        | 90/729 [00:01<00:06, 95.12it/s]Loading weights:  14%|█▍        | 102/729 [00:01<00:06, 97.19it/s]Loading weights:  16%|█▌        | 114/729 [00:01<00:06, 98.69it/s]Loading weights:  17%|█▋        | 126/729 [00:01<00:06, 99.60it/s]Loading weights:  19%|█▉        | 137/729 [00:01<00:06, 97.86it/s]Loading weights:  21%|██        | 150/729 [00:01<00:05, 101.75it/s]Loading weights:  22%|██▏       | 162/729 [00:02<00:05, 101.83it/s]Loading weights:  24%|██▍       | 174/729 [00:02<00:05, 101.42it/s]Loading weights:  26%|██▌       | 186/729 [00:02<00:05, 101.64it/s]Loading weights:  27%|██▋       | 198/729 [00:02<00:05, 101.41it/s]Loading weights:  29%|██▉       | 210/729 [00:02<00:05, 101.46it/s]Loading weights:  30%|███       | 222/729 [00:02<00:05, 101.09it/s]Loading weights:  32%|███▏      | 234/729 [00:02<00:04, 101.01it/s]Loading weights:  34%|███▎      | 246/729 [00:02<00:04, 101.35it/s]Loading weights:  35%|███▌      | 258/729 [00:03<00:04, 101.72it/s]Loading weights:  37%|███▋      | 270/729 [00:03<00:04, 101.74it/s]Loading weights:  39%|███▊      | 282/729 [00:03<00:04, 102.16it/s]Loading weights:  40%|████      | 294/729 [00:03<00:04, 102.27it/s]Loading weights:  42%|████▏     | 305/729 [00:03<00:04, 99.74it/s] Loading weights:  44%|████▎     | 318/729 [00:03<00:03, 103.02it/s]Loading weights:  45%|████▌     | 330/729 [00:03<00:03, 102.22it/s]Loading weights:  59%|█████▉    | 433/729 [00:03<00:00, 348.72it/s]Loading weights:  75%|███████▌  | 549/729 [00:03<00:00, 569.97it/s]Loading weights:  91%|█████████ | 663/729 [00:04<00:00, 730.38it/s]Loading weights: 100%|██████████| 729/729 [00:04<00:00, 177.83it/s]
+
+================ [1/5] 8dfc21ec151fb9d3578fc32d5c4e5df9.pdf ================
+  Rendered 18p @120dpi | ViT cached (30456, 3584) in 12.8s
+
+  --- rec=507 (single, Str) ep=[8] seq=30571 | GOLD='Little Rock' ---
+    [v3_pa_bal   ] score=0.00 | min= 4.38% | SNR=0.42x | sp=89.43% | t=78.5+0.7s | pred='Not answerable.'
+    [v3_pa_deb   ] score=1.00 | min= 4.91% | SNR=0.47x | sp=89.43% | t=78.7+2.3s | pred='The geographic market name for EPS Code AR01 is Little Roc'
+    [v3_diff_b60 ] score=1.00 | min=15.01% | SNR=1.52x | sp=89.43% | t=78.0+2.3s | pred='The geographic market name for EPS Code AR01 is Little Roc'
+
+  --- rec=515 (multi, Int) ep=[1, 2] seq=30569 | GOLD='5' ---
+    [v3_pa_bal   ] score=0.00 | min= 6.63% | SNR=1.40x | sp=89.43% | t=78.8+2.2s | pred='There are 4 recorded videos in the Recorded Demonstration '
+    [v3_pa_deb   ] score=0.00 | min= 3.75% | SNR=0.69x | sp=89.43% | t=79.1+2.2s | pred='There are 4 recorded videos in the Recorded Demonstration '
+    [v3_diff_b60 ] score=0.00 | min=16.38% | SNR=2.43x | sp=89.43% | t=78.7+2.2s | pred='There are 4 recorded videos in the Recorded Demonstration '
+
+  --- rec=516 (multi, Str) ep=[9, 10] seq=30590 | GOLD='No' ---
+    [v3_pa_bal   ] score=0.00 | min= 4.33% | SNR=0.63x | sp=89.43% | t=79.4+0.2s | pred='yes'
+    [v3_pa_deb   ] score=1.00 | min= 5.25% | SNR=0.84x | sp=89.43% | t=79.2+0.2s | pred='No'
+    [v3_diff_b60 ] score=0.00 | min= 4.31% | SNR=0.86x | sp=89.43% | t=78.7+0.2s | pred='yes'
+
+================ [2/5] camry_ebrochure.pdf ================
+  Rendered 26p @96dpi | ViT cached (28652, 3584) in 11.5s
+
+  --- rec=485 (multi, List) ep=[10, 11] seq=28786 | GOLD="['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']" ---
+    [v3_pa_bal   ] score=0.50 | min=10.32% | SNR=1.19x | sp=89.40% | t=86.3+4.5s | pred='The models of cars introduced on pages 10 and 11 are the C'
+    [v3_pa_deb   ] score=0.00 | min=15.40% | SNR=1.71x | sp=89.40% | t=85.2+5.8s | pred='The models of cars introduced on pages 10 and 11 are the 2'
+    [v3_diff_b60 ] score=0.00 | min=11.83% | SNR=1.49x | sp=89.40% | t=85.7+3.7s | pred='The models of cars introduced on pages 10 and 11 are the C'
+
+  --- rec=480 (single, Str) ep=[1] seq=28779 | GOLD='red' ---
+    [v3_pa_bal   ] score=1.00 | min=15.53% | SNR=1.56x | sp=89.40% | t=86.0+1.3s | pred='The car on the cover is red.'
+    [v3_pa_deb   ] score=1.00 | min= 9.44% | SNR=0.93x | sp=89.40% | t=85.4+1.3s | pred='The car on the cover is red.'
+    [v3_diff_b60 ] score=1.00 | min=20.85% | SNR=2.14x | sp=89.40% | t=86.2+1.3s | pred='The car on the cover is red.'
+
+================ [3/5] c31e6580d0175ab3f9d99d1ff0bfa000.pdf ================
+  Rendered 20p @120dpi | ViT cached (27520, 3584) in 9.9s
+
+  --- rec=823 (multi, List) ep=[6, 7] seq=27637 | GOLD="['Microsoft Office OneNote', 'SOAPWare']" ---
+    [v3_pa_bal   ] score=0.50 | min= 5.99% | SNR=0.81x | sp=89.37% | t=73.0+6.1s | pred='The slide displays the following application software inte'
+    [v3_pa_deb   ] score=0.00 | min= 3.76% | SNR=0.71x | sp=89.37% | t=73.1+4.9s | pred='The slide does not display any specific application softwa'
+    [v3_diff_b60 ] score=0.50 | min=11.60% | SNR=1.41x | sp=89.37% | t=72.8+6.1s | pred='The application software interfaces displayed in the slide'
+
+  --- rec=824 (multi, Str) ep=[7, 11] seq=27645 | GOLD='Electronic Medical Records' ---
+    [v3_pa_bal   ] score=0.00 | min= 8.11% | SNR=1.27x | sp=89.37% | t=72.5+2.4s | pred='The most important application shown with an interface exa'
+    [v3_pa_deb   ] score=0.00 | min= 8.02% | SNR=1.22x | sp=89.37% | t=73.0+3.5s | pred='The most important application shown with an example inter'
+    [v3_diff_b60 ] score=0.00 | min= 9.81% | SNR=1.71x | sp=89.37% | t=72.5+2.8s | pred='The most important application shown with an example inter'
+
+  --- rec=825 (single, Int) ep=[20] seq=27643 | GOLD='1' ---
+    [v3_pa_bal   ] score=0.00 | min=24.56% | SNR=2.61x | sp=89.37% | t=72.5+0.2s | pred='2'
+    [v3_pa_deb   ] score=0.00 | min=21.80% | SNR=2.28x | sp=89.37% | t=73.0+1.9s | pred='There are 2 slides that include more than one figure.'
+    [v3_diff_b60 ] score=0.00 | min=19.60% | SNR=2.03x | sp=89.37% | t=72.6+0.2s | pred='2'
+
+================ [4/5] germanwingsdigitalcrisisanalysis-150403064828-conversion-gate01_95.pdf ================
+  Rendered 23p @120dpi | ViT cached (27508, 3584) in 9.9s
+
+  --- rec=730 (multi, List) ep=[7, 8] seq=27645 | GOLD="['yellow', 'black and white']" ---
+    [v3_pa_bal   ] score=0.50 | min= 3.24% | SNR=0.60x | sp=89.37% | t=77.8+5.2s | pred='The Lufthansa logo within the first 90 minutes is black an'
+    [v3_pa_deb   ] score=0.00 | min= 4.82% | SNR=0.65x | sp=89.37% | t=77.9+6.0s | pred='The Lufthansa logo within the first 90 minutes is not spec'
+    [v3_diff_b60 ] score=0.50 | min= 8.29% | SNR=1.21x | sp=89.37% | t=77.7+5.4s | pred='The Lufthansa logo within the first 90 minutes is black an'
+
+  --- rec=726 (single, Int) ep=[16] seq=27636 | GOLD='12' ---
+    [v3_pa_bal   ] score=1.00 | min=17.57% | SNR=1.79x | sp=89.37% | t=78.0+0.3s | pred='12'
+    [v3_pa_deb   ] score=1.00 | min=10.05% | SNR=0.99x | sp=89.37% | t=78.4+7.2s | pred='According to the information provided in the document, Ger'
+    [v3_diff_b60 ] score=1.00 | min=18.58% | SNR=1.90x | sp=89.37% | t=77.8+2.4s | pred='Germanwings has 12 more tweets than Lufthansa.'
+
+================ [5/5] STEPBACK.pdf ================
+  Rendered 36p @72dpi | ViT cached (22176, 3584) in 10.2s
+
+  --- rec=454 (single, Float) ep=[5] seq=22333 | GOLD='73.2% ' ---
+    [v3_pa_bal   ] score=1.00 | min=18.28% | SNR=1.83x | sp=89.22% | t=76.8+3.5s | pred='PaLM-2L + Step-Back achieved a score of 73.2% in MMLU Phys'
+    [v3_pa_deb   ] score=1.00 | min= 8.27% | SNR=0.81x | sp=89.22% | t=76.8+3.5s | pred='PaLM-2L + Step-Back achieved a score of 73.2% in MMLU Phys'
+    [v3_diff_b60 ] score=1.00 | min=19.73% | SNR=1.98x | sp=89.22% | t=76.6+3.5s | pred='PaLM-2L + Step-Back achieved a score of 73.2% in MMLU Phys'
+
+================================================================================
+ABLATION DONE in 46.7 min! Total: 11
+  v3_pa_bal     | ALL= 40.9% | MULTI= 25.0% | SINGLE= 60.0% | mean_ev_min=10.81%
+  v3_pa_deb     | ALL= 45.5% | MULTI= 16.7% | SINGLE= 80.0% | mean_ev_min= 8.68%
+  v3_diff_b60   | ALL= 45.5% | MULTI= 16.7% | SINGLE= 80.0% | mean_ev_min=14.18%
