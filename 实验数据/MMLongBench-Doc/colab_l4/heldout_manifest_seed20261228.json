@@ -1,0 +1,666 @@
+{
+  "protocol": "E1_PREANALYSIS_PROTOCOL.md (2026-12-28)",
+  "seed": 20261228,
+  "n_docs": 30,
+  "n_questions": 142,
+  "counts": {
+    "multi": 55,
+    "single": 59,
+    "unans": 28
+  },
+  "dev_docs_excluded": [
+    "8dfc21ec151fb9d3578fc32d5c4e5df9.pdf",
+    "STEPBACK.pdf",
+    "c31e6580d0175ab3f9d99d1ff0bfa000.pdf",
+    "camry_ebrochure.pdf",
+    "f8d3a162ab9507e021d83dd109118b60.pdf",
+    "germanwingsdigitalcrisisanalysis-150403064828-conversion-gate01_95.pdf",
+    "q1-2023-bilibili-inc-investor-presentation.pdf"
+  ],
+  "docs": [
+    {
+      "doc_id": "afe620b9beac86c1027b96d31d396407.pdf",
+      "doc_type": "Financial report",
+      "n_pages": 20,
+      "has_page_labels": false,
+      "est_dpi": 96,
+      "est_vis_tokens": 22440,
+      "question_ids": [
+        378,
+        380,
+        373,
+        375,
+        365
+      ],
+      "kinds": {
+        "378": "multi",
+        "380": "multi",
+        "373": "single",
+        "375": "single",
+        "365": "unans"
+      }
+    },
+    {
+      "doc_id": "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+      "doc_type": "Administration/Industry file",
+      "n_pages": 16,
+      "has_page_labels": false,
+      "est_dpi": 120,
+      "est_vis_tokens": 31232,
+      "question_ids": [
+        235,
+        232,
+        236,
+        233
+      ],
+      "kinds": {
+        "235": "multi",
+        "232": "single",
+        "236": "single",
+        "233": "unans"
+      }
+    },
+    {
+      "doc_id": "amb-siteaudits-ds15-150204174043-conversion-gate01_95.pdf",
+      "doc_type": "Tutorial/Workshop",
+      "n_pages": 41,
+      "has_page_labels": false,
+      "est_dpi": 72,
+      "est_vis_tokens": 23329,
+      "question_ids": [
+        534,
+        535,
+        537,
+        532
+      ],
+      "kinds": {
+        "534": "multi",
+        "535": "single",
+        "537": "single",
+        "532": "unans"
+      }
+    },
+    {
+      "doc_id": "ISEP_student_handbook_2020.pdf",
+      "doc_type": "Brochure",
+      "n_pages": 24,
+      "has_page_labels": false,
+      "est_dpi": 96,
+      "est_vis_tokens": 26928,
+      "question_ids": [
+        679,
+        680,
+        676,
+        681,
+        678
+      ],
+      "kinds": {
+        "679": "multi",
+        "680": "multi",
+        "676": "single",
+        "681": "single",
+        "678": "unans"
+      }
+    },
+    {
+      "doc_id": "san-francisco-11-contents.pdf",
+      "doc_type": "Guidebook",
+      "n_pages": 40,
+      "has_page_labels": true,
+      "est_dpi": 120,
+      "est_vis_tokens": 32280,
+      "question_ids": [
+        784,
+        788,
+        787,
+        790,
+        791
+      ],
+      "kinds": {
+        "784": "multi",
+        "788": "multi",
+        "787": "single",
+        "790": "single",
+        "791": "unans"
+      }
+    },
+    {
+      "doc_id": "2305.13186v3.pdf",
+      "doc_type": "Academic paper",
+      "n_pages": 27,
+      "has_page_labels": false,
+      "est_dpi": 96,
+      "est_vis_tokens": 30294,
+      "question_ids": [
+        303,
+        304,
+        297,
+        299,
+        301
+      ],
+      "kinds": {
+        "303": "multi",
+        "304": "multi",
+        "297": "single",
+        "299": "single",
+        "301": "unans"
+      }
+    },
+    {
+      "doc_id": "11-21-16-Updated-Post-Election-Release.pdf",
+      "doc_type": "Research report / Introduction",
+      "n_pages": 45,
+      "has_page_labels": false,
+      "est_dpi": 72,
+      "est_vis_tokens": 27810,
+      "question_ids": [
+        686,
+        688,
+        683,
+        689,
+        684
+      ],
+      "kinds": {
+        "686": "multi",
+        "688": "multi",
+        "683": "single",
+        "689": "single",
+        "684": "unans"
+      }
+    },
+    {
+      "doc_id": "f86d073b0d735ac873a65d906ba82758.pdf",
+      "doc_type": "Financial report",
+      "n_pages": 20,
+      "has_page_labels": false,
+      "est_dpi": 96,
+      "est_vis_tokens": 22440,
+      "question_ids": [
+        942,
+        944,
+        936,
+        938,
+        941
+      ],
+      "kinds": {
+        "942": "multi",
+        "944": "multi",
+        "936": "single",
+        "938": "single",
+        "941": "unans"
+      }
+    },
+    {
+      "doc_id": "3276a5b991c49cf5f9a4af0f7d6fce67.pdf",
+      "doc_type": "Administration/Industry file",
+      "n_pages": 16,
+      "has_page_labels": false,
+      "est_dpi": 96,
+      "est_vis_tokens": 21412,
+      "question_ids": [
+        598,
+        600,
+        593,
+        595,
+        596
+      ],
+      "kinds": {
+        "598": "multi",
+        "600": "multi",
+        "593": "single",
+        "595": "single",
+        "596": "unans"
+      }
+    },
+    {
+      "doc_id": "bigdatatrends-120723191058-phpapp02_95.pdf",
+      "doc_type": "Tutorial/Workshop",
+      "n_pages": 53,
+      "has_page_labels": false,
+      "est_dpi": 72,
+      "est_vis_tokens": 30157,
+      "question_ids": [
+        859,
+        861,
+        854,
+        856,
+        860
+      ],
+      "kinds": {
+        "859": "multi",
+        "861": "multi",
+        "854": "single",
+        "856": "single",
+        "860": "unans"
+      }
+    },
+    {
+      "doc_id": "NUS-Business-School-BBA-Brochure-2024.pdf",
+      "doc_type": "Brochure",
+      "n_pages": 24,
+      "has_page_labels": true,
+      "est_dpi": 120,
+      "est_vis_tokens": 32304,
+      "question_ids": [
+        992,
+        995,
+        990,
+        993,
+        991
+      ],
+      "kinds": {
+        "992": "multi",
+        "995": "multi",
+        "990": "single",
+        "993": "single",
+        "991": "unans"
+      }
+    },
+    {
+      "doc_id": "Macbook_air.pdf",
+      "doc_type": "Guidebook",
+      "n_pages": 76,
+      "has_page_labels": true,
+      "est_dpi": 96,
+      "est_vis_tokens": 22116,
+      "question_ids": [
+        202,
+        203,
+        201,
+        204,
+        205
+      ],
+      "kinds": {
+        "202": "multi",
+        "203": "multi",
+        "201": "single",
+        "204": "single",
+        "205": "unans"
+      }
+    },
+    {
+      "doc_id": "2312.09390v1.pdf",
+      "doc_type": "Academic paper",
+      "n_pages": 49,
+      "has_page_labels": false,
+      "est_dpi": 72,
+      "est_vis_tokens": 30282,
+      "question_ids": [
+        881,
+        884,
+        883,
+        886,
+        882
+      ],
+      "kinds": {
+        "881": "multi",
+        "884": "multi",
+        "883": "single",
+        "886": "single",
+        "882": "unans"
+      }
+    },
+    {
+      "doc_id": "caltraincapacitymountainview1-150701205750-lva1-app6891_95.pdf",
+      "doc_type": "Research report / Introduction",
+      "n_pages": 31,
+      "has_page_labels": false,
+      "est_dpi": 96,
+      "est_vis_tokens": 24149,
+      "question_ids": [
+        267,
+        265,
+        270,
+        266
+      ],
+      "kinds": {
+        "267": "multi",
+        "265": "single",
+        "270": "single",
+        "266": "unans"
+      }
+    },
+    {
+      "doc_id": "7c3f6204b3241f142f0f8eb8e1fefe7a.pdf",
+      "doc_type": "Administration/Industry file",
+      "n_pages": 15,
+      "has_page_labels": false,
+      "est_dpi": 120,
+      "est_vis_tokens": 29280,
+      "question_ids": [
+        701,
+        702,
+        699,
+        703,
+        698
+      ],
+      "kinds": {
+        "701": "multi",
+        "702": "multi",
+        "699": "single",
+        "703": "single",
+        "698": "unans"
+      }
+    },
+    {
+      "doc_id": "competitiveoutcomes-091006065143-phpapp01_95.pdf",
+      "doc_type": "Tutorial/Workshop",
+      "n_pages": 48,
+      "has_page_labels": false,
+      "est_dpi": 72,
+      "est_vis_tokens": 27312,
+      "question_ids": [
+        621,
+        624,
+        622,
+        623
+      ],
+      "kinds": {
+        "621": "multi",
+        "624": "multi",
+        "622": "single",
+        "623": "unans"
+      }
+    },
+    {
+      "doc_id": "NYU_graduate.pdf",
+      "doc_type": "Brochure",
+      "n_pages": 30,
+      "has_page_labels": true,
+      "est_dpi": 120,
+      "est_vis_tokens": 32460,
+      "question_ids": [
+        907,
+        910,
+        904,
+        909,
+        908
+      ],
+      "kinds": {
+        "907": "multi",
+        "910": "multi",
+        "904": "single",
+        "909": "single",
+        "908": "unans"
+      }
+    },
+    {
+      "doc_id": "User_Manual_1500S_Classic_EN.pdf",
+      "doc_type": "Guidebook",
+      "n_pages": 108,
+      "has_page_labels": false,
+      "est_dpi": 72,
+      "est_vis_tokens": 34236,
+      "question_ids": [
+        476,
+        478,
+        470,
+        473,
+        471
+      ],
+      "kinds": {
+        "476": "multi",
+        "478": "multi",
+        "470": "single",
+        "473": "single",
+        "471": "unans"
+      }
+    },
+    {
+      "doc_id": "2405.09818v1.pdf",
+      "doc_type": "Academic paper",
+      "n_pages": 27,
+      "has_page_labels": false,
+      "est_dpi": 96,
+      "est_vis_tokens": 29808,
+      "question_ids": [
+        769,
+        772,
+        770,
+        774,
+        771
+      ],
+      "kinds": {
+        "769": "multi",
+        "772": "multi",
+        "770": "single",
+        "774": "single",
+        "771": "unans"
+      }
+    },
+    {
+      "doc_id": "earlybird-110722143746-phpapp02_95.pdf",
+      "doc_type": "Research report / Introduction",
+      "n_pages": 41,
+      "has_page_labels": false,
+      "est_dpi": 72,
+      "est_vis_tokens": 23329,
+      "question_ids": [
+        35,
+        39,
+        33,
+        41,
+        40
+      ],
+      "kinds": {
+        "35": "multi",
+        "39": "multi",
+        "33": "single",
+        "41": "single",
+        "40": "unans"
+      }
+    },
+    {
+      "doc_id": "e79deb02a0c0e87511080836c5d4347b.pdf",
+      "doc_type": "Administration/Industry file",
+      "n_pages": 17,
+      "has_page_labels": false,
+      "est_dpi": 120,
+      "est_vis_tokens": 33184,
+      "question_ids": [
+        396,
+        398,
+        390,
+        391,
+        400
+      ],
+      "kinds": {
+        "396": "multi",
+        "398": "multi",
+        "390": "single",
+        "391": "single",
+        "400": "unans"
+      }
+    },
+    {
+      "doc_id": "disciplined-agile-business-analysis-160218012713_95.pdf",
+      "doc_type": "Tutorial/Workshop",
+      "n_pages": 41,
+      "has_page_labels": false,
+      "est_dpi": 72,
+      "est_vis_tokens": 23329,
+      "question_ids": [
+        961,
+        964,
+        960,
+        962
+      ],
+      "kinds": {
+        "961": "multi",
+        "964": "multi",
+        "960": "single",
+        "962": "single"
+      }
+    },
+    {
+      "doc_id": "PWC_opportunity_of_lifetime.pdf",
+      "doc_type": "Brochure",
+      "n_pages": 18,
+      "has_page_labels": true,
+      "est_dpi": 96,
+      "est_vis_tokens": 20196,
+      "question_ids": [
+        915,
+        916,
+        918,
+        914
+      ],
+      "kinds": {
+        "915": "multi",
+        "916": "single",
+        "918": "single",
+        "914": "unans"
+      }
+    },
+    {
+      "doc_id": "nova_y70.pdf",
+      "doc_type": "Guidebook",
+      "n_pages": 45,
+      "has_page_labels": true,
+      "est_dpi": 72,
+      "est_vis_tokens": 28440,
+      "question_ids": [
+        89,
+        93,
+        90,
+        92,
+        91
+      ],
+      "kinds": {
+        "89": "multi",
+        "93": "multi",
+        "90": "single",
+        "92": "single",
+        "91": "unans"
+      }
+    },
+    {
+      "doc_id": "RAR.pdf",
+      "doc_type": "Academic paper",
+      "n_pages": 28,
+      "has_page_labels": false,
+      "est_dpi": 96,
+      "est_vis_tokens": 30912,
+      "question_ids": [
+        449,
+        452,
+        444,
+        448,
+        445
+      ],
+      "kinds": {
+        "449": "multi",
+        "452": "multi",
+        "444": "single",
+        "448": "single",
+        "445": "unans"
+      }
+    },
+    {
+      "doc_id": "efd88e41c5f2606c57929cac6c1c0605.pdf",
+      "doc_type": "Research report / Introduction",
+      "n_pages": 20,
+      "has_page_labels": false,
+      "est_dpi": 96,
+      "est_vis_tokens": 22080,
+      "question_ids": [
+        141,
+        143,
+        139,
+        140,
+        138
+      ],
+      "kinds": {
+        "141": "multi",
+        "143": "multi",
+        "139": "single",
+        "140": "single",
+        "138": "unans"
+      }
+    },
+    {
+      "doc_id": "welcome-to-nus.pdf",
+      "doc_type": "Brochure",
+      "n_pages": 24,
+      "has_page_labels": false,
+      "est_dpi": 96,
+      "est_vis_tokens": 33312,
+      "question_ids": [
+        340,
+        342,
+        336,
+        338,
+        339
+      ],
+      "kinds": {
+        "340": "multi",
+        "342": "multi",
+        "336": "single",
+        "338": "single",
+        "339": "unans"
+      }
+    },
+    {
+      "doc_id": "watch_d.pdf",
+      "doc_type": "Guidebook",
+      "n_pages": 27,
+      "has_page_labels": true,
+      "est_dpi": 96,
+      "est_vis_tokens": 30294,
+      "question_ids": [
+        96,
+        94,
+        95,
+        98
+      ],
+      "kinds": {
+        "96": "multi",
+        "94": "single",
+        "95": "single",
+        "98": "unans"
+      }
+    },
+    {
+      "doc_id": "SnapNTell.pdf",
+      "doc_type": "Academic paper",
+      "n_pages": 20,
+      "has_page_labels": false,
+      "est_dpi": 96,
+      "est_vis_tokens": 22440,
+      "question_ids": [
+        441,
+        442,
+        436,
+        438,
+        440
+      ],
+      "kinds": {
+        "441": "multi",
+        "442": "multi",
+        "436": "single",
+        "438": "single",
+        "440": "unans"
+      }
+    },
+    {
+      "doc_id": "fdac8d1e9ef56519371df7e6532df27d.pdf",
+      "doc_type": "Research report / Introduction",
+      "n_pages": 20,
+      "has_page_labels": false,
+      "est_dpi": 96,
+      "est_vis_tokens": 22440,
+      "question_ids": [
+        25,
+        26,
+        20,
+        23
+      ],
+      "kinds": {
+        "25": "multi",
+        "26": "multi",
+        "20": "single",
+        "23": "single"
+      }
+    }
+  ]
+}
