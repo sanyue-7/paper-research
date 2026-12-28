@@ -345,3 +345,19 @@
 - **边界：** 本条只固定"用什么参数、怎么换算"，不声明 processor 真实输出等于算术量：`Qwen2_5_VLProcessor` 实际 `image_grid_thw`/展开 input_ids 长度、28 份告警文档的像素与文本保真、`add_vision_id` 默认值、问题文本与生成保留 token、显存与时延与 64K 准入，全部未验证，分别属 E0.5 第二步与 E0.16（GPU，按 D-043 挂起）。因此不得把本表数字引用为"模型实际 token 数"或"实测显存需求"。
 - **产物：** `实验数据/MMLongBench-Doc/e0_5_visual_tokens_arithmetic.py` → `e0_5_visual_tokens/`（`per_document_tokens.csv`、`per_question_tokens.csv`、`page_token_histogram.csv`、`summary.json`、`provenance.json`、`errors.json`）、`实验数据/MMLongBench-Doc/model_config/`、[E0 执行清单 §7](开题准备/Proposal_跨页连接预算分配_2026-11/07_dissertation_E0/E0_正确性检查执行清单_2026-11-16.md)。
 - **来源：** 2026-11-17 E0.5 第一步实测与 E0.4 栅格尺寸交叉核对；用户"开工 E0.5 第一步纯算术"的指示。
+
+### D-047 — Colab L4 作为阶段实验环境，记录 Exp 1–10b 阶段结果与 `transformers 5.24.1` 一致性
+
+- **状态 / 日期：** 已确认（阶段开发与诊断结论，不替代独立留出集）/ 2026-12-28（补录 2026-12-01 至 2026-12-14 实验）。
+- **决定：** 在学校 RTX 4090 登录入口未落实前（D-043），以 **Google Colab NVIDIA L4（22.03 GiB）** 作为受控实验环境（严禁未授权使用 A100/H100/G4）；`transformers 5.24.1` 升级已由 Exp 10b（28/28 题 Dense 与 `5.22.1` 逐字零漂移）核验无版本混杂。Exp 6–10b 的 7 份 PDF / 28 题统一划为**开发/诊断集**，不得混入 Step A 留出显著性检验。
+- **关键事实与边界：** `P-question v3`（`visual_mode="fast_z"`）在 10%/20%/30% 三档均高于 `G-pool` 与 `Uniform`，`v3_plocal`（H1）被证伪；当前仅完成 PyTorch 掩码模拟（`v3 ~40.4s` vs `Dense ~15.4s`）且 `n=28` 下单档 `4W-0L` 符号检验 `p=0.125`，**尚不构成统计显著优势或真实端到端 GPU 加速证据**。
+- **产物：** `实验数据/MMLongBench-Doc/colab_l4/`（脚本 `00`–`14` 与 `results/`）、[2026-12-25.md](project-log/2026-12-25.md)。
+
+### D-048 — 冻结评分器 `v2` 口径与 E1 预分析协议，启动 Step A 独立留出评测前锁死规则
+
+- **状态 / 日期：** 已确认（预分析冻结）/ 2026-12-28。
+- **决定：**
+  1. 启用 [e0_14_scorer_suite.py](实验数据/MMLongBench-Doc/colab_l4/e0_14_scorer_suite.py) 的 `score_prediction_v2` 作为主评分器（`List` 改用 `ast.literal_eval`，`is_abstention_v2` 修复转折实质性答案子串误判），同时强制双报 legacy `v1` 及 `Int` 多值列举敏感性（如 `rec=381` Uniform 情形）；
+  2. 以 [E1_PREANALYSIS_PROTOCOL.md](实验数据/MMLongBench-Doc/colab_l4/E1_PREANALYSIS_PROTOCOL.md) 冻结 Step A 留出评测规则：排除 Exp 6–10b 已见的 7 份 PDF，在剩余 128 份 PDF 上按 `seed=20261228` 文档级分层抽样 100–130 题（含不可答题独立层与 `PageLabels` 换算）；显式锁定 `pquest_v3` 的 `visual_mode="fast_z"`；主要 4 项对比（`v3` vs `G-pool`/`Uniform` @20%/30%）执行 Holm-Bonferroni 校正与文档聚类 bootstrap。
+- **依据与影响：** Step B 审计揭示 `v1` 对 `rec=730` Dense 存在 `_is_abstention` 误判，修正后 Dense 由 `40.5%` 升至 `42.3%`，`v3@30%` vs Dense 由 `2W-0L` 收敛为 `1W-0L`（`p=1.000`），避免后续写作过度宣称；同时纠偏 `14_l4_budget_curve_full28.py` 中 `make_v3_cfg` 默认参数名 `"plocal"` 与实跑 `"fast_z"` 的潜在隐患。
+- **产物：** [E1_PREANALYSIS_PROTOCOL.md](实验数据/MMLongBench-Doc/colab_l4/E1_PREANALYSIS_PROTOCOL.md)、[EXP10_STAT_AUDIT_AND_TABLES.md](实验数据/MMLongBench-Doc/colab_l4/results/EXP10_STAT_AUDIT_AND_TABLES.md)、[exp10_stat_audit.json](实验数据/MMLongBench-Doc/colab_l4/results/exp10_stat_audit.json)、`results/figures/*.svg`。

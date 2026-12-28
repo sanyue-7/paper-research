@@ -1,0 +1,8327 @@
+{
+  "checked": 364,
+  "storage_mismatches": [],
+  "mismatches": [
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 485,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "LE, XLE, XLE V6, SE, SE Nightshade, XSE, XSE V6, TRD",
+      "v1": 0.8333333333333334,
+      "v2": 0.8333333333333334,
+      "stored": 0.8333
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 485,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "SE",
+      "v1": 0.16666666666666666,
+      "v2": 0.16666666666666666,
+      "stored": 0.1667
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 485,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "SE",
+      "v1": 0.16666666666666666,
+      "v2": 0.16666666666666666,
+      "stored": 0.1667
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 485,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "SE",
+      "v1": 0.16666666666666666,
+      "v2": 0.16666666666666666,
+      "stored": 0.1667
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 485,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "SE",
+      "v1": 0.16666666666666666,
+      "v2": 0.16666666666666666,
+      "stored": 0.1667
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 485,
+      "arm": "v3_plocal_k10",
+      "keep": 0.1,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "SE",
+      "v1": 0.16666666666666666,
+      "v2": 0.16666666666666666,
+      "stored": 0.1667
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 485,
+      "arm": "g_pool_k20",
+      "keep": 0.2,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "SE",
+      "v1": 0.16666666666666666,
+      "v2": 0.16666666666666666,
+      "stored": 0.1667
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 485,
+      "arm": "v3_k20",
+      "keep": 0.2,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "XSE",
+      "v1": 0.3333333333333333,
+      "v2": 0.3333333333333333,
+      "stored": 0.3333
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 485,
+      "arm": "v3_plocal_k20",
+      "keep": 0.2,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "SE",
+      "v1": 0.16666666666666666,
+      "v2": 0.16666666666666666,
+      "stored": 0.1667
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 485,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "SE",
+      "v1": 0.16666666666666666,
+      "v2": 0.16666666666666666,
+      "stored": 0.1667
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 485,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "XSE",
+      "v1": 0.3333333333333333,
+      "v2": 0.3333333333333333,
+      "stored": 0.3333
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 485,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "SE",
+      "v1": 0.16666666666666666,
+      "v2": 0.16666666666666666,
+      "stored": 0.1667
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 485,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "LE, XLE, XLE V6, SE, SE Nightshade, XSE, XSE V6, TRD",
+      "v1": 0.8333333333333334,
+      "v2": 0.8333333333333334,
+      "stored": 0.8333
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 485,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "LE, XLE, XLE V6, SE, SE Nightshade, XSE, XSE V6, TRD",
+      "v1": 0.8333333333333334,
+      "v2": 0.8333333333333334,
+      "stored": 0.8333
+    }
+  ],
+  "flips": [
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 730,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "['yellow', 'black and white']",
+      "fmt": "List",
+      "pred": "The Lufthansa logo within the first 90 minutes is not specified, but afterward until 120 minutes, it is black and white.",
+      "v1": 0.0,
+      "v2": 0.5
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 381,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "The document does not provide a specific number of quizzes for the entire course. However, it mentions several quizzes throughout the course, such as Quiz #1, Quiz #2, Quiz #3, Quiz #4, Quiz #5, and Quiz #6. Therefore, the answer is not a single number but rather multiple",
+      "v1": 0.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 381,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "The document does not provide a specific number of quizzes for the entire course. However, it mentions several quizzes throughout the course, such as Quiz #1, Quiz #2, Quiz #3, Quiz #4, Quiz #5, and Quiz #6. Therefore, the answer is not a single number but rather multiple",
+      "v1": 0.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 730,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "['yellow', 'black and white']",
+      "fmt": "List",
+      "pred": "The Lufthansa logo within the first 90 minutes is not specified, but afterward until 120 minutes, it is black and white.",
+      "v1": 0.0,
+      "v2": 0.5
+    }
+  ],
+  "scores": [
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 293,
+      "arm": "alpha_0.0",
+      "keep": 0.1,
+      "gold": "Orange",
+      "fmt": "Str",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 293,
+      "arm": "alpha_0.1",
+      "keep": 0.1,
+      "gold": "Orange",
+      "fmt": "Str",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 293,
+      "arm": "alpha_0.2",
+      "keep": 0.1,
+      "gold": "Orange",
+      "fmt": "Str",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 293,
+      "arm": "alpha_0.3",
+      "keep": 0.1,
+      "gold": "Orange",
+      "fmt": "Str",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 293,
+      "arm": "alpha_0.5",
+      "keep": 0.1,
+      "gold": "Orange",
+      "fmt": "Str",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 293,
+      "arm": "alpha_0.7",
+      "keep": 0.1,
+      "gold": "Orange",
+      "fmt": "Str",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 293,
+      "arm": "alpha_1.0",
+      "keep": 0.1,
+      "gold": "Orange",
+      "fmt": "Str",
+      "pred": "The document does not provide the specific color of the personality vector in the soft-labeled personality embedding matrix for User A2GBIFL43U1LKJ. The information about the color of the personality vector is not mentioned in the provided text.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 294,
+      "arm": "alpha_0.0",
+      "keep": 0.1,
+      "gold": "['71.02', '75.38']",
+      "fmt": "List",
+      "pred": "[\"62.28\", \"63.07\", \"71.02\", \"72.90\", \"75.06\"]",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 294,
+      "arm": "alpha_0.1",
+      "keep": 0.1,
+      "gold": "['71.02', '75.38']",
+      "fmt": "List",
+      "pred": "[\"62.28\", \"63.07\", \"71.02\", \"72.90\", \"75.06\"]",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 294,
+      "arm": "alpha_0.2",
+      "keep": 0.1,
+      "gold": "['71.02', '75.38']",
+      "fmt": "List",
+      "pred": "[\"62.28\", \"63.07\", \"71.02\", \"72.90\", \"75.06\"]",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 294,
+      "arm": "alpha_0.3",
+      "keep": 0.1,
+      "gold": "['71.02', '75.38']",
+      "fmt": "List",
+      "pred": "[\"62.28\", \"63.07\", \"71.02\", \"72.90\", \"75.06\"]",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 294,
+      "arm": "alpha_0.5",
+      "keep": 0.1,
+      "gold": "['71.02', '75.38']",
+      "fmt": "List",
+      "pred": "[\"62.28\", \"63.07\", \"71.02\", \"72.90\", \"75.06\"]",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 294,
+      "arm": "alpha_0.7",
+      "keep": 0.1,
+      "gold": "['71.02', '75.38']",
+      "fmt": "List",
+      "pred": "[\"62.28\", \"63.07\", \"71.02\", \"72.90\", \"75.06\"]",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 294,
+      "arm": "alpha_1.0",
+      "keep": 0.1,
+      "gold": "['71.02', '75.38']",
+      "fmt": "List",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 295,
+      "arm": "alpha_0.0",
+      "keep": 0.1,
+      "gold": "0.833",
+      "fmt": "Float",
+      "pred": "The highest hit rate number in the dataset for the personality located furthest to the left in the distribution of personality traits figure is 0.933.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 295,
+      "arm": "alpha_0.1",
+      "keep": 0.1,
+      "gold": "0.833",
+      "fmt": "Float",
+      "pred": "The highest hit rate number in the dataset for the personality located furthest to the left in the distribution of personality traits figure is 0.933.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 295,
+      "arm": "alpha_0.2",
+      "keep": 0.1,
+      "gold": "0.833",
+      "fmt": "Float",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 295,
+      "arm": "alpha_0.3",
+      "keep": 0.1,
+      "gold": "0.833",
+      "fmt": "Float",
+      "pred": "The highest hit rate number in the dataset for the personality located furthest to the left in the distribution of personality traits figure is 0.933.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 295,
+      "arm": "alpha_0.5",
+      "keep": 0.1,
+      "gold": "0.833",
+      "fmt": "Float",
+      "pred": "The highest hit rate number in the dataset for the personality located furthest to the left in the distribution of personality traits figure is 0.933.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 295,
+      "arm": "alpha_0.7",
+      "keep": 0.1,
+      "gold": "0.833",
+      "fmt": "Float",
+      "pred": "The highest hit rate number in the dataset for the personality located furthest to the left in the distribution of personality traits figure is 0.933.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 295,
+      "arm": "alpha_1.0",
+      "keep": 0.1,
+      "gold": "0.833",
+      "fmt": "Float",
+      "pred": "The highest hit rate number in the dataset for the personality trait located furthest to the left in the distribution of personality traits figure is 0.970, which corresponds to the \"Extroversion\" trait in the Amazon-beauty dataset.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 296,
+      "arm": "alpha_0.0",
+      "keep": 0.1,
+      "gold": "H@10",
+      "fmt": "Str",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 296,
+      "arm": "alpha_0.1",
+      "keep": 0.1,
+      "gold": "H@10",
+      "fmt": "Str",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 296,
+      "arm": "alpha_0.2",
+      "keep": 0.1,
+      "gold": "H@10",
+      "fmt": "Str",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 296,
+      "arm": "alpha_0.3",
+      "keep": 0.1,
+      "gold": "H@10",
+      "fmt": "Str",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 296,
+      "arm": "alpha_0.5",
+      "keep": 0.1,
+      "gold": "H@10",
+      "fmt": "Str",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 296,
+      "arm": "alpha_0.7",
+      "keep": 0.1,
+      "gold": "H@10",
+      "fmt": "Str",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 296,
+      "arm": "alpha_1.0",
+      "keep": 0.1,
+      "gold": "H@10",
+      "fmt": "Str",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 289,
+      "arm": "alpha_0.0",
+      "keep": 0.1,
+      "gold": "8980",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 289,
+      "arm": "alpha_0.1",
+      "keep": 0.1,
+      "gold": "8980",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 289,
+      "arm": "alpha_0.2",
+      "keep": 0.1,
+      "gold": "8980",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 289,
+      "arm": "alpha_0.3",
+      "keep": 0.1,
+      "gold": "8980",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 289,
+      "arm": "alpha_0.5",
+      "keep": 0.1,
+      "gold": "8980",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 289,
+      "arm": "alpha_0.7",
+      "keep": 0.1,
+      "gold": "8980",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 289,
+      "arm": "alpha_1.0",
+      "keep": 0.1,
+      "gold": "8980",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 291,
+      "arm": "alpha_0.0",
+      "keep": 0.1,
+      "gold": "466.43",
+      "fmt": "Float",
+      "pred": "51.01",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 291,
+      "arm": "alpha_0.1",
+      "keep": 0.1,
+      "gold": "466.43",
+      "fmt": "Float",
+      "pred": "51.01",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 291,
+      "arm": "alpha_0.2",
+      "keep": 0.1,
+      "gold": "466.43",
+      "fmt": "Float",
+      "pred": "51.01",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 291,
+      "arm": "alpha_0.3",
+      "keep": 0.1,
+      "gold": "466.43",
+      "fmt": "Float",
+      "pred": "51.01",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 291,
+      "arm": "alpha_0.5",
+      "keep": 0.1,
+      "gold": "466.43",
+      "fmt": "Float",
+      "pred": "51.01",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 291,
+      "arm": "alpha_0.7",
+      "keep": 0.1,
+      "gold": "466.43",
+      "fmt": "Float",
+      "pred": "51.01",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp05_alpha_sweep.json",
+      "rec": 291,
+      "arm": "alpha_1.0",
+      "keep": 0.1,
+      "gold": "466.43",
+      "fmt": "Float",
+      "pred": "51.01",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 730,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "['yellow', 'black and white']",
+      "fmt": "List",
+      "pred": "The Lufthansa logo within the first 90 minutes is not specified, but afterward until 120 minutes, it is black and white.",
+      "v1": 0.0,
+      "v2": 0.5
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 730,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "['yellow', 'black and white']",
+      "fmt": "List",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 730,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "['yellow', 'black and white']",
+      "fmt": "List",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 730,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "['yellow', 'black and white']",
+      "fmt": "List",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 731,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 731,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 731,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 731,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 726,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "12",
+      "fmt": "Int",
+      "pred": "12",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 726,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "12",
+      "fmt": "Int",
+      "pred": "12",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 726,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "12",
+      "fmt": "Int",
+      "pred": "12",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 726,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "12",
+      "fmt": "Int",
+      "pred": "19",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 728,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "41",
+      "fmt": "Int",
+      "pred": "41",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 728,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "41",
+      "fmt": "Int",
+      "pred": "41",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 728,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "41",
+      "fmt": "Int",
+      "pred": "41",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 728,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "41",
+      "fmt": "Int",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 494,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "5%",
+      "fmt": "Float",
+      "pred": "1%",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 494,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "5%",
+      "fmt": "Float",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 494,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "5%",
+      "fmt": "Float",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 494,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "5%",
+      "fmt": "Float",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 495,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 495,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "0",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 495,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "0",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 495,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "0",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 488,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "37%",
+      "fmt": "Float",
+      "pred": "37%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 488,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "37%",
+      "fmt": "Float",
+      "pred": "37%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 488,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "37%",
+      "fmt": "Float",
+      "pred": "37%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 488,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "37%",
+      "fmt": "Float",
+      "pred": "37%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 490,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "86%",
+      "fmt": "Float",
+      "pred": "86%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 490,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "86%",
+      "fmt": "Float",
+      "pred": "86%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 490,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "86%",
+      "fmt": "Float",
+      "pred": "86%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 490,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "86%",
+      "fmt": "Float",
+      "pred": "86%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 485,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "LE, XLE, XLE V6, SE, SE Nightshade, XSE, XSE V6, TRD",
+      "v1": 0.8333333333333334,
+      "v2": 0.8333333333333334
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 485,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "SE",
+      "v1": 0.16666666666666666,
+      "v2": 0.16666666666666666
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 485,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "SE",
+      "v1": 0.16666666666666666,
+      "v2": 0.16666666666666666
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 485,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "SE",
+      "v1": 0.16666666666666666,
+      "v2": 0.16666666666666666
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 487,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "4",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 487,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "1",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 487,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "1",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 487,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "0",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 480,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "red",
+      "fmt": "Str",
+      "pred": "Red",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 480,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "red",
+      "fmt": "Str",
+      "pred": "red",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 480,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "red",
+      "fmt": "Str",
+      "pred": "red",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 480,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "red",
+      "fmt": "Str",
+      "pred": "red",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 482,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "4",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 482,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "4",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 482,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "4",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 482,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "4",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 515,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "5",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 515,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "4",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 515,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "4",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 515,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "4",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 516,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "No",
+      "fmt": "Str",
+      "pred": "no",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 516,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "No",
+      "fmt": "Str",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 516,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "No",
+      "fmt": "Str",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 516,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "No",
+      "fmt": "Str",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 507,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "Little Rock",
+      "fmt": "Str",
+      "pred": "Little Rock",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 507,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "Little Rock",
+      "fmt": "Str",
+      "pred": "Greater Chicago",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 507,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "Little Rock",
+      "fmt": "Str",
+      "pred": "Greater Chicago",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 507,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "Little Rock",
+      "fmt": "Str",
+      "pred": "Greater Chicago",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 509,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "4",
+      "fmt": "Int",
+      "pred": "15 through 18",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 509,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "4",
+      "fmt": "Int",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 509,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "4",
+      "fmt": "Int",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 509,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "4",
+      "fmt": "Int",
+      "pred": "10",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 823,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "['Microsoft Office OneNote', 'SOAPWare']",
+      "fmt": "List",
+      "pred": "Microsoft Office OneNote, Windows Journal, Microsoft Educational Pack for Tablet PC, Microsoft Experience Pack for Tablet PC, Sticky Notes, Snipping Tool",
+      "v1": 0.5,
+      "v2": 0.5
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 823,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "['Microsoft Office OneNote', 'SOAPWare']",
+      "fmt": "List",
+      "pred": "Not answerable",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 823,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "['Microsoft Office OneNote', 'SOAPWare']",
+      "fmt": "List",
+      "pred": "Not answerable",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 823,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "['Microsoft Office OneNote', 'SOAPWare']",
+      "fmt": "List",
+      "pred": "SOAPware",
+      "v1": 0.5,
+      "v2": 0.5
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 824,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "Electronic Medical Records",
+      "fmt": "Str",
+      "pred": "Electronic Medical Record",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 824,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "Electronic Medical Records",
+      "fmt": "Str",
+      "pred": "Electronic Medical Records",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 824,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "Electronic Medical Records",
+      "fmt": "Str",
+      "pred": "Electronic Medical Records",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 824,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "Electronic Medical Records",
+      "fmt": "Str",
+      "pred": "Electronic Medical Records",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 825,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "1",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 825,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "1",
+      "fmt": "Int",
+      "pred": "1",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 825,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "1",
+      "fmt": "Int",
+      "pred": "1",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 825,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "1",
+      "fmt": "Int",
+      "pred": "1",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 929,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "Medical Informatics and HIT Systems",
+      "fmt": "Str",
+      "pred": "\"Wiring\" Healthcare",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 929,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "Medical Informatics and HIT Systems",
+      "fmt": "Str",
+      "pred": "\"Wiring\" Healthcare",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 929,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "Medical Informatics and HIT Systems",
+      "fmt": "Str",
+      "pred": "\"Wiring\" Healthcare",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 929,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "Medical Informatics and HIT Systems",
+      "fmt": "Str",
+      "pred": "\"Wiring\" Healthcare",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 381,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "7",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 381,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "6",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 381,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "6",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 381,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "5",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 382,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "2",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 382,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "2",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 382,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "2",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 382,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "2",
+      "fmt": "Int",
+      "pred": "There are 3 quizzes in units 4, 5, and 6 combined.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 826,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "2",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 826,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "2",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 826,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "2",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 826,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "2",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 828,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "['Use the Google search engine', 'Pick a small business in your community', 'Pick a specific product that you use frequently']",
+      "fmt": "List",
+      "pred": "Interview some friends and classmates to find out what motivates them. Discuss your differences in perspective.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 828,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "['Use the Google search engine', 'Pick a small business in your community', 'Pick a specific product that you use frequently']",
+      "fmt": "List",
+      "pred": "Prepare for Tomorrow's Workplace Skills: Interview, Prepare for Tomorrow's Workplace Skills: Business Plan, Prepare for Tomorrow's Workplace Skills: Self Reflection, Working the Net, Team Activity",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 828,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "['Use the Google search engine', 'Pick a small business in your community', 'Pick a specific product that you use frequently']",
+      "fmt": "List",
+      "pred": "Prepare for Tomorrow's Workplace Skills: Interview, Prepare for Tomorrow's Workplace Skills: Business Plan, Working the Net, Team Activity",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 828,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "['Use the Google search engine', 'Pick a small business in your community', 'Pick a specific product that you use frequently']",
+      "fmt": "List",
+      "pred": "Prepare for Tomorrow's Workplace Skills for Quarter 3 by selecting three franchises that interest you, researching them, and presenting your findings.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 457,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "16.7%",
+      "fmt": "Float",
+      "pred": "6.67%",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 457,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "16.7%",
+      "fmt": "Float",
+      "pred": "1.1%",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 457,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "16.7%",
+      "fmt": "Float",
+      "pred": "11.1%",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 457,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "16.7%",
+      "fmt": "Float",
+      "pred": "0.01",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 459,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 459,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 459,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 459,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 453,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 453,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 453,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 453,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 454,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "73.2% ",
+      "fmt": "Float",
+      "pred": "73.2%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 454,
+      "arm": "g_pool_a0.0",
+      "keep": 0.1,
+      "gold": "73.2% ",
+      "fmt": "Float",
+      "pred": "73.2%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 454,
+      "arm": "pquest_a0.5",
+      "keep": 0.1,
+      "gold": "73.2% ",
+      "fmt": "Float",
+      "pred": "73.2%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp06_multidoc_accuracy.json",
+      "rec": 454,
+      "arm": "uniform_a1.0",
+      "keep": 0.1,
+      "gold": "73.2% ",
+      "fmt": "Float",
+      "pred": "40.7%",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 730,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "['yellow', 'black and white']",
+      "fmt": "List",
+      "pred": "black and white",
+      "v1": 0.5,
+      "v2": 0.5
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 731,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 726,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "12",
+      "fmt": "Int",
+      "pred": "12",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 728,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "41",
+      "fmt": "Int",
+      "pred": "41",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 494,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "5%",
+      "fmt": "Float",
+      "pred": "2%",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 495,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 488,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "37%",
+      "fmt": "Float",
+      "pred": "37%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 490,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "86%",
+      "fmt": "Float",
+      "pred": "86%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 485,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "SE",
+      "v1": 0.16666666666666666,
+      "v2": 0.16666666666666666
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 487,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "4",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 480,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "red",
+      "fmt": "Str",
+      "pred": "red",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 482,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "4",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 515,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "4",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 516,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "No",
+      "fmt": "Str",
+      "pred": "yes",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 507,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "Little Rock",
+      "fmt": "Str",
+      "pred": "Arkansas (AR)",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 509,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "4",
+      "fmt": "Int",
+      "pred": "15 through 18",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 823,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "['Microsoft Office OneNote', 'SOAPWare']",
+      "fmt": "List",
+      "pred": "Not answerable",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 824,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "Electronic Medical Records",
+      "fmt": "Str",
+      "pred": "Electronic Medical Record",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 825,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "1",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 929,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "Medical Informatics and HIT Systems",
+      "fmt": "Str",
+      "pred": "\"Wiring\" Healthcare",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 381,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "6",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 382,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "2",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 826,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "2",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 828,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "['Use the Google search engine', 'Pick a small business in your community', 'Pick a specific product that you use frequently']",
+      "fmt": "List",
+      "pred": "Prepare for Tomorrow's Workplace Skills for Quarter 3 by selecting three franchises that interest you, researching them, and presenting your findings.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 457,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "16.7%",
+      "fmt": "Float",
+      "pred": "19.7%",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 459,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 453,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp08_pquest_v3_full28.json",
+      "rec": 454,
+      "arm": "pquest_v3",
+      "keep": 0.1,
+      "gold": "73.2% ",
+      "fmt": "Float",
+      "pred": "73.2%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 507,
+      "arm": "v3_plocal_k10",
+      "keep": 0.1,
+      "gold": "Little Rock",
+      "fmt": "Str",
+      "pred": "Rockford",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 507,
+      "arm": "g_pool_k20",
+      "keep": 0.2,
+      "gold": "Little Rock",
+      "fmt": "Str",
+      "pred": "Greater Arkansas",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 507,
+      "arm": "v3_k20",
+      "keep": 0.2,
+      "gold": "Little Rock",
+      "fmt": "Str",
+      "pred": "Little Rock",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 507,
+      "arm": "v3_plocal_k20",
+      "keep": 0.2,
+      "gold": "Little Rock",
+      "fmt": "Str",
+      "pred": "Little Rock",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 515,
+      "arm": "v3_plocal_k10",
+      "keep": 0.1,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 515,
+      "arm": "g_pool_k20",
+      "keep": 0.2,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "5",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 515,
+      "arm": "v3_k20",
+      "keep": 0.2,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "5",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 515,
+      "arm": "v3_plocal_k20",
+      "keep": 0.2,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 516,
+      "arm": "v3_plocal_k10",
+      "keep": 0.1,
+      "gold": "No",
+      "fmt": "Str",
+      "pred": "yes",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 516,
+      "arm": "g_pool_k20",
+      "keep": 0.2,
+      "gold": "No",
+      "fmt": "Str",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 516,
+      "arm": "v3_k20",
+      "keep": 0.2,
+      "gold": "No",
+      "fmt": "Str",
+      "pred": "yes",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 516,
+      "arm": "v3_plocal_k20",
+      "keep": 0.2,
+      "gold": "No",
+      "fmt": "Str",
+      "pred": "yes",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 485,
+      "arm": "v3_plocal_k10",
+      "keep": 0.1,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "SE",
+      "v1": 0.16666666666666666,
+      "v2": 0.16666666666666666
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 485,
+      "arm": "g_pool_k20",
+      "keep": 0.2,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "SE",
+      "v1": 0.16666666666666666,
+      "v2": 0.16666666666666666
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 485,
+      "arm": "v3_k20",
+      "keep": 0.2,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "XSE",
+      "v1": 0.3333333333333333,
+      "v2": 0.3333333333333333
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 485,
+      "arm": "v3_plocal_k20",
+      "keep": 0.2,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "SE",
+      "v1": 0.16666666666666666,
+      "v2": 0.16666666666666666
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 480,
+      "arm": "v3_plocal_k10",
+      "keep": 0.1,
+      "gold": "red",
+      "fmt": "Str",
+      "pred": "red",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 480,
+      "arm": "g_pool_k20",
+      "keep": 0.2,
+      "gold": "red",
+      "fmt": "Str",
+      "pred": "red",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 480,
+      "arm": "v3_k20",
+      "keep": 0.2,
+      "gold": "red",
+      "fmt": "Str",
+      "pred": "red",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 480,
+      "arm": "v3_plocal_k20",
+      "keep": 0.2,
+      "gold": "red",
+      "fmt": "Str",
+      "pred": "red",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 823,
+      "arm": "v3_plocal_k10",
+      "keep": 0.1,
+      "gold": "['Microsoft Office OneNote', 'SOAPWare']",
+      "fmt": "List",
+      "pred": "Not answerable",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 823,
+      "arm": "g_pool_k20",
+      "keep": 0.2,
+      "gold": "['Microsoft Office OneNote', 'SOAPWare']",
+      "fmt": "List",
+      "pred": "Not answerable",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 823,
+      "arm": "v3_k20",
+      "keep": 0.2,
+      "gold": "['Microsoft Office OneNote', 'SOAPWare']",
+      "fmt": "List",
+      "pred": "Microsoft Office OneNote, Windows Journal, Microsoft Educational Pack for Tablet PC, Microsoft Experience Pack for Tablet PC, Sticky Notes, Snipping Tool",
+      "v1": 0.5,
+      "v2": 0.5
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 823,
+      "arm": "v3_plocal_k20",
+      "keep": 0.2,
+      "gold": "['Microsoft Office OneNote', 'SOAPWare']",
+      "fmt": "List",
+      "pred": "Microsoft Office OneNote, Windows Journal, Microsoft Educational Pack for Tablet PC, Microsoft Experience Pack for Tablet PC, Sticky Notes, Snipping Tool",
+      "v1": 0.5,
+      "v2": 0.5
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 824,
+      "arm": "v3_plocal_k10",
+      "keep": 0.1,
+      "gold": "Electronic Medical Records",
+      "fmt": "Str",
+      "pred": "Electronic Medical Record",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 824,
+      "arm": "g_pool_k20",
+      "keep": 0.2,
+      "gold": "Electronic Medical Records",
+      "fmt": "Str",
+      "pred": "Electronic Medical Record",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 824,
+      "arm": "v3_k20",
+      "keep": 0.2,
+      "gold": "Electronic Medical Records",
+      "fmt": "Str",
+      "pred": "Electronic Medical Record",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp09_stage1_diag.json",
+      "rec": 824,
+      "arm": "v3_plocal_k20",
+      "keep": 0.2,
+      "gold": "Electronic Medical Records",
+      "fmt": "Str",
+      "pred": "Electronic Medical Record",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 730,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "['yellow', 'black and white']",
+      "fmt": "List",
+      "pred": "black and white",
+      "v1": 0.5,
+      "v2": 0.5
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 730,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "['yellow', 'black and white']",
+      "fmt": "List",
+      "pred": "black and white",
+      "v1": 0.5,
+      "v2": 0.5
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 730,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "['yellow', 'black and white']",
+      "fmt": "List",
+      "pred": "The Lufthansa logo within the first 90 minutes is black and white, and afterward until 120 minutes, it is red and white.",
+      "v1": 0.5,
+      "v2": 0.5
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 731,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 731,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 731,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 726,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "12",
+      "fmt": "Int",
+      "pred": "12",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 726,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "12",
+      "fmt": "Int",
+      "pred": "12",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 726,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "12",
+      "fmt": "Int",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 728,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "41",
+      "fmt": "Int",
+      "pred": "41",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 728,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "41",
+      "fmt": "Int",
+      "pred": "41",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 728,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "41",
+      "fmt": "Int",
+      "pred": "51",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 494,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "5%",
+      "fmt": "Float",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 494,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "5%",
+      "fmt": "Float",
+      "pred": "2%",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 494,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "5%",
+      "fmt": "Float",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 495,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "1",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 495,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 495,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "The number of times \"mobile phone\" appears on pages 16 and 18 is 2.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 488,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "37%",
+      "fmt": "Float",
+      "pred": "37%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 488,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "37%",
+      "fmt": "Float",
+      "pred": "37%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 488,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "37%",
+      "fmt": "Float",
+      "pred": "The document does not provide the specific percentage increase in gross profit for Q1 of 2023 compared to Q1 of 2022.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 490,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "86%",
+      "fmt": "Float",
+      "pred": "86%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 490,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "86%",
+      "fmt": "Float",
+      "pred": "86%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 490,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "86%",
+      "fmt": "Float",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 485,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "SE",
+      "v1": 0.16666666666666666,
+      "v2": 0.16666666666666666
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 485,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "XSE",
+      "v1": 0.3333333333333333,
+      "v2": 0.3333333333333333
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 485,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 487,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "1",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 487,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "4",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 487,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 480,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "red",
+      "fmt": "Str",
+      "pred": "red",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 480,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "red",
+      "fmt": "Str",
+      "pred": "red",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 480,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "red",
+      "fmt": "Str",
+      "pred": "The car on the cover is red.",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 482,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "4",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 482,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "4",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 482,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "4",
+      "fmt": "Int",
+      "pred": "1",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 515,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "5",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 515,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "5",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 515,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "There are 5 recorded videos in the Recorded Demonstration section.",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 516,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "No",
+      "fmt": "Str",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 516,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "No",
+      "fmt": "Str",
+      "pred": "yes",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 516,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "No",
+      "fmt": "Str",
+      "pred": "No.",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 507,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "Little Rock",
+      "fmt": "Str",
+      "pred": "Greater Arkansas",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 507,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "Little Rock",
+      "fmt": "Str",
+      "pred": "Little Rock",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 507,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "Little Rock",
+      "fmt": "Str",
+      "pred": "The geographic market name for EPS Code AR01 is Little Rock.",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 509,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "4",
+      "fmt": "Int",
+      "pred": "24",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 509,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "4",
+      "fmt": "Int",
+      "pred": "15 through 18",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 509,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "4",
+      "fmt": "Int",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 823,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "['Microsoft Office OneNote', 'SOAPWare']",
+      "fmt": "List",
+      "pred": "Not answerable",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 823,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "['Microsoft Office OneNote', 'SOAPWare']",
+      "fmt": "List",
+      "pred": "Microsoft Office OneNote, Windows Journal, Microsoft Educational Pack for Tablet PC, Microsoft Experience Pack for Tablet PC, Sticky Notes, Snipping Tool",
+      "v1": 0.5,
+      "v2": 0.5
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 823,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "['Microsoft Office OneNote', 'SOAPWare']",
+      "fmt": "List",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 824,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "Electronic Medical Records",
+      "fmt": "Str",
+      "pred": "Electronic Medical Record",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 824,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "Electronic Medical Records",
+      "fmt": "Str",
+      "pred": "Electronic Medical Record",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 824,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "Electronic Medical Records",
+      "fmt": "Str",
+      "pred": "Electronic Medical Record",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 825,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "1",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 825,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "1",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 825,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "1",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 929,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "Medical Informatics and HIT Systems",
+      "fmt": "Str",
+      "pred": "\"Wiring\" Healthcare",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 929,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "Medical Informatics and HIT Systems",
+      "fmt": "Str",
+      "pred": "\"Wiring\" Healthcare",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 929,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "Medical Informatics and HIT Systems",
+      "fmt": "Str",
+      "pred": "\"Wiring\" Healthcare",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 381,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "7",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 381,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "7",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 381,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "The document does not provide a specific number of quizzes for the entire course. However, it mentions several quizzes throughout the course, such as Quiz #1, Quiz #2, Quiz #3, Quiz #4, Quiz #5, and Quiz #6. Therefore, the answer is not a single number but rather multiple",
+      "v1": 0.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 382,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "2",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 382,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "2",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 382,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "2",
+      "fmt": "Int",
+      "pred": "Unit 4, Unit 5, and Unit 6 combined have a total of 3 quizzes.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 826,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "2",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 826,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "2",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 826,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "2",
+      "fmt": "Int",
+      "pred": "1",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 828,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "['Use the Google search engine', 'Pick a small business in your community', 'Pick a specific product that you use frequently']",
+      "fmt": "List",
+      "pred": "Prepare for Tomorrow's Workplace Skills for Quarter 3 by selecting three franchises that interest you, researching them, and preparing a chart comparing your selections, including history, number and location of units, financial requirements, and any other information that would help you evaluate the franchises.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 828,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "['Use the Google search engine', 'Pick a small business in your community', 'Pick a specific product that you use frequently']",
+      "fmt": "List",
+      "pred": "Interview some friends and classmates to find out what motivates them. Discuss your differences in perspective.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 828,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "['Use the Google search engine', 'Pick a small business in your community', 'Pick a specific product that you use frequently']",
+      "fmt": "List",
+      "pred": "The document does not provide specific instructions on how to prepare for Tomorrow's Workplace Skills for Quarter 3. Therefore, the answer is \"Not answerable.\"",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 457,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "16.7%",
+      "fmt": "Float",
+      "pred": "12.7%",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 457,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "16.7%",
+      "fmt": "Float",
+      "pred": "16.7%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 457,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "16.7%",
+      "fmt": "Float",
+      "pred": "1.5%",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 459,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 459,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 459,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 453,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 453,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 453,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 454,
+      "arm": "g_pool",
+      "keep": 0.2,
+      "gold": "73.2% ",
+      "fmt": "Float",
+      "pred": "73.2%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 454,
+      "arm": "pquest_v3",
+      "keep": 0.2,
+      "gold": "73.2% ",
+      "fmt": "Float",
+      "pred": "73.2%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k20.json",
+      "rec": 454,
+      "arm": "uniform",
+      "keep": 0.2,
+      "gold": "73.2% ",
+      "fmt": "Float",
+      "pred": "66.4%",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 730,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "['yellow', 'black and white']",
+      "fmt": "List",
+      "pred": "black and white",
+      "v1": 0.5,
+      "v2": 0.5
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 730,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "['yellow', 'black and white']",
+      "fmt": "List",
+      "pred": "black and white",
+      "v1": 0.5,
+      "v2": 0.5
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 730,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "['yellow', 'black and white']",
+      "fmt": "List",
+      "pred": "The Lufthansa logo within the first 90 minutes and afterward until 120 minutes is black and white.",
+      "v1": 0.5,
+      "v2": 0.5
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 731,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 731,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 731,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 726,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "12",
+      "fmt": "Int",
+      "pred": "12",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 726,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "12",
+      "fmt": "Int",
+      "pred": "12",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 726,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "12",
+      "fmt": "Int",
+      "pred": "12",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 728,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "41",
+      "fmt": "Int",
+      "pred": "41",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 728,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "41",
+      "fmt": "Int",
+      "pred": "41",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 728,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "41",
+      "fmt": "Int",
+      "pred": "41",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 494,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "5%",
+      "fmt": "Float",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 494,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "5%",
+      "fmt": "Float",
+      "pred": "1%",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 494,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "5%",
+      "fmt": "Float",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 495,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "1",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 495,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 495,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "The number of times \"mobile phone\" appears on pages 16 and 18 is 2.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 488,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "37%",
+      "fmt": "Float",
+      "pred": "37%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 488,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "37%",
+      "fmt": "Float",
+      "pred": "37%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 488,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "37%",
+      "fmt": "Float",
+      "pred": "The gross profit increased by 37% in Q1 of 2023 compared to Q1 of 2022.",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 490,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "86%",
+      "fmt": "Float",
+      "pred": "86%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 490,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "86%",
+      "fmt": "Float",
+      "pred": "86%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 490,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "86%",
+      "fmt": "Float",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 485,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "SE",
+      "v1": 0.16666666666666666,
+      "v2": 0.16666666666666666
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 485,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "LE, XLE, XLE V6, SE, SE Nightshade, XSE, XSE V6, TRD",
+      "v1": 0.8333333333333334,
+      "v2": 0.8333333333333334
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 485,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 487,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 487,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "4",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 487,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 480,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "red",
+      "fmt": "Str",
+      "pred": "red",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 480,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "red",
+      "fmt": "Str",
+      "pred": "red",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 480,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "red",
+      "fmt": "Str",
+      "pred": "The car on the cover is red.",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 482,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "4",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 482,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "4",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 482,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "4",
+      "fmt": "Int",
+      "pred": "1",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 515,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "5",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 515,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "5",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 515,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "There are 5 recorded videos in the Recorded Demonstration section.",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 516,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "No",
+      "fmt": "Str",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 516,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "No",
+      "fmt": "Str",
+      "pred": "no",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 516,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "No",
+      "fmt": "Str",
+      "pred": "No.",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 507,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "Little Rock",
+      "fmt": "Str",
+      "pred": "Arkansas (AR)",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 507,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "Little Rock",
+      "fmt": "Str",
+      "pred": "Little Rock",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 507,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "Little Rock",
+      "fmt": "Str",
+      "pred": "The geographic market name for EPS Code AR01 is Little Rock.",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 509,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "4",
+      "fmt": "Int",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 509,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "4",
+      "fmt": "Int",
+      "pred": "18",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 509,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "4",
+      "fmt": "Int",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 823,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "['Microsoft Office OneNote', 'SOAPWare']",
+      "fmt": "List",
+      "pred": "Microsoft Office OneNote, Windows Journal, Microsoft Educational Pack for Tablet PC, Microsoft Experience Pack for Tablet PC, Sticky Notes, Snipping Tool",
+      "v1": 0.5,
+      "v2": 0.5
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 823,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "['Microsoft Office OneNote', 'SOAPWare']",
+      "fmt": "List",
+      "pred": "Microsoft Office OneNote, Windows Journal, Microsoft Educational Pack for Tablet PC, Microsoft Experience Pack for Tablet PC, Sticky Notes, Snipping Tool",
+      "v1": 0.5,
+      "v2": 0.5
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 823,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "['Microsoft Office OneNote', 'SOAPWare']",
+      "fmt": "List",
+      "pred": "Not answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 824,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "Electronic Medical Records",
+      "fmt": "Str",
+      "pred": "Electronic Medical Record",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 824,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "Electronic Medical Records",
+      "fmt": "Str",
+      "pred": "Electronic Medical Record",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 824,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "Electronic Medical Records",
+      "fmt": "Str",
+      "pred": "Electronic Medical Record",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 825,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "1",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 825,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "1",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 825,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "1",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 929,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "Medical Informatics and HIT Systems",
+      "fmt": "Str",
+      "pred": "\"Wiring\" Healthcare",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 929,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "Medical Informatics and HIT Systems",
+      "fmt": "Str",
+      "pred": "\"Wiring\" Healthcare",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 929,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "Medical Informatics and HIT Systems",
+      "fmt": "Str",
+      "pred": "\"Wiring\" Healthcare",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 381,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "7",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 381,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "7",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 381,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "The document does not provide a specific number of quizzes for the entire course. However, it mentions several quizzes throughout the course, such as Quiz #1, Quiz #2, Quiz #3, Quiz #4, Quiz #5, and Quiz #6. Therefore, the answer is not a single number but rather multiple",
+      "v1": 0.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 382,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "2",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 382,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "2",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 382,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "2",
+      "fmt": "Int",
+      "pred": "To determine the number of quizzes in units 4, 5, and 6 combined, we need to identify the quizzes mentioned in those units.\n\n- **Unit 4 Key Assignments** mentions **Quiz #2: Twenty Core Concepts on Unit 3 & 4**.\n- **Unit 5 Key Assign",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 826,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "2",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 826,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "2",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 826,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "2",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 828,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "['Use the Google search engine', 'Pick a small business in your community', 'Pick a specific product that you use frequently']",
+      "fmt": "List",
+      "pred": "Interview some friends and classmates to find out what motivates them. Discuss your differences in perspective.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 828,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "['Use the Google search engine', 'Pick a small business in your community', 'Pick a specific product that you use frequently']",
+      "fmt": "List",
+      "pred": "Interview some friends and classmates to find out what motivates them. Discuss your differences in perspective.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 828,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "['Use the Google search engine', 'Pick a small business in your community', 'Pick a specific product that you use frequently']",
+      "fmt": "List",
+      "pred": "The document does not provide specific instructions on how to prepare for Tomorrow's Workplace Skills for Quarter 3. Therefore, the answer is:\n\nNot answerable.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 457,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "16.7%",
+      "fmt": "Float",
+      "pred": "6.7%",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 457,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "16.7%",
+      "fmt": "Float",
+      "pred": "16.7%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 457,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "16.7%",
+      "fmt": "Float",
+      "pred": "1.7%",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 459,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 459,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 459,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 453,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 453,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 453,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 454,
+      "arm": "g_pool",
+      "keep": 0.3,
+      "gold": "73.2% ",
+      "fmt": "Float",
+      "pred": "73.2%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 454,
+      "arm": "pquest_v3",
+      "keep": 0.3,
+      "gold": "73.2% ",
+      "fmt": "Float",
+      "pred": "73.2%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10_full28_k30.json",
+      "rec": 454,
+      "arm": "uniform",
+      "keep": 0.3,
+      "gold": "73.2% ",
+      "fmt": "Float",
+      "pred": "73.2%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 730,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "['yellow', 'black and white']",
+      "fmt": "List",
+      "pred": "The Lufthansa logo within the first 90 minutes is not specified, but afterward until 120 minutes, it is black and white.",
+      "v1": 0.0,
+      "v2": 0.5
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 731,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 726,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "12",
+      "fmt": "Int",
+      "pred": "12",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 728,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "41",
+      "fmt": "Int",
+      "pred": "41",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 494,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "5%",
+      "fmt": "Float",
+      "pred": "1%",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 495,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 488,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "37%",
+      "fmt": "Float",
+      "pred": "37%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 490,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "86%",
+      "fmt": "Float",
+      "pred": "86%",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 485,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "['SE', 'SE Nightshade', 'XSE', 'XSE6', 'TRD', 'LE Hybrid']",
+      "fmt": "List",
+      "pred": "LE, XLE, XLE V6, SE, SE Nightshade, XSE, XSE V6, TRD",
+      "v1": 0.8333333333333334,
+      "v2": 0.8333333333333334
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 487,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "4",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 480,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "red",
+      "fmt": "Str",
+      "pred": "Red",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 482,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "4",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 515,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "5",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 516,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "No",
+      "fmt": "Str",
+      "pred": "no",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 507,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "Little Rock",
+      "fmt": "Str",
+      "pred": "Little Rock",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 509,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "4",
+      "fmt": "Int",
+      "pred": "15 through 18",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 823,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "['Microsoft Office OneNote', 'SOAPWare']",
+      "fmt": "List",
+      "pred": "Microsoft Office OneNote, Windows Journal, Microsoft Educational Pack for Tablet PC, Microsoft Experience Pack for Tablet PC, Sticky Notes, Snipping Tool",
+      "v1": 0.5,
+      "v2": 0.5
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 824,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "Electronic Medical Records",
+      "fmt": "Str",
+      "pred": "Electronic Medical Record",
+      "v1": 1.0,
+      "v2": 1.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 825,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "1",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 929,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "Medical Informatics and HIT Systems",
+      "fmt": "Str",
+      "pred": "\"Wiring\" Healthcare",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 381,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "7",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 382,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "2",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 826,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "2",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 828,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "['Use the Google search engine', 'Pick a small business in your community', 'Pick a specific product that you use frequently']",
+      "fmt": "List",
+      "pred": "Interview some friends and classmates to find out what motivates them. Discuss your differences in perspective.",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 457,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "16.7%",
+      "fmt": "Float",
+      "pred": "6.67%",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 459,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "5",
+      "fmt": "Int",
+      "pred": "2",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 453,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "6",
+      "fmt": "Int",
+      "pred": "3",
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    {
+      "file": "l4_exp10b_full28_dense_t5241.json",
+      "rec": 454,
+      "arm": "dense",
+      "keep": 1.0,
+      "gold": "73.2% ",
+      "fmt": "Float",
+      "pred": "73.2%",
+      "v1": 1.0,
+      "v2": 1.0
+    }
+  ],
+  "dense_crosscheck": {
+    "pred": [],
+    "auto_score": [],
+    "v1": [],
+    "v2": []
+  },
+  "groups": {
+    "ALL": [
+      381,
+      382,
+      453,
+      454,
+      457,
+      459,
+      480,
+      482,
+      485,
+      487,
+      488,
+      490,
+      494,
+      495,
+      507,
+      509,
+      515,
+      516,
+      726,
+      728,
+      730,
+      731,
+      823,
+      824,
+      825,
+      826,
+      828,
+      929
+    ],
+    "MULTI": [
+      381,
+      382,
+      457,
+      459,
+      485,
+      487,
+      494,
+      495,
+      515,
+      516,
+      730,
+      731,
+      823,
+      824
+    ],
+    "SINGLE": [
+      453,
+      454,
+      480,
+      482,
+      488,
+      490,
+      507,
+      509,
+      726,
+      728,
+      825,
+      826,
+      828,
+      929
+    ]
+  },
+  "domains": {
+    "Academic paper": [
+      453,
+      454,
+      457,
+      459
+    ],
+    "Administration/Industry file": [
+      381,
+      382,
+      826,
+      828
+    ],
+    "Brochure": [
+      480,
+      482,
+      485,
+      487
+    ],
+    "Financial report": [
+      488,
+      490,
+      494,
+      495
+    ],
+    "Guidebook": [
+      507,
+      509,
+      515,
+      516
+    ],
+    "Research report / Introduction": [
+      726,
+      728,
+      730,
+      731
+    ],
+    "Tutorial/Workshop": [
+      823,
+      824,
+      825,
+      929
+    ]
+  },
+  "paired": [
+    {
+      "version": "v1",
+      "keep": 10,
+      "group": "ALL",
+      "versus": "g_pool",
+      "n": 28,
+      "wtl": [
+        2,
+        25,
+        1
+      ],
+      "wins": [
+        730,
+        826
+      ],
+      "ties": [
+        381,
+        382,
+        453,
+        454,
+        457,
+        459,
+        480,
+        482,
+        485,
+        487,
+        488,
+        490,
+        494,
+        495,
+        507,
+        509,
+        515,
+        516,
+        726,
+        728,
+        731,
+        823,
+        824,
+        828,
+        929
+      ],
+      "losses": [
+        825
+      ],
+      "mean_diff": 0.017857142857142856,
+      "ci95": [
+        -0.08928571428571429,
+        0.125
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 3.5,
+      "w_minus": 2.5,
+      "w_min": 2.5,
+      "z": 0.2721655269759087,
+      "wilcoxon_normal_p": 0.7854947471183542
+    },
+    {
+      "version": "v1",
+      "keep": 10,
+      "group": "ALL",
+      "versus": "uniform",
+      "n": 28,
+      "wtl": [
+        5,
+        21,
+        2
+      ],
+      "wins": [
+        381,
+        454,
+        726,
+        728,
+        730
+      ],
+      "ties": [
+        382,
+        453,
+        457,
+        459,
+        480,
+        482,
+        485,
+        487,
+        488,
+        490,
+        494,
+        495,
+        507,
+        509,
+        515,
+        516,
+        731,
+        824,
+        826,
+        828,
+        929
+      ],
+      "losses": [
+        823,
+        825
+      ],
+      "mean_diff": 0.10714285714285714,
+      "ci95": [
+        -0.05357142857142857,
+        0.26785714285714285
+      ],
+      "sign_exact_p": 0.453125,
+      "w_plus": 21.5,
+      "w_minus": 6.5,
+      "w_min": 6.5,
+      "z": 1.3181243254912405,
+      "wilcoxon_normal_p": 0.18746203261647496
+    },
+    {
+      "version": "v1",
+      "keep": 10,
+      "group": "ALL",
+      "versus": "dense",
+      "n": 28,
+      "wtl": [
+        3,
+        20,
+        5
+      ],
+      "wins": [
+        381,
+        730,
+        826
+      ],
+      "ties": [
+        382,
+        453,
+        454,
+        457,
+        459,
+        480,
+        482,
+        487,
+        488,
+        490,
+        494,
+        495,
+        509,
+        726,
+        728,
+        731,
+        824,
+        825,
+        828,
+        929
+      ],
+      "losses": [
+        485,
+        507,
+        515,
+        516,
+        823
+      ],
+      "mean_diff": -0.05952380952382143,
+      "ci95": [
+        -0.23214285714285715,
+        0.10714285714285714
+      ],
+      "sign_exact_p": 0.7265625,
+      "w_plus": 13.5,
+      "w_minus": 22.5,
+      "w_min": 13.5,
+      "z": -0.6469966392206304,
+      "wilcoxon_normal_p": 0.5176341185833455
+    },
+    {
+      "version": "v1",
+      "keep": 10,
+      "group": "MULTI",
+      "versus": "g_pool",
+      "n": 14,
+      "wtl": [
+        1,
+        13,
+        0
+      ],
+      "wins": [
+        730
+      ],
+      "ties": [
+        381,
+        382,
+        457,
+        459,
+        485,
+        487,
+        494,
+        495,
+        515,
+        516,
+        731,
+        823,
+        824
+      ],
+      "losses": [],
+      "mean_diff": 0.03571428571428571,
+      "ci95": [
+        0.0,
+        0.10714285714285714
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 1.0,
+      "w_minus": 0,
+      "w_min": 0,
+      "z": 1.0,
+      "wilcoxon_normal_p": 0.31731050786291415
+    },
+    {
+      "version": "v1",
+      "keep": 10,
+      "group": "MULTI",
+      "versus": "uniform",
+      "n": 14,
+      "wtl": [
+        2,
+        11,
+        1
+      ],
+      "wins": [
+        381,
+        730
+      ],
+      "ties": [
+        382,
+        457,
+        459,
+        485,
+        487,
+        494,
+        495,
+        515,
+        516,
+        731,
+        824
+      ],
+      "losses": [
+        823
+      ],
+      "mean_diff": 0.07142857142857142,
+      "ci95": [
+        -0.07142857142857142,
+        0.25
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 4.5,
+      "w_minus": 1.5,
+      "w_min": 1.5,
+      "z": 0.816496580927726,
+      "wilcoxon_normal_p": 0.41421617824252516
+    },
+    {
+      "version": "v1",
+      "keep": 10,
+      "group": "MULTI",
+      "versus": "dense",
+      "n": 14,
+      "wtl": [
+        2,
+        8,
+        4
+      ],
+      "wins": [
+        381,
+        730
+      ],
+      "ties": [
+        382,
+        457,
+        459,
+        487,
+        494,
+        495,
+        731,
+        824
+      ],
+      "losses": [
+        485,
+        515,
+        516,
+        823
+      ],
+      "mean_diff": -0.11904761904764286,
+      "ci95": [
+        -0.39285714285714285,
+        0.14285714285714285
+      ],
+      "sign_exact_p": 0.6875,
+      "w_plus": 6.5,
+      "w_minus": 14.5,
+      "w_min": 6.5,
+      "z": -0.8503904055243743,
+      "wilcoxon_normal_p": 0.39510806859049225
+    },
+    {
+      "version": "v1",
+      "keep": 10,
+      "group": "SINGLE",
+      "versus": "g_pool",
+      "n": 14,
+      "wtl": [
+        1,
+        12,
+        1
+      ],
+      "wins": [
+        826
+      ],
+      "ties": [
+        453,
+        454,
+        480,
+        482,
+        488,
+        490,
+        507,
+        509,
+        726,
+        728,
+        828,
+        929
+      ],
+      "losses": [
+        825
+      ],
+      "mean_diff": 0.0,
+      "ci95": [
+        -0.21428571428571427,
+        0.21428571428571427
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 1.5,
+      "w_minus": 1.5,
+      "w_min": 1.5,
+      "z": 0.0,
+      "wilcoxon_normal_p": 1.0
+    },
+    {
+      "version": "v1",
+      "keep": 10,
+      "group": "SINGLE",
+      "versus": "uniform",
+      "n": 14,
+      "wtl": [
+        3,
+        10,
+        1
+      ],
+      "wins": [
+        454,
+        726,
+        728
+      ],
+      "ties": [
+        453,
+        480,
+        482,
+        488,
+        490,
+        507,
+        509,
+        826,
+        828,
+        929
+      ],
+      "losses": [
+        825
+      ],
+      "mean_diff": 0.14285714285714285,
+      "ci95": [
+        -0.14285714285714285,
+        0.42857142857142855
+      ],
+      "sign_exact_p": 0.625,
+      "w_plus": 7.5,
+      "w_minus": 2.5,
+      "w_min": 2.5,
+      "z": 1.0,
+      "wilcoxon_normal_p": 0.31731050786291415
+    },
+    {
+      "version": "v1",
+      "keep": 10,
+      "group": "SINGLE",
+      "versus": "dense",
+      "n": 14,
+      "wtl": [
+        1,
+        12,
+        1
+      ],
+      "wins": [
+        826
+      ],
+      "ties": [
+        453,
+        454,
+        480,
+        482,
+        488,
+        490,
+        509,
+        726,
+        728,
+        825,
+        828,
+        929
+      ],
+      "losses": [
+        507
+      ],
+      "mean_diff": 0.0,
+      "ci95": [
+        -0.21428571428571427,
+        0.21428571428571427
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 1.5,
+      "w_minus": 1.5,
+      "w_min": 1.5,
+      "z": 0.0,
+      "wilcoxon_normal_p": 1.0
+    },
+    {
+      "version": "v2",
+      "keep": 10,
+      "group": "ALL",
+      "versus": "g_pool",
+      "n": 28,
+      "wtl": [
+        2,
+        25,
+        1
+      ],
+      "wins": [
+        730,
+        826
+      ],
+      "ties": [
+        381,
+        382,
+        453,
+        454,
+        457,
+        459,
+        480,
+        482,
+        485,
+        487,
+        488,
+        490,
+        494,
+        495,
+        507,
+        509,
+        515,
+        516,
+        726,
+        728,
+        731,
+        823,
+        824,
+        828,
+        929
+      ],
+      "losses": [
+        825
+      ],
+      "mean_diff": 0.017857142857142856,
+      "ci95": [
+        -0.08928571428571429,
+        0.125
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 3.5,
+      "w_minus": 2.5,
+      "w_min": 2.5,
+      "z": 0.2721655269759087,
+      "wilcoxon_normal_p": 0.7854947471183542
+    },
+    {
+      "version": "v2",
+      "keep": 10,
+      "group": "ALL",
+      "versus": "uniform",
+      "n": 28,
+      "wtl": [
+        5,
+        21,
+        2
+      ],
+      "wins": [
+        381,
+        454,
+        726,
+        728,
+        730
+      ],
+      "ties": [
+        382,
+        453,
+        457,
+        459,
+        480,
+        482,
+        485,
+        487,
+        488,
+        490,
+        494,
+        495,
+        507,
+        509,
+        515,
+        516,
+        731,
+        824,
+        826,
+        828,
+        929
+      ],
+      "losses": [
+        823,
+        825
+      ],
+      "mean_diff": 0.10714285714285714,
+      "ci95": [
+        -0.05357142857142857,
+        0.26785714285714285
+      ],
+      "sign_exact_p": 0.453125,
+      "w_plus": 21.5,
+      "w_minus": 6.5,
+      "w_min": 6.5,
+      "z": 1.3181243254912405,
+      "wilcoxon_normal_p": 0.18746203261647496
+    },
+    {
+      "version": "v2",
+      "keep": 10,
+      "group": "ALL",
+      "versus": "dense",
+      "n": 28,
+      "wtl": [
+        2,
+        21,
+        5
+      ],
+      "wins": [
+        381,
+        826
+      ],
+      "ties": [
+        382,
+        453,
+        454,
+        457,
+        459,
+        480,
+        482,
+        487,
+        488,
+        490,
+        494,
+        495,
+        509,
+        726,
+        728,
+        730,
+        731,
+        824,
+        825,
+        828,
+        929
+      ],
+      "losses": [
+        485,
+        507,
+        515,
+        516,
+        823
+      ],
+      "mean_diff": -0.07738095238096429,
+      "ci95": [
+        -0.25,
+        0.08333333333332142
+      ],
+      "sign_exact_p": 0.453125,
+      "w_plus": 10.0,
+      "w_minus": 18.0,
+      "w_min": 10.0,
+      "z": -0.7016464154456235,
+      "wilcoxon_normal_p": 0.4828996977801915
+    },
+    {
+      "version": "v2",
+      "keep": 10,
+      "group": "MULTI",
+      "versus": "g_pool",
+      "n": 14,
+      "wtl": [
+        1,
+        13,
+        0
+      ],
+      "wins": [
+        730
+      ],
+      "ties": [
+        381,
+        382,
+        457,
+        459,
+        485,
+        487,
+        494,
+        495,
+        515,
+        516,
+        731,
+        823,
+        824
+      ],
+      "losses": [],
+      "mean_diff": 0.03571428571428571,
+      "ci95": [
+        0.0,
+        0.10714285714285714
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 1.0,
+      "w_minus": 0,
+      "w_min": 0,
+      "z": 1.0,
+      "wilcoxon_normal_p": 0.31731050786291415
+    },
+    {
+      "version": "v2",
+      "keep": 10,
+      "group": "MULTI",
+      "versus": "uniform",
+      "n": 14,
+      "wtl": [
+        2,
+        11,
+        1
+      ],
+      "wins": [
+        381,
+        730
+      ],
+      "ties": [
+        382,
+        457,
+        459,
+        485,
+        487,
+        494,
+        495,
+        515,
+        516,
+        731,
+        824
+      ],
+      "losses": [
+        823
+      ],
+      "mean_diff": 0.07142857142857142,
+      "ci95": [
+        -0.07142857142857142,
+        0.25
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 4.5,
+      "w_minus": 1.5,
+      "w_min": 1.5,
+      "z": 0.816496580927726,
+      "wilcoxon_normal_p": 0.41421617824252516
+    },
+    {
+      "version": "v2",
+      "keep": 10,
+      "group": "MULTI",
+      "versus": "dense",
+      "n": 14,
+      "wtl": [
+        1,
+        9,
+        4
+      ],
+      "wins": [
+        381
+      ],
+      "ties": [
+        382,
+        457,
+        459,
+        487,
+        494,
+        495,
+        730,
+        731,
+        824
+      ],
+      "losses": [
+        485,
+        515,
+        516,
+        823
+      ],
+      "mean_diff": -0.15476190476192858,
+      "ci95": [
+        -0.4047619047619286,
+        0.10714285714285714
+      ],
+      "sign_exact_p": 0.375,
+      "w_plus": 4.0,
+      "w_minus": 11.0,
+      "w_min": 4.0,
+      "z": -0.9615239476408232,
+      "wilcoxon_normal_p": 0.336288790402869
+    },
+    {
+      "version": "v2",
+      "keep": 10,
+      "group": "SINGLE",
+      "versus": "g_pool",
+      "n": 14,
+      "wtl": [
+        1,
+        12,
+        1
+      ],
+      "wins": [
+        826
+      ],
+      "ties": [
+        453,
+        454,
+        480,
+        482,
+        488,
+        490,
+        507,
+        509,
+        726,
+        728,
+        828,
+        929
+      ],
+      "losses": [
+        825
+      ],
+      "mean_diff": 0.0,
+      "ci95": [
+        -0.21428571428571427,
+        0.21428571428571427
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 1.5,
+      "w_minus": 1.5,
+      "w_min": 1.5,
+      "z": 0.0,
+      "wilcoxon_normal_p": 1.0
+    },
+    {
+      "version": "v2",
+      "keep": 10,
+      "group": "SINGLE",
+      "versus": "uniform",
+      "n": 14,
+      "wtl": [
+        3,
+        10,
+        1
+      ],
+      "wins": [
+        454,
+        726,
+        728
+      ],
+      "ties": [
+        453,
+        480,
+        482,
+        488,
+        490,
+        507,
+        509,
+        826,
+        828,
+        929
+      ],
+      "losses": [
+        825
+      ],
+      "mean_diff": 0.14285714285714285,
+      "ci95": [
+        -0.14285714285714285,
+        0.42857142857142855
+      ],
+      "sign_exact_p": 0.625,
+      "w_plus": 7.5,
+      "w_minus": 2.5,
+      "w_min": 2.5,
+      "z": 1.0,
+      "wilcoxon_normal_p": 0.31731050786291415
+    },
+    {
+      "version": "v2",
+      "keep": 10,
+      "group": "SINGLE",
+      "versus": "dense",
+      "n": 14,
+      "wtl": [
+        1,
+        12,
+        1
+      ],
+      "wins": [
+        826
+      ],
+      "ties": [
+        453,
+        454,
+        480,
+        482,
+        488,
+        490,
+        509,
+        726,
+        728,
+        825,
+        828,
+        929
+      ],
+      "losses": [
+        507
+      ],
+      "mean_diff": 0.0,
+      "ci95": [
+        -0.21428571428571427,
+        0.21428571428571427
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 1.5,
+      "w_minus": 1.5,
+      "w_min": 1.5,
+      "z": 0.0,
+      "wilcoxon_normal_p": 1.0
+    },
+    {
+      "version": "v1",
+      "keep": 20,
+      "group": "ALL",
+      "versus": "g_pool",
+      "n": 28,
+      "wtl": [
+        4,
+        24,
+        0
+      ],
+      "wins": [
+        457,
+        485,
+        507,
+        823
+      ],
+      "ties": [
+        381,
+        382,
+        453,
+        454,
+        459,
+        480,
+        482,
+        487,
+        488,
+        490,
+        494,
+        495,
+        509,
+        515,
+        516,
+        726,
+        728,
+        730,
+        731,
+        824,
+        825,
+        826,
+        828,
+        929
+      ],
+      "losses": [],
+      "mean_diff": 0.09523809523810714,
+      "ci95": [
+        0.0059523809523928575,
+        0.2023809523809643
+      ],
+      "sign_exact_p": 0.125,
+      "w_plus": 10.0,
+      "w_minus": 0,
+      "w_min": 0,
+      "z": 1.8411492357966468,
+      "wilcoxon_normal_p": 0.06559969214707193
+    },
+    {
+      "version": "v1",
+      "keep": 20,
+      "group": "ALL",
+      "versus": "uniform",
+      "n": 28,
+      "wtl": [
+        8,
+        19,
+        1
+      ],
+      "wins": [
+        454,
+        457,
+        485,
+        488,
+        490,
+        726,
+        728,
+        823
+      ],
+      "ties": [
+        381,
+        382,
+        453,
+        459,
+        480,
+        482,
+        487,
+        494,
+        495,
+        507,
+        509,
+        515,
+        730,
+        731,
+        824,
+        825,
+        826,
+        828,
+        929
+      ],
+      "losses": [
+        516
+      ],
+      "mean_diff": 0.20833333333332144,
+      "ci95": [
+        0.03571428571428571,
+        0.38690476190475
+      ],
+      "sign_exact_p": 0.0390625,
+      "w_plus": 39.0,
+      "w_minus": 6.0,
+      "w_min": 6.0,
+      "z": 2.0584834431209575,
+      "wilcoxon_normal_p": 0.03954374901622323
+    },
+    {
+      "version": "v1",
+      "keep": 20,
+      "group": "ALL",
+      "versus": "dense",
+      "n": 28,
+      "wtl": [
+        2,
+        24,
+        2
+      ],
+      "wins": [
+        457,
+        730
+      ],
+      "ties": [
+        381,
+        382,
+        453,
+        454,
+        459,
+        480,
+        482,
+        487,
+        488,
+        490,
+        494,
+        495,
+        507,
+        509,
+        515,
+        726,
+        728,
+        731,
+        823,
+        824,
+        825,
+        826,
+        828,
+        929
+      ],
+      "losses": [
+        485,
+        516
+      ],
+      "mean_diff": 0.0,
+      "ci95": [
+        -0.10714285714285714,
+        0.10714285714285714
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 5.0,
+      "w_minus": 5.0,
+      "w_min": 5.0,
+      "z": 0.0,
+      "wilcoxon_normal_p": 1.0
+    },
+    {
+      "version": "v1",
+      "keep": 20,
+      "group": "MULTI",
+      "versus": "g_pool",
+      "n": 14,
+      "wtl": [
+        3,
+        11,
+        0
+      ],
+      "wins": [
+        457,
+        485,
+        823
+      ],
+      "ties": [
+        381,
+        382,
+        459,
+        487,
+        494,
+        495,
+        515,
+        516,
+        730,
+        731,
+        824
+      ],
+      "losses": [],
+      "mean_diff": 0.11904761904764286,
+      "ci95": [
+        0.0,
+        0.2857142857142857
+      ],
+      "sign_exact_p": 0.25,
+      "w_plus": 6.0,
+      "w_minus": 0,
+      "w_min": 0,
+      "z": 1.6035674514745464,
+      "wilcoxon_normal_p": 0.10880943004054569
+    },
+    {
+      "version": "v1",
+      "keep": 20,
+      "group": "MULTI",
+      "versus": "uniform",
+      "n": 14,
+      "wtl": [
+        3,
+        10,
+        1
+      ],
+      "wins": [
+        457,
+        485,
+        823
+      ],
+      "ties": [
+        381,
+        382,
+        459,
+        487,
+        494,
+        495,
+        515,
+        730,
+        731,
+        824
+      ],
+      "losses": [
+        516
+      ],
+      "mean_diff": 0.05952380952378571,
+      "ci95": [
+        -0.1428571428572143,
+        0.2738095238095
+      ],
+      "sign_exact_p": 0.625,
+      "w_plus": 6.5,
+      "w_minus": 3.5,
+      "w_min": 3.5,
+      "z": 0.552344770738994,
+      "wilcoxon_normal_p": 0.5807121621890252
+    },
+    {
+      "version": "v1",
+      "keep": 20,
+      "group": "MULTI",
+      "versus": "dense",
+      "n": 14,
+      "wtl": [
+        2,
+        10,
+        2
+      ],
+      "wins": [
+        457,
+        730
+      ],
+      "ties": [
+        381,
+        382,
+        459,
+        487,
+        494,
+        495,
+        515,
+        731,
+        823,
+        824
+      ],
+      "losses": [
+        485,
+        516
+      ],
+      "mean_diff": 0.0,
+      "ci95": [
+        -0.21428571428571427,
+        0.21428571428571427
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 5.0,
+      "w_minus": 5.0,
+      "w_min": 5.0,
+      "z": 0.0,
+      "wilcoxon_normal_p": 1.0
+    },
+    {
+      "version": "v1",
+      "keep": 20,
+      "group": "SINGLE",
+      "versus": "g_pool",
+      "n": 14,
+      "wtl": [
+        1,
+        13,
+        0
+      ],
+      "wins": [
+        507
+      ],
+      "ties": [
+        453,
+        454,
+        480,
+        482,
+        488,
+        490,
+        509,
+        726,
+        728,
+        825,
+        826,
+        828,
+        929
+      ],
+      "losses": [],
+      "mean_diff": 0.07142857142857142,
+      "ci95": [
+        0.0,
+        0.21428571428571427
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 1.0,
+      "w_minus": 0,
+      "w_min": 0,
+      "z": 1.0,
+      "wilcoxon_normal_p": 0.31731050786291415
+    },
+    {
+      "version": "v1",
+      "keep": 20,
+      "group": "SINGLE",
+      "versus": "uniform",
+      "n": 14,
+      "wtl": [
+        5,
+        9,
+        0
+      ],
+      "wins": [
+        454,
+        488,
+        490,
+        726,
+        728
+      ],
+      "ties": [
+        453,
+        480,
+        482,
+        507,
+        509,
+        825,
+        826,
+        828,
+        929
+      ],
+      "losses": [],
+      "mean_diff": 0.35714285714285715,
+      "ci95": [
+        0.14285714285714285,
+        0.6428571428571429
+      ],
+      "sign_exact_p": 0.0625,
+      "w_plus": 15.0,
+      "w_minus": 0,
+      "w_min": 0,
+      "z": 2.23606797749979,
+      "wilcoxon_normal_p": 0.02534731867746827
+    },
+    {
+      "version": "v1",
+      "keep": 20,
+      "group": "SINGLE",
+      "versus": "dense",
+      "n": 14,
+      "wtl": [
+        0,
+        14,
+        0
+      ],
+      "wins": [],
+      "ties": [
+        453,
+        454,
+        480,
+        482,
+        488,
+        490,
+        507,
+        509,
+        726,
+        728,
+        825,
+        826,
+        828,
+        929
+      ],
+      "losses": [],
+      "mean_diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 0,
+      "w_minus": 0,
+      "w_min": 0,
+      "z": 0.0,
+      "wilcoxon_normal_p": 1.0
+    },
+    {
+      "version": "v2",
+      "keep": 20,
+      "group": "ALL",
+      "versus": "g_pool",
+      "n": 28,
+      "wtl": [
+        4,
+        24,
+        0
+      ],
+      "wins": [
+        457,
+        485,
+        507,
+        823
+      ],
+      "ties": [
+        381,
+        382,
+        453,
+        454,
+        459,
+        480,
+        482,
+        487,
+        488,
+        490,
+        494,
+        495,
+        509,
+        515,
+        516,
+        726,
+        728,
+        730,
+        731,
+        824,
+        825,
+        826,
+        828,
+        929
+      ],
+      "losses": [],
+      "mean_diff": 0.09523809523810714,
+      "ci95": [
+        0.0059523809523928575,
+        0.2023809523809643
+      ],
+      "sign_exact_p": 0.125,
+      "w_plus": 10.0,
+      "w_minus": 0,
+      "w_min": 0,
+      "z": 1.8411492357966468,
+      "wilcoxon_normal_p": 0.06559969214707193
+    },
+    {
+      "version": "v2",
+      "keep": 20,
+      "group": "ALL",
+      "versus": "uniform",
+      "n": 28,
+      "wtl": [
+        8,
+        18,
+        2
+      ],
+      "wins": [
+        454,
+        457,
+        485,
+        488,
+        490,
+        726,
+        728,
+        823
+      ],
+      "ties": [
+        382,
+        453,
+        459,
+        480,
+        482,
+        487,
+        494,
+        495,
+        507,
+        509,
+        515,
+        730,
+        731,
+        824,
+        825,
+        826,
+        828,
+        929
+      ],
+      "losses": [
+        381,
+        516
+      ],
+      "mean_diff": 0.1726190476190357,
+      "ci95": [
+        -0.017857142857142856,
+        0.36309523809521427
+      ],
+      "sign_exact_p": 0.109375,
+      "w_plus": 42.0,
+      "w_minus": 13.0,
+      "w_min": 13.0,
+      "z": 1.5658528167525128,
+      "wilcoxon_normal_p": 0.11738307801855126
+    },
+    {
+      "version": "v2",
+      "keep": 20,
+      "group": "ALL",
+      "versus": "dense",
+      "n": 28,
+      "wtl": [
+        1,
+        25,
+        2
+      ],
+      "wins": [
+        457
+      ],
+      "ties": [
+        381,
+        382,
+        453,
+        454,
+        459,
+        480,
+        482,
+        487,
+        488,
+        490,
+        494,
+        495,
+        507,
+        509,
+        515,
+        726,
+        728,
+        730,
+        731,
+        823,
+        824,
+        825,
+        826,
+        828,
+        929
+      ],
+      "losses": [
+        485,
+        516
+      ],
+      "mean_diff": -0.017857142857142856,
+      "ci95": [
+        -0.125,
+        0.08928571428571429
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 2.5,
+      "w_minus": 3.5,
+      "w_min": 2.5,
+      "z": -0.2721655269759087,
+      "wilcoxon_normal_p": 0.7854947471183542
+    },
+    {
+      "version": "v2",
+      "keep": 20,
+      "group": "MULTI",
+      "versus": "g_pool",
+      "n": 14,
+      "wtl": [
+        3,
+        11,
+        0
+      ],
+      "wins": [
+        457,
+        485,
+        823
+      ],
+      "ties": [
+        381,
+        382,
+        459,
+        487,
+        494,
+        495,
+        515,
+        516,
+        730,
+        731,
+        824
+      ],
+      "losses": [],
+      "mean_diff": 0.11904761904764286,
+      "ci95": [
+        0.0,
+        0.2857142857142857
+      ],
+      "sign_exact_p": 0.25,
+      "w_plus": 6.0,
+      "w_minus": 0,
+      "w_min": 0,
+      "z": 1.6035674514745464,
+      "wilcoxon_normal_p": 0.10880943004054569
+    },
+    {
+      "version": "v2",
+      "keep": 20,
+      "group": "MULTI",
+      "versus": "uniform",
+      "n": 14,
+      "wtl": [
+        3,
+        9,
+        2
+      ],
+      "wins": [
+        457,
+        485,
+        823
+      ],
+      "ties": [
+        382,
+        459,
+        487,
+        494,
+        495,
+        515,
+        730,
+        731,
+        824
+      ],
+      "losses": [
+        381,
+        516
+      ],
+      "mean_diff": -0.011904761904785713,
+      "ci95": [
+        -0.2738095238095714,
+        0.2380952380952143
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 7.0,
+      "w_minus": 8.0,
+      "w_min": 7.0,
+      "z": -0.13736056394868904,
+      "wilcoxon_normal_p": 0.8907458009320663
+    },
+    {
+      "version": "v2",
+      "keep": 20,
+      "group": "MULTI",
+      "versus": "dense",
+      "n": 14,
+      "wtl": [
+        1,
+        11,
+        2
+      ],
+      "wins": [
+        457
+      ],
+      "ties": [
+        381,
+        382,
+        459,
+        487,
+        494,
+        495,
+        515,
+        730,
+        731,
+        823,
+        824
+      ],
+      "losses": [
+        485,
+        516
+      ],
+      "mean_diff": -0.03571428571428571,
+      "ci95": [
+        -0.25,
+        0.17857142857142858
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 2.5,
+      "w_minus": 3.5,
+      "w_min": 2.5,
+      "z": -0.2721655269759087,
+      "wilcoxon_normal_p": 0.7854947471183542
+    },
+    {
+      "version": "v2",
+      "keep": 20,
+      "group": "SINGLE",
+      "versus": "g_pool",
+      "n": 14,
+      "wtl": [
+        1,
+        13,
+        0
+      ],
+      "wins": [
+        507
+      ],
+      "ties": [
+        453,
+        454,
+        480,
+        482,
+        488,
+        490,
+        509,
+        726,
+        728,
+        825,
+        826,
+        828,
+        929
+      ],
+      "losses": [],
+      "mean_diff": 0.07142857142857142,
+      "ci95": [
+        0.0,
+        0.21428571428571427
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 1.0,
+      "w_minus": 0,
+      "w_min": 0,
+      "z": 1.0,
+      "wilcoxon_normal_p": 0.31731050786291415
+    },
+    {
+      "version": "v2",
+      "keep": 20,
+      "group": "SINGLE",
+      "versus": "uniform",
+      "n": 14,
+      "wtl": [
+        5,
+        9,
+        0
+      ],
+      "wins": [
+        454,
+        488,
+        490,
+        726,
+        728
+      ],
+      "ties": [
+        453,
+        480,
+        482,
+        507,
+        509,
+        825,
+        826,
+        828,
+        929
+      ],
+      "losses": [],
+      "mean_diff": 0.35714285714285715,
+      "ci95": [
+        0.14285714285714285,
+        0.6428571428571429
+      ],
+      "sign_exact_p": 0.0625,
+      "w_plus": 15.0,
+      "w_minus": 0,
+      "w_min": 0,
+      "z": 2.23606797749979,
+      "wilcoxon_normal_p": 0.02534731867746827
+    },
+    {
+      "version": "v2",
+      "keep": 20,
+      "group": "SINGLE",
+      "versus": "dense",
+      "n": 14,
+      "wtl": [
+        0,
+        14,
+        0
+      ],
+      "wins": [],
+      "ties": [
+        453,
+        454,
+        480,
+        482,
+        488,
+        490,
+        507,
+        509,
+        726,
+        728,
+        825,
+        826,
+        828,
+        929
+      ],
+      "losses": [],
+      "mean_diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 0,
+      "w_minus": 0,
+      "w_min": 0,
+      "z": 0.0,
+      "wilcoxon_normal_p": 1.0
+    },
+    {
+      "version": "v1",
+      "keep": 30,
+      "group": "ALL",
+      "versus": "g_pool",
+      "n": 28,
+      "wtl": [
+        4,
+        24,
+        0
+      ],
+      "wins": [
+        457,
+        485,
+        507,
+        516
+      ],
+      "ties": [
+        381,
+        382,
+        453,
+        454,
+        459,
+        480,
+        482,
+        487,
+        488,
+        490,
+        494,
+        495,
+        509,
+        515,
+        726,
+        728,
+        730,
+        731,
+        823,
+        824,
+        825,
+        826,
+        828,
+        929
+      ],
+      "losses": [],
+      "mean_diff": 0.13095238095239287,
+      "ci95": [
+        0.023809523809535715,
+        0.26190476190478573
+      ],
+      "sign_exact_p": 0.125,
+      "w_plus": 10.0,
+      "w_minus": 0,
+      "w_min": 0,
+      "z": 1.889822365046136,
+      "wilcoxon_normal_p": 0.058781721355358904
+    },
+    {
+      "version": "v1",
+      "keep": 30,
+      "group": "ALL",
+      "versus": "uniform",
+      "n": 28,
+      "wtl": [
+        4,
+        22,
+        2
+      ],
+      "wins": [
+        457,
+        485,
+        490,
+        823
+      ],
+      "ties": [
+        381,
+        453,
+        454,
+        459,
+        480,
+        482,
+        487,
+        488,
+        494,
+        495,
+        507,
+        509,
+        515,
+        516,
+        726,
+        728,
+        730,
+        731,
+        824,
+        825,
+        828,
+        929
+      ],
+      "losses": [
+        382,
+        826
+      ],
+      "mean_diff": 0.047619047619035716,
+      "ci95": [
+        -0.10714285714285714,
+        0.20238095238092857
+      ],
+      "sign_exact_p": 0.6875,
+      "w_plus": 12.0,
+      "w_minus": 9.0,
+      "w_min": 9.0,
+      "z": 0.3234983196103152,
+      "wilcoxon_normal_p": 0.7463178799324554
+    },
+    {
+      "version": "v1",
+      "keep": 30,
+      "group": "ALL",
+      "versus": "dense",
+      "n": 28,
+      "wtl": [
+        2,
+        26,
+        0
+      ],
+      "wins": [
+        457,
+        730
+      ],
+      "ties": [
+        381,
+        382,
+        453,
+        454,
+        459,
+        480,
+        482,
+        485,
+        487,
+        488,
+        490,
+        494,
+        495,
+        507,
+        509,
+        515,
+        516,
+        726,
+        728,
+        731,
+        823,
+        824,
+        825,
+        826,
+        828,
+        929
+      ],
+      "losses": [],
+      "mean_diff": 0.05357142857142857,
+      "ci95": [
+        0.0,
+        0.14285714285714285
+      ],
+      "sign_exact_p": 0.5,
+      "w_plus": 3.0,
+      "w_minus": 0,
+      "w_min": 0,
+      "z": 1.3416407864998738,
+      "wilcoxon_normal_p": 0.17971249487899985
+    },
+    {
+      "version": "v1",
+      "keep": 30,
+      "group": "MULTI",
+      "versus": "g_pool",
+      "n": 14,
+      "wtl": [
+        3,
+        11,
+        0
+      ],
+      "wins": [
+        457,
+        485,
+        516
+      ],
+      "ties": [
+        381,
+        382,
+        459,
+        487,
+        494,
+        495,
+        515,
+        730,
+        731,
+        823,
+        824
+      ],
+      "losses": [],
+      "mean_diff": 0.19047619047621428,
+      "ci95": [
+        0.0,
+        0.4047619047619286
+      ],
+      "sign_exact_p": 0.25,
+      "w_plus": 6.0,
+      "w_minus": 0,
+      "w_min": 0,
+      "z": 1.632993161855452,
+      "wilcoxon_normal_p": 0.10247043485974944
+    },
+    {
+      "version": "v1",
+      "keep": 30,
+      "group": "MULTI",
+      "versus": "uniform",
+      "n": 14,
+      "wtl": [
+        3,
+        10,
+        1
+      ],
+      "wins": [
+        457,
+        485,
+        823
+      ],
+      "ties": [
+        381,
+        459,
+        487,
+        494,
+        495,
+        515,
+        516,
+        730,
+        731,
+        824
+      ],
+      "losses": [
+        382
+      ],
+      "mean_diff": 0.09523809523807143,
+      "ci95": [
+        -0.14285714285714285,
+        0.32142857142857145
+      ],
+      "sign_exact_p": 0.625,
+      "w_plus": 6.5,
+      "w_minus": 3.5,
+      "w_min": 3.5,
+      "z": 0.552344770738994,
+      "wilcoxon_normal_p": 0.5807121621890252
+    },
+    {
+      "version": "v1",
+      "keep": 30,
+      "group": "MULTI",
+      "versus": "dense",
+      "n": 14,
+      "wtl": [
+        2,
+        12,
+        0
+      ],
+      "wins": [
+        457,
+        730
+      ],
+      "ties": [
+        381,
+        382,
+        459,
+        485,
+        487,
+        494,
+        495,
+        515,
+        516,
+        731,
+        823,
+        824
+      ],
+      "losses": [],
+      "mean_diff": 0.10714285714285714,
+      "ci95": [
+        0.0,
+        0.2857142857142857
+      ],
+      "sign_exact_p": 0.5,
+      "w_plus": 3.0,
+      "w_minus": 0,
+      "w_min": 0,
+      "z": 1.3416407864998738,
+      "wilcoxon_normal_p": 0.17971249487899985
+    },
+    {
+      "version": "v1",
+      "keep": 30,
+      "group": "SINGLE",
+      "versus": "g_pool",
+      "n": 14,
+      "wtl": [
+        1,
+        13,
+        0
+      ],
+      "wins": [
+        507
+      ],
+      "ties": [
+        453,
+        454,
+        480,
+        482,
+        488,
+        490,
+        509,
+        726,
+        728,
+        825,
+        826,
+        828,
+        929
+      ],
+      "losses": [],
+      "mean_diff": 0.07142857142857142,
+      "ci95": [
+        0.0,
+        0.21428571428571427
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 1.0,
+      "w_minus": 0,
+      "w_min": 0,
+      "z": 1.0,
+      "wilcoxon_normal_p": 0.31731050786291415
+    },
+    {
+      "version": "v1",
+      "keep": 30,
+      "group": "SINGLE",
+      "versus": "uniform",
+      "n": 14,
+      "wtl": [
+        1,
+        12,
+        1
+      ],
+      "wins": [
+        490
+      ],
+      "ties": [
+        453,
+        454,
+        480,
+        482,
+        488,
+        507,
+        509,
+        726,
+        728,
+        825,
+        828,
+        929
+      ],
+      "losses": [
+        826
+      ],
+      "mean_diff": 0.0,
+      "ci95": [
+        -0.21428571428571427,
+        0.21428571428571427
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 1.5,
+      "w_minus": 1.5,
+      "w_min": 1.5,
+      "z": 0.0,
+      "wilcoxon_normal_p": 1.0
+    },
+    {
+      "version": "v1",
+      "keep": 30,
+      "group": "SINGLE",
+      "versus": "dense",
+      "n": 14,
+      "wtl": [
+        0,
+        14,
+        0
+      ],
+      "wins": [],
+      "ties": [
+        453,
+        454,
+        480,
+        482,
+        488,
+        490,
+        507,
+        509,
+        726,
+        728,
+        825,
+        826,
+        828,
+        929
+      ],
+      "losses": [],
+      "mean_diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 0,
+      "w_minus": 0,
+      "w_min": 0,
+      "z": 0.0,
+      "wilcoxon_normal_p": 1.0
+    },
+    {
+      "version": "v2",
+      "keep": 30,
+      "group": "ALL",
+      "versus": "g_pool",
+      "n": 28,
+      "wtl": [
+        4,
+        24,
+        0
+      ],
+      "wins": [
+        457,
+        485,
+        507,
+        516
+      ],
+      "ties": [
+        381,
+        382,
+        453,
+        454,
+        459,
+        480,
+        482,
+        487,
+        488,
+        490,
+        494,
+        495,
+        509,
+        515,
+        726,
+        728,
+        730,
+        731,
+        823,
+        824,
+        825,
+        826,
+        828,
+        929
+      ],
+      "losses": [],
+      "mean_diff": 0.13095238095239287,
+      "ci95": [
+        0.023809523809535715,
+        0.26190476190478573
+      ],
+      "sign_exact_p": 0.125,
+      "w_plus": 10.0,
+      "w_minus": 0,
+      "w_min": 0,
+      "z": 1.889822365046136,
+      "wilcoxon_normal_p": 0.058781721355358904
+    },
+    {
+      "version": "v2",
+      "keep": 30,
+      "group": "ALL",
+      "versus": "uniform",
+      "n": 28,
+      "wtl": [
+        4,
+        21,
+        3
+      ],
+      "wins": [
+        457,
+        485,
+        490,
+        823
+      ],
+      "ties": [
+        453,
+        454,
+        459,
+        480,
+        482,
+        487,
+        488,
+        494,
+        495,
+        507,
+        509,
+        515,
+        516,
+        726,
+        728,
+        730,
+        731,
+        824,
+        825,
+        828,
+        929
+      ],
+      "losses": [
+        381,
+        382,
+        826
+      ],
+      "mean_diff": 0.011904761904749999,
+      "ci95": [
+        -0.15476190476192858,
+        0.17857142857142858
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 13.0,
+      "w_minus": 15.0,
+      "w_min": 13.0,
+      "z": -0.17541160386140586,
+      "wilcoxon_normal_p": 0.8607562233837368
+    },
+    {
+      "version": "v2",
+      "keep": 30,
+      "group": "ALL",
+      "versus": "dense",
+      "n": 28,
+      "wtl": [
+        1,
+        27,
+        0
+      ],
+      "wins": [
+        457
+      ],
+      "ties": [
+        381,
+        382,
+        453,
+        454,
+        459,
+        480,
+        482,
+        485,
+        487,
+        488,
+        490,
+        494,
+        495,
+        507,
+        509,
+        515,
+        516,
+        726,
+        728,
+        730,
+        731,
+        823,
+        824,
+        825,
+        826,
+        828,
+        929
+      ],
+      "losses": [],
+      "mean_diff": 0.03571428571428571,
+      "ci95": [
+        0.0,
+        0.10714285714285714
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 1.0,
+      "w_minus": 0,
+      "w_min": 0,
+      "z": 1.0,
+      "wilcoxon_normal_p": 0.31731050786291415
+    },
+    {
+      "version": "v2",
+      "keep": 30,
+      "group": "MULTI",
+      "versus": "g_pool",
+      "n": 14,
+      "wtl": [
+        3,
+        11,
+        0
+      ],
+      "wins": [
+        457,
+        485,
+        516
+      ],
+      "ties": [
+        381,
+        382,
+        459,
+        487,
+        494,
+        495,
+        515,
+        730,
+        731,
+        823,
+        824
+      ],
+      "losses": [],
+      "mean_diff": 0.19047619047621428,
+      "ci95": [
+        0.0,
+        0.4047619047619286
+      ],
+      "sign_exact_p": 0.25,
+      "w_plus": 6.0,
+      "w_minus": 0,
+      "w_min": 0,
+      "z": 1.632993161855452,
+      "wilcoxon_normal_p": 0.10247043485974944
+    },
+    {
+      "version": "v2",
+      "keep": 30,
+      "group": "MULTI",
+      "versus": "uniform",
+      "n": 14,
+      "wtl": [
+        3,
+        9,
+        2
+      ],
+      "wins": [
+        457,
+        485,
+        823
+      ],
+      "ties": [
+        459,
+        487,
+        494,
+        495,
+        515,
+        516,
+        730,
+        731,
+        824
+      ],
+      "losses": [
+        381,
+        382
+      ],
+      "mean_diff": 0.023809523809499997,
+      "ci95": [
+        -0.25,
+        0.297619047619
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 7.0,
+      "w_minus": 8.0,
+      "w_min": 7.0,
+      "z": -0.13736056394868904,
+      "wilcoxon_normal_p": 0.8907458009320663
+    },
+    {
+      "version": "v2",
+      "keep": 30,
+      "group": "MULTI",
+      "versus": "dense",
+      "n": 14,
+      "wtl": [
+        1,
+        13,
+        0
+      ],
+      "wins": [
+        457
+      ],
+      "ties": [
+        381,
+        382,
+        459,
+        485,
+        487,
+        494,
+        495,
+        515,
+        516,
+        730,
+        731,
+        823,
+        824
+      ],
+      "losses": [],
+      "mean_diff": 0.07142857142857142,
+      "ci95": [
+        0.0,
+        0.21428571428571427
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 1.0,
+      "w_minus": 0,
+      "w_min": 0,
+      "z": 1.0,
+      "wilcoxon_normal_p": 0.31731050786291415
+    },
+    {
+      "version": "v2",
+      "keep": 30,
+      "group": "SINGLE",
+      "versus": "g_pool",
+      "n": 14,
+      "wtl": [
+        1,
+        13,
+        0
+      ],
+      "wins": [
+        507
+      ],
+      "ties": [
+        453,
+        454,
+        480,
+        482,
+        488,
+        490,
+        509,
+        726,
+        728,
+        825,
+        826,
+        828,
+        929
+      ],
+      "losses": [],
+      "mean_diff": 0.07142857142857142,
+      "ci95": [
+        0.0,
+        0.21428571428571427
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 1.0,
+      "w_minus": 0,
+      "w_min": 0,
+      "z": 1.0,
+      "wilcoxon_normal_p": 0.31731050786291415
+    },
+    {
+      "version": "v2",
+      "keep": 30,
+      "group": "SINGLE",
+      "versus": "uniform",
+      "n": 14,
+      "wtl": [
+        1,
+        12,
+        1
+      ],
+      "wins": [
+        490
+      ],
+      "ties": [
+        453,
+        454,
+        480,
+        482,
+        488,
+        507,
+        509,
+        726,
+        728,
+        825,
+        828,
+        929
+      ],
+      "losses": [
+        826
+      ],
+      "mean_diff": 0.0,
+      "ci95": [
+        -0.21428571428571427,
+        0.21428571428571427
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 1.5,
+      "w_minus": 1.5,
+      "w_min": 1.5,
+      "z": 0.0,
+      "wilcoxon_normal_p": 1.0
+    },
+    {
+      "version": "v2",
+      "keep": 30,
+      "group": "SINGLE",
+      "versus": "dense",
+      "n": 14,
+      "wtl": [
+        0,
+        14,
+        0
+      ],
+      "wins": [],
+      "ties": [
+        453,
+        454,
+        480,
+        482,
+        488,
+        490,
+        507,
+        509,
+        726,
+        728,
+        825,
+        826,
+        828,
+        929
+      ],
+      "losses": [],
+      "mean_diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "sign_exact_p": 1.0,
+      "w_plus": 0,
+      "w_minus": 0,
+      "w_min": 0,
+      "z": 0.0,
+      "wilcoxon_normal_p": 1.0
+    }
+  ],
+  "accuracy": [
+    {
+      "version": "v1",
+      "keep": 10,
+      "group": "ALL",
+      "n": 28,
+      "g_pool": 0.3273809523809524,
+      "uniform": 0.23809523809523808,
+      "pquest_v3": 0.34523809523809523,
+      "dense": 0.40476190476190477
+    },
+    {
+      "version": "v1",
+      "keep": 10,
+      "group": "MULTI",
+      "n": 14,
+      "g_pool": 0.15476190476190477,
+      "uniform": 0.11904761904761904,
+      "pquest_v3": 0.19047619047619047,
+      "dense": 0.30952380952380953
+    },
+    {
+      "version": "v1",
+      "keep": 10,
+      "group": "SINGLE",
+      "n": 14,
+      "g_pool": 0.5,
+      "uniform": 0.35714285714285715,
+      "pquest_v3": 0.5,
+      "dense": 0.5
+    },
+    {
+      "version": "v1",
+      "keep": 10,
+      "group": "Academic paper",
+      "n": 4,
+      "g_pool": 0.25,
+      "uniform": 0.0,
+      "pquest_v3": 0.25,
+      "dense": 0.25
+    },
+    {
+      "version": "v1",
+      "keep": 10,
+      "group": "Administration/Industry file",
+      "n": 4,
+      "g_pool": 0.25,
+      "uniform": 0.25,
+      "pquest_v3": 0.5,
+      "dense": 0.0
+    },
+    {
+      "version": "v1",
+      "keep": 10,
+      "group": "Brochure",
+      "n": 4,
+      "g_pool": 0.2916666666666667,
+      "uniform": 0.2916666666666667,
+      "pquest_v3": 0.2916666666666667,
+      "dense": 0.45833333333333337
+    },
+    {
+      "version": "v1",
+      "keep": 10,
+      "group": "Financial report",
+      "n": 4,
+      "g_pool": 0.5,
+      "uniform": 0.5,
+      "pquest_v3": 0.5,
+      "dense": 0.5
+    },
+    {
+      "version": "v1",
+      "keep": 10,
+      "group": "Guidebook",
+      "n": 4,
+      "g_pool": 0.0,
+      "uniform": 0.0,
+      "pquest_v3": 0.0,
+      "dense": 0.75
+    },
+    {
+      "version": "v1",
+      "keep": 10,
+      "group": "Research report / Introduction",
+      "n": 4,
+      "g_pool": 0.5,
+      "uniform": 0.0,
+      "pquest_v3": 0.625,
+      "dense": 0.5
+    },
+    {
+      "version": "v1",
+      "keep": 10,
+      "group": "Tutorial/Workshop",
+      "n": 4,
+      "g_pool": 0.5,
+      "uniform": 0.625,
+      "pquest_v3": 0.25,
+      "dense": 0.375
+    },
+    {
+      "version": "v2",
+      "keep": 10,
+      "group": "ALL",
+      "n": 28,
+      "g_pool": 0.3273809523809524,
+      "uniform": 0.23809523809523808,
+      "pquest_v3": 0.34523809523809523,
+      "dense": 0.4226190476190476
+    },
+    {
+      "version": "v2",
+      "keep": 10,
+      "group": "MULTI",
+      "n": 14,
+      "g_pool": 0.15476190476190477,
+      "uniform": 0.11904761904761904,
+      "pquest_v3": 0.19047619047619047,
+      "dense": 0.34523809523809523
+    },
+    {
+      "version": "v2",
+      "keep": 10,
+      "group": "SINGLE",
+      "n": 14,
+      "g_pool": 0.5,
+      "uniform": 0.35714285714285715,
+      "pquest_v3": 0.5,
+      "dense": 0.5
+    },
+    {
+      "version": "v2",
+      "keep": 10,
+      "group": "Academic paper",
+      "n": 4,
+      "g_pool": 0.25,
+      "uniform": 0.0,
+      "pquest_v3": 0.25,
+      "dense": 0.25
+    },
+    {
+      "version": "v2",
+      "keep": 10,
+      "group": "Administration/Industry file",
+      "n": 4,
+      "g_pool": 0.25,
+      "uniform": 0.25,
+      "pquest_v3": 0.5,
+      "dense": 0.0
+    },
+    {
+      "version": "v2",
+      "keep": 10,
+      "group": "Brochure",
+      "n": 4,
+      "g_pool": 0.2916666666666667,
+      "uniform": 0.2916666666666667,
+      "pquest_v3": 0.2916666666666667,
+      "dense": 0.45833333333333337
+    },
+    {
+      "version": "v2",
+      "keep": 10,
+      "group": "Financial report",
+      "n": 4,
+      "g_pool": 0.5,
+      "uniform": 0.5,
+      "pquest_v3": 0.5,
+      "dense": 0.5
+    },
+    {
+      "version": "v2",
+      "keep": 10,
+      "group": "Guidebook",
+      "n": 4,
+      "g_pool": 0.0,
+      "uniform": 0.0,
+      "pquest_v3": 0.0,
+      "dense": 0.75
+    },
+    {
+      "version": "v2",
+      "keep": 10,
+      "group": "Research report / Introduction",
+      "n": 4,
+      "g_pool": 0.5,
+      "uniform": 0.0,
+      "pquest_v3": 0.625,
+      "dense": 0.625
+    },
+    {
+      "version": "v2",
+      "keep": 10,
+      "group": "Tutorial/Workshop",
+      "n": 4,
+      "g_pool": 0.5,
+      "uniform": 0.625,
+      "pquest_v3": 0.25,
+      "dense": 0.375
+    },
+    {
+      "version": "v1",
+      "keep": 20,
+      "group": "ALL",
+      "n": 28,
+      "g_pool": 0.30952380952380953,
+      "uniform": 0.19642857142857142,
+      "pquest_v3": 0.40476190476190477,
+      "dense": 0.40476190476190477
+    },
+    {
+      "version": "v1",
+      "keep": 20,
+      "group": "MULTI",
+      "n": 14,
+      "g_pool": 0.19047619047619047,
+      "uniform": 0.25,
+      "pquest_v3": 0.30952380952380953,
+      "dense": 0.30952380952380953
+    },
+    {
+      "version": "v1",
+      "keep": 20,
+      "group": "SINGLE",
+      "n": 14,
+      "g_pool": 0.42857142857142855,
+      "uniform": 0.14285714285714285,
+      "pquest_v3": 0.5,
+      "dense": 0.5
+    },
+    {
+      "version": "v1",
+      "keep": 20,
+      "group": "Academic paper",
+      "n": 4,
+      "g_pool": 0.25,
+      "uniform": 0.0,
+      "pquest_v3": 0.5,
+      "dense": 0.25
+    },
+    {
+      "version": "v1",
+      "keep": 20,
+      "group": "Administration/Industry file",
+      "n": 4,
+      "g_pool": 0.0,
+      "uniform": 0.0,
+      "pquest_v3": 0.0,
+      "dense": 0.0
+    },
+    {
+      "version": "v1",
+      "keep": 20,
+      "group": "Brochure",
+      "n": 4,
+      "g_pool": 0.2916666666666667,
+      "uniform": 0.25,
+      "pquest_v3": 0.3333333333333333,
+      "dense": 0.45833333333333337
+    },
+    {
+      "version": "v1",
+      "keep": 20,
+      "group": "Financial report",
+      "n": 4,
+      "g_pool": 0.5,
+      "uniform": 0.0,
+      "pquest_v3": 0.5,
+      "dense": 0.5
+    },
+    {
+      "version": "v1",
+      "keep": 20,
+      "group": "Guidebook",
+      "n": 4,
+      "g_pool": 0.25,
+      "uniform": 0.75,
+      "pquest_v3": 0.5,
+      "dense": 0.75
+    },
+    {
+      "version": "v1",
+      "keep": 20,
+      "group": "Research report / Introduction",
+      "n": 4,
+      "g_pool": 0.625,
+      "uniform": 0.125,
+      "pquest_v3": 0.625,
+      "dense": 0.5
+    },
+    {
+      "version": "v1",
+      "keep": 20,
+      "group": "Tutorial/Workshop",
+      "n": 4,
+      "g_pool": 0.25,
+      "uniform": 0.25,
+      "pquest_v3": 0.375,
+      "dense": 0.375
+    },
+    {
+      "version": "v2",
+      "keep": 20,
+      "group": "ALL",
+      "n": 28,
+      "g_pool": 0.30952380952380953,
+      "uniform": 0.23214285714285715,
+      "pquest_v3": 0.40476190476190477,
+      "dense": 0.4226190476190476
+    },
+    {
+      "version": "v2",
+      "keep": 20,
+      "group": "MULTI",
+      "n": 14,
+      "g_pool": 0.19047619047619047,
+      "uniform": 0.32142857142857145,
+      "pquest_v3": 0.30952380952380953,
+      "dense": 0.34523809523809523
+    },
+    {
+      "version": "v2",
+      "keep": 20,
+      "group": "SINGLE",
+      "n": 14,
+      "g_pool": 0.42857142857142855,
+      "uniform": 0.14285714285714285,
+      "pquest_v3": 0.5,
+      "dense": 0.5
+    },
+    {
+      "version": "v2",
+      "keep": 20,
+      "group": "Academic paper",
+      "n": 4,
+      "g_pool": 0.25,
+      "uniform": 0.0,
+      "pquest_v3": 0.5,
+      "dense": 0.25
+    },
+    {
+      "version": "v2",
+      "keep": 20,
+      "group": "Administration/Industry file",
+      "n": 4,
+      "g_pool": 0.0,
+      "uniform": 0.25,
+      "pquest_v3": 0.0,
+      "dense": 0.0
+    },
+    {
+      "version": "v2",
+      "keep": 20,
+      "group": "Brochure",
+      "n": 4,
+      "g_pool": 0.2916666666666667,
+      "uniform": 0.25,
+      "pquest_v3": 0.3333333333333333,
+      "dense": 0.45833333333333337
+    },
+    {
+      "version": "v2",
+      "keep": 20,
+      "group": "Financial report",
+      "n": 4,
+      "g_pool": 0.5,
+      "uniform": 0.0,
+      "pquest_v3": 0.5,
+      "dense": 0.5
+    },
+    {
+      "version": "v2",
+      "keep": 20,
+      "group": "Guidebook",
+      "n": 4,
+      "g_pool": 0.25,
+      "uniform": 0.75,
+      "pquest_v3": 0.5,
+      "dense": 0.75
+    },
+    {
+      "version": "v2",
+      "keep": 20,
+      "group": "Research report / Introduction",
+      "n": 4,
+      "g_pool": 0.625,
+      "uniform": 0.125,
+      "pquest_v3": 0.625,
+      "dense": 0.625
+    },
+    {
+      "version": "v2",
+      "keep": 20,
+      "group": "Tutorial/Workshop",
+      "n": 4,
+      "g_pool": 0.25,
+      "uniform": 0.25,
+      "pquest_v3": 0.375,
+      "dense": 0.375
+    },
+    {
+      "version": "v1",
+      "keep": 30,
+      "group": "ALL",
+      "n": 28,
+      "g_pool": 0.3273809523809524,
+      "uniform": 0.4107142857142857,
+      "pquest_v3": 0.4583333333333333,
+      "dense": 0.40476190476190477
+    },
+    {
+      "version": "v1",
+      "keep": 30,
+      "group": "MULTI",
+      "n": 14,
+      "g_pool": 0.2261904761904762,
+      "uniform": 0.32142857142857145,
+      "pquest_v3": 0.4166666666666667,
+      "dense": 0.30952380952380953
+    },
+    {
+      "version": "v1",
+      "keep": 30,
+      "group": "SINGLE",
+      "n": 14,
+      "g_pool": 0.42857142857142855,
+      "uniform": 0.5,
+      "pquest_v3": 0.5,
+      "dense": 0.5
+    },
+    {
+      "version": "v1",
+      "keep": 30,
+      "group": "Academic paper",
+      "n": 4,
+      "g_pool": 0.25,
+      "uniform": 0.25,
+      "pquest_v3": 0.5,
+      "dense": 0.25
+    },
+    {
+      "version": "v1",
+      "keep": 30,
+      "group": "Administration/Industry file",
+      "n": 4,
+      "g_pool": 0.0,
+      "uniform": 0.5,
+      "pquest_v3": 0.0,
+      "dense": 0.0
+    },
+    {
+      "version": "v1",
+      "keep": 30,
+      "group": "Brochure",
+      "n": 4,
+      "g_pool": 0.2916666666666667,
+      "uniform": 0.25,
+      "pquest_v3": 0.45833333333333337,
+      "dense": 0.45833333333333337
+    },
+    {
+      "version": "v1",
+      "keep": 30,
+      "group": "Financial report",
+      "n": 4,
+      "g_pool": 0.5,
+      "uniform": 0.25,
+      "pquest_v3": 0.5,
+      "dense": 0.5
+    },
+    {
+      "version": "v1",
+      "keep": 30,
+      "group": "Guidebook",
+      "n": 4,
+      "g_pool": 0.25,
+      "uniform": 0.75,
+      "pquest_v3": 0.75,
+      "dense": 0.75
+    },
+    {
+      "version": "v1",
+      "keep": 30,
+      "group": "Research report / Introduction",
+      "n": 4,
+      "g_pool": 0.625,
+      "uniform": 0.625,
+      "pquest_v3": 0.625,
+      "dense": 0.5
+    },
+    {
+      "version": "v1",
+      "keep": 30,
+      "group": "Tutorial/Workshop",
+      "n": 4,
+      "g_pool": 0.375,
+      "uniform": 0.25,
+      "pquest_v3": 0.375,
+      "dense": 0.375
+    },
+    {
+      "version": "v2",
+      "keep": 30,
+      "group": "ALL",
+      "n": 28,
+      "g_pool": 0.3273809523809524,
+      "uniform": 0.44642857142857145,
+      "pquest_v3": 0.4583333333333333,
+      "dense": 0.4226190476190476
+    },
+    {
+      "version": "v2",
+      "keep": 30,
+      "group": "MULTI",
+      "n": 14,
+      "g_pool": 0.2261904761904762,
+      "uniform": 0.39285714285714285,
+      "pquest_v3": 0.4166666666666667,
+      "dense": 0.34523809523809523
+    },
+    {
+      "version": "v2",
+      "keep": 30,
+      "group": "SINGLE",
+      "n": 14,
+      "g_pool": 0.42857142857142855,
+      "uniform": 0.5,
+      "pquest_v3": 0.5,
+      "dense": 0.5
+    },
+    {
+      "version": "v2",
+      "keep": 30,
+      "group": "Academic paper",
+      "n": 4,
+      "g_pool": 0.25,
+      "uniform": 0.25,
+      "pquest_v3": 0.5,
+      "dense": 0.25
+    },
+    {
+      "version": "v2",
+      "keep": 30,
+      "group": "Administration/Industry file",
+      "n": 4,
+      "g_pool": 0.0,
+      "uniform": 0.75,
+      "pquest_v3": 0.0,
+      "dense": 0.0
+    },
+    {
+      "version": "v2",
+      "keep": 30,
+      "group": "Brochure",
+      "n": 4,
+      "g_pool": 0.2916666666666667,
+      "uniform": 0.25,
+      "pquest_v3": 0.45833333333333337,
+      "dense": 0.45833333333333337
+    },
+    {
+      "version": "v2",
+      "keep": 30,
+      "group": "Financial report",
+      "n": 4,
+      "g_pool": 0.5,
+      "uniform": 0.25,
+      "pquest_v3": 0.5,
+      "dense": 0.5
+    },
+    {
+      "version": "v2",
+      "keep": 30,
+      "group": "Guidebook",
+      "n": 4,
+      "g_pool": 0.25,
+      "uniform": 0.75,
+      "pquest_v3": 0.75,
+      "dense": 0.75
+    },
+    {
+      "version": "v2",
+      "keep": 30,
+      "group": "Research report / Introduction",
+      "n": 4,
+      "g_pool": 0.625,
+      "uniform": 0.625,
+      "pquest_v3": 0.625,
+      "dense": 0.625
+    },
+    {
+      "version": "v2",
+      "keep": 30,
+      "group": "Tutorial/Workshop",
+      "n": 4,
+      "g_pool": 0.375,
+      "uniform": 0.25,
+      "pquest_v3": 0.375,
+      "dense": 0.375
+    }
+  ],
+  "evidence": [
+    {
+      "keep": 10,
+      "arm": "g_pool",
+      "ev_min": 0.07155,
+      "snr": 0.9494071428571429
+    },
+    {
+      "keep": 10,
+      "arm": "uniform",
+      "ev_min": 0.09947857142857143,
+      "snr": 0.9931714285714286
+    },
+    {
+      "keep": 10,
+      "arm": "pquest_v3",
+      "ev_min": 0.10861428571428572,
+      "snr": 1.5484428571428572
+    },
+    {
+      "keep": 20,
+      "arm": "g_pool",
+      "ev_min": 0.14732857142857142,
+      "snr": 0.9342
+    },
+    {
+      "keep": 20,
+      "arm": "uniform",
+      "ev_min": 0.20035714285714284,
+      "snr": 0.9979714285714285
+    },
+    {
+      "keep": 20,
+      "arm": "pquest_v3",
+      "ev_min": 0.21771428571428572,
+      "snr": 1.533707142857143
+    },
+    {
+      "keep": 30,
+      "arm": "g_pool",
+      "ev_min": 0.2289857142857143,
+      "snr": 0.93485
+    },
+    {
+      "keep": 30,
+      "arm": "uniform",
+      "ev_min": 0.3005857142857143,
+      "snr": 0.9993714285714286
+    },
+    {
+      "keep": 30,
+      "arm": "pquest_v3",
+      "ev_min": 0.32872142857142855,
+      "snr": 1.5328285714285714
+    }
+  ],
+  "edge": [
+    {
+      "exp": "5",
+      "keep": 10,
+      "arm": "alpha_0.0",
+      "counts": [
+        6,
+        10,
+        32,
+        6
+      ],
+      "means": [
+        0.18461666666666668,
+        0.10214999999999999,
+        0.0799625,
+        0.11796666666666666
+      ]
+    },
+    {
+      "exp": "5",
+      "keep": 10,
+      "arm": "alpha_0.5",
+      "counts": [
+        6,
+        10,
+        32,
+        6
+      ],
+      "means": [
+        0.17383333333333334,
+        0.10369,
+        0.0831625,
+        0.10919999999999999
+      ]
+    },
+    {
+      "exp": "5",
+      "keep": 10,
+      "arm": "alpha_1.0",
+      "counts": [
+        6,
+        10,
+        32,
+        6
+      ],
+      "means": [
+        0.1182,
+        0.0998,
+        0.0998,
+        0.0998
+      ]
+    },
+    {
+      "exp": "6",
+      "keep": 10,
+      "arm": "g_pool_a0.0",
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "means": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "exp": "6",
+      "keep": 10,
+      "arm": "uniform_a1.0",
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "means": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "exp": "8",
+      "keep": 10,
+      "arm": "pquest_v3",
+      "counts": [
+        28,
+        38,
+        574,
+        28
+      ],
+      "means": [
+        0.17053214285714285,
+        0.14942105263157895,
+        0.09244686411149826,
+        0.11952142857142857
+      ]
+    },
+    {
+      "exp": "10",
+      "keep": 20,
+      "arm": "g_pool",
+      "counts": [
+        28,
+        38,
+        574,
+        28
+      ],
+      "means": [
+        0.40387142857142855,
+        0.1876157894736842,
+        0.17925383275261325,
+        0.45990714285714285
+      ]
+    },
+    {
+      "exp": "10",
+      "keep": 20,
+      "arm": "uniform",
+      "counts": [
+        28,
+        38,
+        574,
+        28
+      ],
+      "means": [
+        0.23444285714285715,
+        0.20033157894736842,
+        0.20016689895470383,
+        0.19958571428571428
+      ]
+    },
+    {
+      "exp": "10",
+      "keep": 20,
+      "arm": "pquest_v3",
+      "counts": [
+        28,
+        38,
+        574,
+        28
+      ],
+      "means": [
+        0.30421785714285715,
+        0.29679736842105264,
+        0.18586829268292682,
+        0.25616785714285717
+      ]
+    },
+    {
+      "exp": "10",
+      "keep": 30,
+      "arm": "g_pool",
+      "counts": [
+        28,
+        38,
+        574,
+        28
+      ],
+      "means": [
+        0.5143285714285715,
+        0.2855894736842105,
+        0.27682439024390243,
+        0.5991214285714286
+      ]
+    },
+    {
+      "exp": "10",
+      "keep": 30,
+      "arm": "uniform",
+      "counts": [
+        28,
+        38,
+        574,
+        28
+      ],
+      "means": [
+        0.3302857142857143,
+        0.3005394736842105,
+        0.3002367595818815,
+        0.2998142857142857
+      ]
+    },
+    {
+      "exp": "10",
+      "keep": 30,
+      "arm": "pquest_v3",
+      "counts": [
+        28,
+        38,
+        574,
+        28
+      ],
+      "means": [
+        0.43744285714285713,
+        0.4457473684210526,
+        0.2791059233449477,
+        0.3949357142857143
+      ]
+    }
+  ],
+  "stage1": [
+    {
+      "arm": "v3_plocal_k10",
+      "group": "ALL",
+      "n": 7,
+      "v1": 0.30952380952380953,
+      "v2": 0.30952380952380953,
+      "ev_min_pg_cov": 0.13078571428571428,
+      "ev_to_nonev_ratio": 1.6689714285714286
+    },
+    {
+      "arm": "v3_plocal_k10",
+      "group": "MULTI",
+      "n": 5,
+      "v1": 0.23333333333333334,
+      "v2": 0.23333333333333334,
+      "ev_min_pg_cov": 0.11188000000000001,
+      "ev_to_nonev_ratio": 1.59786
+    },
+    {
+      "arm": "v3_plocal_k10",
+      "group": "SINGLE",
+      "n": 2,
+      "v1": 0.5,
+      "v2": 0.5,
+      "ev_min_pg_cov": 0.17804999999999999,
+      "ev_to_nonev_ratio": 1.84675
+    },
+    {
+      "arm": "g_pool_k20",
+      "group": "ALL",
+      "n": 7,
+      "v1": 0.4523809523809524,
+      "v2": 0.4523809523809524,
+      "ev_min_pg_cov": 0.15694285714285713,
+      "ev_to_nonev_ratio": 0.9794428571428572
+    },
+    {
+      "arm": "g_pool_k20",
+      "group": "MULTI",
+      "n": 5,
+      "v1": 0.43333333333333335,
+      "v2": 0.43333333333333335,
+      "ev_min_pg_cov": 0.11939999999999999,
+      "ev_to_nonev_ratio": 0.85938
+    },
+    {
+      "arm": "g_pool_k20",
+      "group": "SINGLE",
+      "n": 2,
+      "v1": 0.5,
+      "v2": 0.5,
+      "ev_min_pg_cov": 0.25079999999999997,
+      "ev_to_nonev_ratio": 1.2795999999999998
+    },
+    {
+      "arm": "v3_k20",
+      "group": "ALL",
+      "n": 7,
+      "v1": 0.6904761904761905,
+      "v2": 0.6904761904761905,
+      "ev_min_pg_cov": 0.2517857142857143,
+      "ev_to_nonev_ratio": 1.6118714285714284
+    },
+    {
+      "arm": "v3_k20",
+      "group": "MULTI",
+      "n": 5,
+      "v1": 0.5666666666666667,
+      "v2": 0.5666666666666667,
+      "ev_min_pg_cov": 0.2217,
+      "ev_to_nonev_ratio": 1.5827399999999998
+    },
+    {
+      "arm": "v3_k20",
+      "group": "SINGLE",
+      "n": 2,
+      "v1": 1.0,
+      "v2": 1.0,
+      "ev_min_pg_cov": 0.32699999999999996,
+      "ev_to_nonev_ratio": 1.6846999999999999
+    },
+    {
+      "arm": "v3_plocal_k20",
+      "group": "ALL",
+      "n": 7,
+      "v1": 0.5238095238095238,
+      "v2": 0.5238095238095238,
+      "ev_min_pg_cov": 0.2531857142857143,
+      "ev_to_nonev_ratio": 1.6151857142857142
+    },
+    {
+      "arm": "v3_plocal_k20",
+      "group": "MULTI",
+      "n": 5,
+      "v1": 0.3333333333333333,
+      "v2": 0.3333333333333333,
+      "ev_min_pg_cov": 0.22322,
+      "ev_to_nonev_ratio": 1.5849199999999999
+    },
+    {
+      "arm": "v3_plocal_k20",
+      "group": "SINGLE",
+      "n": 2,
+      "v1": 1.0,
+      "v2": 1.0,
+      "ev_min_pg_cov": 0.3281,
+      "ev_to_nonev_ratio": 1.69085
+    }
+  ],
+  "bootstrap_seed": 20261228,
+  "bootstrap_resamples": 10000,
+  "keep_units": "percent in tables, fraction in scores and flips"
+}

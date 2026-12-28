@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="675" viewBox="0 0 1560 675" font-family="DejaVu Sans, Arial, Helvetica, sans-serif">
+<title>Accuracy by keep budget</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="38" y="43" text-anchor="start" font-size="28" font-weight="700" fill="#142E43">Accuracy by keep budget</text>
+<text x="39" y="75" text-anchor="start" font-size="17" font-weight="400" fill="#455D70">Mean credit (%)   /   Solid lines show v2 sparse runs. The dashed line shows Dense. Equal scores share a point.</text>
+<text x="35" y="125" text-anchor="start" font-size="20" font-weight="700" fill="#142E43">A    ALL   (n = 28)</text>
+<line x1="96" y1="417" x2="495" y2="417" stroke="#D8E2E9" stroke-width="1"/>
+<text x="84" y="422" text-anchor="end" font-size="15" font-weight="400" fill="#455D70">0</text>
+<line x1="96" y1="374.5" x2="495" y2="374.5" stroke="#D8E2E9" stroke-width="1"/>
+<text x="84" y="379.5" text-anchor="end" font-size="15" font-weight="400" fill="#455D70">10</text>
+<line x1="96" y1="332" x2="495" y2="332" stroke="#D8E2E9" stroke-width="1"/>
+<text x="84" y="337" text-anchor="end" font-size="15" font-weight="400" fill="#455D70">20</text>
+<line x1="96" y1="289.5" x2="495" y2="289.5" stroke="#D8E2E9" stroke-width="1"/>
+<text x="84" y="294.5" text-anchor="end" font-size="15" font-weight="400" fill="#455D70">30</text>
+<line x1="96" y1="247" x2="495" y2="247" stroke="#D8E2E9" stroke-width="1"/>
+<text x="84" y="252" text-anchor="end" font-size="15" font-weight="400" fill="#455D70">40</text>
+<line x1="96" y1="204.5" x2="495" y2="204.5" stroke="#D8E2E9" stroke-width="1"/>
+<text x="84" y="209.5" text-anchor="end" font-size="15" font-weight="400" fill="#455D70">50</text>
+<line x1="96" y1="162" x2="495" y2="162" stroke="#D8E2E9" stroke-width="1"/>
+<text x="84" y="167" text-anchor="end" font-size="15" font-weight="400" fill="#455D70">60</text>
+<text x="196" y="447" text-anchor="middle" font-size="16" font-weight="700" fill="#142E43">10%</text>
+<text x="325.5" y="447" text-anchor="middle" font-size="16" font-weight="700" fill="#142E43">20%</text>
+<text x="455" y="447" text-anchor="middle" font-size="16" font-weight="700" fill="#142E43">30%</text>
+<text x="37" y="447" text-anchor="start" font-size="16" font-weight="400" fill="#455D70">Keep</text>
+<line x1="35" y1="461" x2="495" y2="461" stroke="#D8E2E9" stroke-width="1"/>
+<line x1="96" y1="237.387" x2="495" y2="237.387" stroke="#455D70" stroke-width="2.5" stroke-dasharray="9 6"/>
+<rect x="35" y="474" width="14" height="14" fill="#0072B2"/>
+<line x1="196" y1="277.863" x2="325.5" y2="285.452" stroke="#0072B2" stroke-width="3"/>
+<line x1="325.5" y1="285.452" x2="455" y2="277.863" stroke="#0072B2" stroke-width="3"/>
+<rect x="189" y="270.863" width="14" height="14" fill="#0072B2"/>
+<rect x="318.5" y="278.452" width="14" height="14" fill="#0072B2"/>
+<rect x="448" y="270.863" width="14" height="14" fill="#0072B2"/>
+<text x="60" y="486" text-anchor="start" font-size="15" font-weight="400" fill="#142E43">G-pool</text>
+<text x="196" y="486" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">32.74</text>
+<text x="325.5" y="486" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">30.95</text>
+<text x="455" y="486" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">32.74</text>
+<path d="M42 502l8 14h-16Z" fill="#C94C00"/>
+<line x1="196" y1="315.81" x2="325.5" y2="318.339" stroke="#C94C00" stroke-width="3"/>
+<line x1="325.5" y1="318.339" x2="455" y2="227.268" stroke="#C94C00" stroke-width="3"/>
+<path d="M196 307.81l8 14h-16Z" fill="#C94C00"/>
+<path d="M325.5 310.339l8 14h-16Z" fill="#C94C00"/>
+<path d="M455 219.268l8 14h-16Z" fill="#C94C00"/>
+<text x="60" y="515" text-anchor="start" font-size="15" font-weight="400" fill="#142E43">Uniform</text>
+<text x="196" y="515" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">23.81</text>
+<text x="325.5" y="515" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">23.21</text>
+<text x="455" y="515" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">44.64</text>
+<circle cx="42" cy="539" r="4.5" stroke="white" fill="#008568"/>
+<line x1="196" y1="270.274" x2="325.5" y2="244.976" stroke="#008568" stroke-width="3"/>
+<line x1="325.5" y1="244.976" x2="455" y2="222.208" stroke="#008568" stroke-width="3"/>
+<circle cx="196" cy="270.274" r="4.5" stroke="white" fill="#008568"/>
+<circle cx="325.5" cy="244.976" r="4.5" stroke="white" fill="#008568"/>
+<circle cx="455" cy="222.208" r="4.5" stroke="white" fill="#008568"/>
+<text x="60" y="544" text-anchor="start" font-size="15" font-weight="700" fill="#142E43">P-question v3</text>
+<text x="196" y="544" text-anchor="middle" font-size="16" font-weight="700" fill="#142E43">34.52</text>
+<text x="325.5" y="544" text-anchor="middle" font-size="16" font-weight="700" fill="#142E43">40.48</text>
+<text x="455" y="544" text-anchor="middle" font-size="16" font-weight="700" fill="#142E43">45.83</text>
+<line x1="33" y1="568" x2="53" y2="568" stroke="#455D70" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="60" y="573" text-anchor="start" font-size="15" font-weight="400" fill="#142E43">Dense</text>
+<text x="196" y="573" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">42.26</text>
+<text x="325.5" y="573" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">42.26</text>
+<text x="455" y="573" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">42.26</text>
+<text x="545" y="125" text-anchor="start" font-size="20" font-weight="700" fill="#142E43">B    MULTI   (n = 14)</text>
+<line x1="606" y1="417" x2="1005" y2="417" stroke="#D8E2E9" stroke-width="1"/>
+<text x="594" y="422" text-anchor="end" font-size="15" font-weight="400" fill="#455D70">0</text>
+<line x1="606" y1="374.5" x2="1005" y2="374.5" stroke="#D8E2E9" stroke-width="1"/>
+<text x="594" y="379.5" text-anchor="end" font-size="15" font-weight="400" fill="#455D70">10</text>
+<line x1="606" y1="332" x2="1005" y2="332" stroke="#D8E2E9" stroke-width="1"/>
+<text x="594" y="337" text-anchor="end" font-size="15" font-weight="400" fill="#455D70">20</text>
+<line x1="606" y1="289.5" x2="1005" y2="289.5" stroke="#D8E2E9" stroke-width="1"/>
+<text x="594" y="294.5" text-anchor="end" font-size="15" font-weight="400" fill="#455D70">30</text>
+<line x1="606" y1="247" x2="1005" y2="247" stroke="#D8E2E9" stroke-width="1"/>
+<text x="594" y="252" text-anchor="end" font-size="15" font-weight="400" fill="#455D70">40</text>
+<line x1="606" y1="204.5" x2="1005" y2="204.5" stroke="#D8E2E9" stroke-width="1"/>
+<text x="594" y="209.5" text-anchor="end" font-size="15" font-weight="400" fill="#455D70">50</text>
+<line x1="606" y1="162" x2="1005" y2="162" stroke="#D8E2E9" stroke-width="1"/>
+<text x="594" y="167" text-anchor="end" font-size="15" font-weight="400" fill="#455D70">60</text>
+<text x="706" y="447" text-anchor="middle" font-size="16" font-weight="700" fill="#142E43">10%</text>
+<text x="835.5" y="447" text-anchor="middle" font-size="16" font-weight="700" fill="#142E43">20%</text>
+<text x="965" y="447" text-anchor="middle" font-size="16" font-weight="700" fill="#142E43">30%</text>
+<text x="547" y="447" text-anchor="start" font-size="16" font-weight="400" fill="#455D70">Keep</text>
+<line x1="545" y1="461" x2="1005" y2="461" stroke="#D8E2E9" stroke-width="1"/>
+<line x1="606" y1="270.274" x2="1005" y2="270.274" stroke="#455D70" stroke-width="2.5" stroke-dasharray="9 6"/>
+<rect x="545" y="474" width="14" height="14" fill="#0072B2"/>
+<line x1="706" y1="351.226" x2="835.5" y2="336.048" stroke="#0072B2" stroke-width="3"/>
+<line x1="835.5" y1="336.048" x2="965" y2="320.869" stroke="#0072B2" stroke-width="3"/>
+<rect x="699" y="344.226" width="14" height="14" fill="#0072B2"/>
+<rect x="828.5" y="329.048" width="14" height="14" fill="#0072B2"/>
+<rect x="958" y="313.869" width="14" height="14" fill="#0072B2"/>
+<text x="570" y="486" text-anchor="start" font-size="15" font-weight="400" fill="#142E43">G-pool</text>
+<text x="706" y="486" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">15.48</text>
+<text x="835.5" y="486" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">19.05</text>
+<text x="965" y="486" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">22.62</text>
+<path d="M552 502l8 14h-16Z" fill="#C94C00"/>
+<line x1="706" y1="366.405" x2="835.5" y2="280.393" stroke="#C94C00" stroke-width="3"/>
+<line x1="835.5" y1="280.393" x2="965" y2="250.036" stroke="#C94C00" stroke-width="3"/>
+<path d="M706 358.405l8 14h-16Z" fill="#C94C00"/>
+<path d="M835.5 272.393l8 14h-16Z" fill="#C94C00"/>
+<path d="M965 242.036l8 14h-16Z" fill="#C94C00"/>
+<text x="570" y="515" text-anchor="start" font-size="15" font-weight="400" fill="#142E43">Uniform</text>
+<text x="706" y="515" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">11.90</text>
+<text x="835.5" y="515" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">32.14</text>
+<text x="965" y="515" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">39.29</text>
+<circle cx="552" cy="539" r="4.5" stroke="white" fill="#008568"/>
+<line x1="706" y1="336.048" x2="835.5" y2="285.452" stroke="#008568" stroke-width="3"/>
+<line x1="835.5" y1="285.452" x2="965" y2="239.917" stroke="#008568" stroke-width="3"/>
+<circle cx="706" cy="336.048" r="4.5" stroke="white" fill="#008568"/>
+<circle cx="835.5" cy="285.452" r="4.5" stroke="white" fill="#008568"/>
+<circle cx="965" cy="239.917" r="4.5" stroke="white" fill="#008568"/>
+<text x="570" y="544" text-anchor="start" font-size="15" font-weight="700" fill="#142E43">P-question v3</text>
+<text x="706" y="544" text-anchor="middle" font-size="16" font-weight="700" fill="#142E43">19.05</text>
+<text x="835.5" y="544" text-anchor="middle" font-size="16" font-weight="700" fill="#142E43">30.95</text>
+<text x="965" y="544" text-anchor="middle" font-size="16" font-weight="700" fill="#142E43">41.67</text>
+<line x1="543" y1="568" x2="563" y2="568" stroke="#455D70" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="570" y="573" text-anchor="start" font-size="15" font-weight="400" fill="#142E43">Dense</text>
+<text x="706" y="573" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">34.52</text>
+<text x="835.5" y="573" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">34.52</text>
+<text x="965" y="573" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">34.52</text>
+<text x="1055" y="125" text-anchor="start" font-size="20" font-weight="700" fill="#142E43">C    SINGLE   (n = 14)</text>
+<line x1="1116" y1="417" x2="1515" y2="417" stroke="#D8E2E9" stroke-width="1"/>
+<text x="1104" y="422" text-anchor="end" font-size="15" font-weight="400" fill="#455D70">0</text>
+<line x1="1116" y1="374.5" x2="1515" y2="374.5" stroke="#D8E2E9" stroke-width="1"/>
+<text x="1104" y="379.5" text-anchor="end" font-size="15" font-weight="400" fill="#455D70">10</text>
+<line x1="1116" y1="332" x2="1515" y2="332" stroke="#D8E2E9" stroke-width="1"/>
+<text x="1104" y="337" text-anchor="end" font-size="15" font-weight="400" fill="#455D70">20</text>
+<line x1="1116" y1="289.5" x2="1515" y2="289.5" stroke="#D8E2E9" stroke-width="1"/>
+<text x="1104" y="294.5" text-anchor="end" font-size="15" font-weight="400" fill="#455D70">30</text>
+<line x1="1116" y1="247" x2="1515" y2="247" stroke="#D8E2E9" stroke-width="1"/>
+<text x="1104" y="252" text-anchor="end" font-size="15" font-weight="400" fill="#455D70">40</text>
+<line x1="1116" y1="204.5" x2="1515" y2="204.5" stroke="#D8E2E9" stroke-width="1"/>
+<text x="1104" y="209.5" text-anchor="end" font-size="15" font-weight="400" fill="#455D70">50</text>
+<line x1="1116" y1="162" x2="1515" y2="162" stroke="#D8E2E9" stroke-width="1"/>
+<text x="1104" y="167" text-anchor="end" font-size="15" font-weight="400" fill="#455D70">60</text>
+<text x="1216" y="447" text-anchor="middle" font-size="16" font-weight="700" fill="#142E43">10%</text>
+<text x="1345.5" y="447" text-anchor="middle" font-size="16" font-weight="700" fill="#142E43">20%</text>
+<text x="1475" y="447" text-anchor="middle" font-size="16" font-weight="700" fill="#142E43">30%</text>
+<text x="1057" y="447" text-anchor="start" font-size="16" font-weight="400" fill="#455D70">Keep</text>
+<line x1="1055" y1="461" x2="1515" y2="461" stroke="#D8E2E9" stroke-width="1"/>
+<line x1="1116" y1="204.5" x2="1515" y2="204.5" stroke="#455D70" stroke-width="2.5" stroke-dasharray="9 6"/>
+<rect x="1055" y="474" width="14" height="14" fill="#0072B2"/>
+<line x1="1216" y1="204.5" x2="1345.5" y2="234.857" stroke="#0072B2" stroke-width="3"/>
+<line x1="1345.5" y1="234.857" x2="1475" y2="234.857" stroke="#0072B2" stroke-width="3"/>
+<rect x="1209" y="197.5" width="14" height="14" fill="#0072B2"/>
+<rect x="1338.5" y="227.857" width="14" height="14" fill="#0072B2"/>
+<rect x="1468" y="227.857" width="14" height="14" fill="#0072B2"/>
+<text x="1080" y="486" text-anchor="start" font-size="15" font-weight="400" fill="#142E43">G-pool</text>
+<text x="1216" y="486" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">50.00</text>
+<text x="1345.5" y="486" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">42.86</text>
+<text x="1475" y="486" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">42.86</text>
+<path d="M1062 502l8 14h-16Z" fill="#C94C00"/>
+<line x1="1216" y1="265.214" x2="1345.5" y2="356.286" stroke="#C94C00" stroke-width="3"/>
+<line x1="1345.5" y1="356.286" x2="1475" y2="204.5" stroke="#C94C00" stroke-width="3"/>
+<path d="M1216 257.214l8 14h-16Z" fill="#C94C00"/>
+<path d="M1345.5 348.286l8 14h-16Z" fill="#C94C00"/>
+<path d="M1475 196.5l8 14h-16Z" fill="#C94C00"/>
+<text x="1080" y="515" text-anchor="start" font-size="15" font-weight="400" fill="#142E43">Uniform</text>
+<text x="1216" y="515" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">35.71</text>
+<text x="1345.5" y="515" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">14.29</text>
+<text x="1475" y="515" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">50.00</text>
+<circle cx="1062" cy="539" r="4.5" stroke="white" fill="#008568"/>
+<line x1="1216" y1="204.5" x2="1345.5" y2="204.5" stroke="#008568" stroke-width="3"/>
+<line x1="1345.5" y1="204.5" x2="1475" y2="204.5" stroke="#008568" stroke-width="3"/>
+<circle cx="1216" cy="204.5" r="4.5" stroke="white" fill="#008568"/>
+<circle cx="1345.5" cy="204.5" r="4.5" stroke="white" fill="#008568"/>
+<circle cx="1475" cy="204.5" r="4.5" stroke="white" fill="#008568"/>
+<text x="1080" y="544" text-anchor="start" font-size="15" font-weight="700" fill="#142E43">P-question v3</text>
+<text x="1216" y="544" text-anchor="middle" font-size="16" font-weight="700" fill="#142E43">50.00</text>
+<text x="1345.5" y="544" text-anchor="middle" font-size="16" font-weight="700" fill="#142E43">50.00</text>
+<text x="1475" y="544" text-anchor="middle" font-size="16" font-weight="700" fill="#142E43">50.00</text>
+<line x1="1053" y1="568" x2="1073" y2="568" stroke="#455D70" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="1080" y="573" text-anchor="start" font-size="15" font-weight="400" fill="#142E43">Dense</text>
+<text x="1216" y="573" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">50.00</text>
+<text x="1345.5" y="573" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">50.00</text>
+<text x="1475" y="573" text-anchor="middle" font-size="16" font-weight="400" fill="#142E43">50.00</text>
+<line x1="38" y1="596" x2="1510" y2="596" stroke="#D8E2E9" stroke-width="1"/>
+<text x="38" y="625" text-anchor="start" font-size="17" font-weight="400" fill="#142E43">v1 Dense (730)   /   All budgets: 40.48% overall and 30.95% multi-page. Single-page scores are unchanged.</text>
+<text x="38" y="652" text-anchor="start" font-size="17" font-weight="400" fill="#142E43">v1 Uniform (381)   /   At 20% and 30% keep: 19.64% and 41.07% overall, 25.00% and 32.14% multi-page.</text>
+</svg>
